@@ -1,0 +1,13 @@
+{
+  "app": "Groww",
+  "package": "com.nextbillion.groww",
+  "row_count": 4000,
+  "start_date": "2026-09-21",
+  "end_date": "2026-11-30",
+  "window_days": 70,
+  "window_weeks": 10,
+  "row_cap": 4000,
+  "span_days": 69,
+  "csv_path": "data/reviews_2026-09-21_2026-11-30.csv",
+  "csv_sha256": "26b75478b7453398e3d020dde7e94d4623b8ae8ddce17a141c938f518931f83b"
+}

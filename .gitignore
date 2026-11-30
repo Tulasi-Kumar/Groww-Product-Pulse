@@ -1,0 +1,8 @@
+.env
+credentials.json
+token.json
+.streamlit/secrets.toml
+outputs/approval.json
+outputs/mcp_result.json
+__pycache__/
+.venv/

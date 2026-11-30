@@ -1,0 +1,49 @@
+{
+  "errors": [],
+  "checks": [
+    [
+      "Run IDs match",
+      true
+    ],
+    [
+      "Pulse within word limit",
+      true
+    ],
+    [
+      "Top themes <= 5",
+      true
+    ],
+    [
+      "Quotes verbatim from CSV",
+      true
+    ],
+    [
+      "Bullets <= 6",
+      true
+    ],
+    [
+      "Exactly 2 official links",
+      true
+    ],
+    [
+      "Groww and SEBI links",
+      true
+    ],
+    [
+      "Links allowlisted",
+      true
+    ],
+    [
+      "Last checked present",
+      true
+    ],
+    [
+      "Numbers grounded",
+      true
+    ],
+    [
+      "Sentence IDs known",
+      true
+    ]
+  ]
+}

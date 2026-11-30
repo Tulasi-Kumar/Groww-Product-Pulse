@@ -1,0 +1,3114 @@
+{
+  "schema_version": "1.0",
+  "run_id": "26b75478-2026-09-21_to_2026-11-30-20261130-183154",
+  "fee_issue": {
+    "fee_code": "brokerage",
+    "fee_label": "Brokerage"
+  },
+  "last_checked": "2026-11-30",
+  "allowlist_sha256": "8d86488769c464d9cc112ef048bcbd3ba12973b0c66b2e087e50f0aa9e23d83b",
+  "sources": [
+    {
+      "source_id": "U1",
+      "url": "https://groww.in/help/payments-&-withdrawals/payments-charges/what-fees-does-groww-charge--58",
+      "title": "What fees does Groww charge? | Groww",
+      "status": "ok",
+      "http_status": 200,
+      "fetched_at": "2026-11-30T18:31:55+00:00",
+      "text_sha256": "9d4feab14da2cacc8e5c9594dcd700a96e3071ebc5d9c065a787b068adf54b5c",
+      "text": "What fees does Groww charge? | Groww\nCustomer Support\nHelp and Support\nEn\n\u0939\u093f\nWhat fees does Groww charge?\nLoading...\nGroww charges a brokerage fee for executing your trades. Here's a breakdown:\nEquity Trading:\nThe fee is either \u20b920 or 0.1% of your trade value, whichever is lower. The minimum charge is \u20b95.\nRegulatory Cap:\nAccording to SEBI guidelines, brokerage charges for equity delivery trades cannot exceed 2.5% of the trade value.\nF&O Trading\n: A flat fee of \u20b920 per order.\nAdditional Charges\n: Other fees, like regulatory fees, statutory charges, and penalties, are not from Groww. These are imposed by the exchange.\nFor a detailed breakdown of fees, please visit our '\nPRICING SECTION\n' by clicking the button below.\nWas the answer helpful?\nCHECK PRICING\nVaishnavi Tech Park, South Tower, 3rd Floor\nSarjapur Main Road, Bellandur, Bengaluru \u2013 560103\nKarnataka\nContact Us\nDownload the App\nGROWW\nAbout Us\nPricing\nBlog\nMedia & Press\nCareers\nHelp & Support\nTrust & Safety\nInvestor Relations\nPRODUCTS\nStocks\nF&O\nMTF\nETF\nIPO\nMutual Funds\nCommodities\nGroww Terminal\n915 Terminal\nStock Screens\nAlgo Trading\nGroww Charts\nGroww Digest\nDemat Account\nGroww AMC\nPMS\nBonds\nCredit\nUS Stocks\n\u00a9 2016-\n2026\nGroww. All rights reserved.\nVersion:\n8.2.3\nShare Market\nIndices\nF&O\nMutual Funds\nETFs\nFunds By Groww\nCalculators\nIPO\nMiscellaneous\nTop Gainers Stocks\n52 Weeks High Stocks\nTata Motors\nNHPC\nITC\nWipro\nBSE\nNTPC\nTop Losers Stocks\n52 Weeks Low Stocks\nIREDA\nState Bank of India\nAdani Power\nCDSL\nCochin Shipyard\nSJVN\nMost Traded Stocks\nStocks Market Calender\nTata Steel\nTata Power\nBharat Heavy Electricals\nIndian Oil Corporation\nHUDCO\nSAIL\nStocks Feed\nSuzlon Energy\nZomato (Eternal)\nYes Bank\nInfosys\nNBCC\nIRCTC\nShare Market Live Update\nFII DII Activity\nIRFC\nBharat Electronics\nHDFC Bank\nVedanta\nReliance Power\nJaiprakash Power Ventures\nStocks Sectors\nNIFTY 50\nNIFTY Midcap 100\nNIFTY 100\nUS Tech 100\nNIFTY Realty\nNikkei index\nSENSEX\nNIFTY Smallcap 100\nNIFTY Auto\nDow Jones Futures\nNIFTY PSU Bank\nNIFTY FMCG\nNIFTY BANK\nNIFTY MIDCAP 150\nKOSPI Index\nDow Jones Index\nGift Nifty\nBSE BANKEX\nIndia VIX\nNIFTY Pharma\nHANG SENG Index\nBSE 100\nFTSE 100 Index\nS&P 500\nNIFTY NEXT 50\nNIFTY Metal\nDAX Index\nNIFTY Fin Service\nCAC Index\nNifty Pvt Bank\nNIFTY Bank Options\nSBI Options\nBajaj Finance Options\nAxis Bank Options\nHindustan Unilever Options\nNIFTY Bank Futures\nFinnifty Futures\nITC Futures\nICICI Bank Futures\nBiocon Futures\nIndusind Bank Futures\nCrude Oil Mini Future Price\nGold Petal Future Price\nSilver Micro Future Price\nNickel Future Price\nNatural Gas Mini MCX Option Chain\nCopper MCX Option Chain\nNIFTY 50 Options\nHDFC Bank Options\nWipro  Options\nDLF Options\nREC  Options\nYes Bank Futures\nZomato Futures\nAshok Leyland Futures\nHDFC Bank Futures\nUPL Futures\nAdani Enterprises Futures\nGold Future Price\nNatural Gas Future Price\nZinc Future Price\nGold MCX Option Chain\nGold Mini MCX Option Chain\nCommodities Expiry Calendar\nBse Sensex Options\nTata Steel Options\nNTPC Options\nBajaj Auto Options\nIndusind Bank Options\nTata Motors Futures\nInfosys Futures\nAsian Paints Futures\nLupin Futures\nCipla Futures\nIDFC First Bank Futures\nGold Mini Future Price\nNatural Gas Mini Future Price\nCopper Future Price\nCrude Oil MCX Option Chain\nSilver MCX Option Chain\nFinnifty Options\nInfosys Options\nAsian Paints Options\nCoal India Options\nAshok Leyland Options\nTata Steel Futures\nBSE Sensex Futures\nWipro Futures\nDLF Futures\nBajaj Finance Futures\nPiramal Enterprises Futures\nGold Ten Future Price\nSilver Future Price\nAluminium Future Price\nCrude Oil Mini MCX Option Chain\nSilver Mini MCX Option Chain\nTata Motors Options\nITC Options\nICICI Bank Options\nAdani Enterprises Options\nNIFTY 50 Futures\nCoal India Futures\nAxis Bank Futures\nVedanta Futures\nReliance Industries Futures\nHindustan Copper Futures\nCrude Oil Future Price\nGold Guinea Future Price\nSilver Mini Future Price\nElectricity Future Price\nNatural Gas MCX Option Chain\nZinc MCX Option Chain\nMF Screener\nDebt Mutual Funds\nBest Multicap Mutual funds\nBest Contra Mutual funds\nBest Conservative Hybrid Mutual funds\nSBI Contra Fund\nNippon India Nifty 500 Momentum 50 Index Fund\nHDFC Balanced Advantage Fund\nQuant Mid Cap Fund\nBank of India Small Cap Fund\nQuant Multi Asset Fund\nNippon India\nTATA\nBandhan\nEdelweiss\nHSBC\nUnion\nQuantum\nShriram\nCompare Mutual Funds\nBest Debt Mutual funds\nBest Large Cap Mutual funds\nBest Value Oriented Mutual funds\nParag Parikh Flexi Cap Fund\nHDFC Mid Cap Opportunities Fund\nMotilal Oswal Nifty India Defence Index Fund\nICICI Prudential India Opportunities Fund\nKotak Small Cap Fund\nCanara Robeco Bluechip Equity Fund\nGrowwMF\nMotilal Oswal\nAditya Birla\nAxis\nBank of India\nBajaj Finserv\nHelios\nITI\nTrust\nMF Knowledge Centre\nBest Equity Mutual funds\nBest Small Cap Mutual funds\nBest Arbitrage Mutual funds\nMotilal Oswal Midcap Fund\nSBI Small Cap Fund\nHDFC Small Cap Fund\nKotak Multicap Fund\nICICI Prudential Infrastructure Fund\nBandhan Nifty Alpha 50 Index Fund\nSBI\nQuant\nMirae Asset\nDSP\nBaroda BNP Paribas\nMahindra Manulife\nSundaram\nSamco\nTaurus\nMutual Fund Houses\nBest Hybrid Mutual funds\nBest ELSS Mutual funds\nBest Dividend Yield Mutual funds\nNippon India Small Cap Fund\nHDFC Flexi Cap Fund\nTata Small Cap Fund\nTata Ethical Fund\nMirae Asset ELSS Tax Saver Fund\nQuant Infrastructure Fund\nHDFC\nPPFAS\nUTI\nKotak Mahindra\nZerodha\nInvesco\nNavi\nPGIM\nMutual Funds Categories\nBest MidCap Mutual funds\nBest Sectoral Mutual funds\nBest Aggressive Hybrid Mutual funds\nQuant Small Cap Fund\nSBI Magnum Children's Benefit Fund\nUTI Nifty 50 Index Fund\nJM Flexicap Fund\nHSBC Small Cap Fund\nFranklin India Multi Cap Fund\nICICI Prudential\nLIC\nCanara Robeco\nWhiteoak\nFranklin Templeton\nNJ\nJM\n360 One\nInternational\nSilver\nMidcap\nLiquid\nDebt\nIndex\nBank Nifty\nNifty IT\nEquity\nNifty 50\nNifty Metal\nNifty Auto\nCommodity\nNifty Next 50\nHealthcare\nGroww\nGold\nSensex\nDefence\nGroww Arbitrage Fund\nGroww ELSS Tax Saver Fund\nGroww Banking & Financial Services Fund\nGroww Gold ETF FOF\nGroww Gold ETF\nGroww Short Duration Fund\nGroww Aggressive Hybrid Fund\nGroww Nifty Smallcap 250 Index Fund\nGroww Multicap Fund\nGroww Nifty India Defence ETF\nGroww Liquid Fund\nGroww Dynamic Bond Fund\nGroww Nifty Non Cyclical Consumer Index Fund\nGroww Nifty India Railways PSU Index Fund\nGroww Nifty India Railways ETF\nGroww Large Cap Fund\nGroww Overnight Fund\nGroww Nifty EV & New Age Automotive ETF FoF\nGroww Nifty 200 ETF FoF\nGroww Value Fund\nGroww Nifty Total Market Index Fund\nGroww Nifty India Defence ETF FoF\nGroww Silver ETF\nSIP Calculator\nBrokerage Calculator\nRD Calculator\nHRA Calculator\nHome Loan EMI Calculator\nLumpsum Calculator\nMargin Calculator\nFD Calculator\nSalary Calculator\nROI Calculator\nSWP Calculator\nStock Average Calculator\nEPF Calculator\nTDS Calculator\nMF Calculator\nSSY Calculator\nIncome Tax Calculator\nEMI Calculator\nStep-Up SIP Calculator\nPPF Calculator\nGST Calculator\nCar Loan EMI Calculator\nWhat is IPO?\nHow to Apply for an IPO\nOpen IPOs\nWhat is Grey Market Premium?\nUpcoming IPOs\nMainboard IPOs\nClosed IPOs\nSME IPOs\nIPO Subscription Status\nIPO Allotment Status\nNFO\nPricing\nTrust & Safety\nGroww Digest\nMinor Demat Account\nIntraday\nBlog\nInvestor Relations\nInvest in Gold\nCorporate Bonds\nMedia & Press\nGold Rates\nInvest in Silver\nHUF Demat Account\nCareers\nSilver Rates\nSitemap\nAbout Us\nHelp & Support\nGlossary\nNRI Demat Account\nShow More\nOthers:\nNSE\nBSE\nMCX\nTerms and Conditions\nPolicies and Procedures\nRegulatory & Other Info\nPrivacy Policy\nDisclosure\nSMART ODR\nDownload Forms\nInformation Security Practices\nInvestor Charter and Grievance\nBug Bounty\nGroww Pay - Terms of use\nGroww Pay - Privacy policy\nGroww IFSC\nMutual Funds\n:\nA\nB\nC\nD\nE\nF\nG\nH\nI\nJ\nK\nL\nM\nN\nO\nP\nQ\nR\nS\nT\nU\nV\nW\nX\nY\nZ\nOthers\nStocks\n:\nA\nB\nC\nD\nE\nF\nG\nH\nI\nJ\nK\nL\nM\nN\nO\nP\nQ\nR\nS\nT\nU\nV\nW\nX\nY\nZ\nOthers",
+      "sentences": [
+        {
+          "sentence_id": "U1-S1",
+          "text": "What fees does Groww charge?"
+        },
+        {
+          "sentence_id": "U1-S2",
+          "text": "What fees does Groww charge?"
+        },
+        {
+          "sentence_id": "U1-S3",
+          "text": "Groww charges a brokerage fee for executing your trades."
+        },
+        {
+          "sentence_id": "U1-S4",
+          "text": "The fee is either \u20b920 or 0.1% of your trade value, whichever is lower."
+        },
+        {
+          "sentence_id": "U1-S5",
+          "text": "The minimum charge is \u20b95."
+        },
+        {
+          "sentence_id": "U1-S6",
+          "text": "According to SEBI guidelines, brokerage charges for equity delivery trades cannot exceed 2.5% of the trade value."
+        },
+        {
+          "sentence_id": "U1-S7",
+          "text": ": A flat fee of \u20b920 per order."
+        },
+        {
+          "sentence_id": "U1-S8",
+          "text": ": Other fees, like regulatory fees, statutory charges, and penalties, are not from Groww."
+        },
+        {
+          "sentence_id": "U1-S9",
+          "text": "These are imposed by the exchange."
+        },
+        {
+          "sentence_id": "U1-S10",
+          "text": "For a detailed breakdown of fees, please visit our '"
+        },
+        {
+          "sentence_id": "U1-S11",
+          "text": "' by clicking the button below."
+        },
+        {
+          "sentence_id": "U1-S12",
+          "text": "Was the answer helpful?"
+        },
+        {
+          "sentence_id": "U1-S13",
+          "text": "Vaishnavi Tech Park, South Tower, 3rd Floor"
+        },
+        {
+          "sentence_id": "U1-S14",
+          "text": "Sarjapur Main Road, Bellandur, Bengaluru \u2013 560103"
+        },
+        {
+          "sentence_id": "U1-S15",
+          "text": "All rights reserved."
+        },
+        {
+          "sentence_id": "U1-S16",
+          "text": "52 Weeks High Stocks"
+        },
+        {
+          "sentence_id": "U1-S17",
+          "text": "Stocks Market Calender"
+        },
+        {
+          "sentence_id": "U1-S18",
+          "text": "Bharat Heavy Electricals"
+        },
+        {
+          "sentence_id": "U1-S19",
+          "text": "Indian Oil Corporation"
+        },
+        {
+          "sentence_id": "U1-S20",
+          "text": "Share Market Live Update"
+        },
+        {
+          "sentence_id": "U1-S21",
+          "text": "Jaiprakash Power Ventures"
+        },
+        {
+          "sentence_id": "U1-S22",
+          "text": "Bajaj Finance Options"
+        },
+        {
+          "sentence_id": "U1-S23",
+          "text": "Hindustan Unilever Options"
+        },
+        {
+          "sentence_id": "U1-S24",
+          "text": "Indusind Bank Futures"
+        },
+        {
+          "sentence_id": "U1-S25",
+          "text": "Crude Oil Mini Future Price"
+        },
+        {
+          "sentence_id": "U1-S26",
+          "text": "Gold Petal Future Price"
+        },
+        {
+          "sentence_id": "U1-S27",
+          "text": "Silver Micro Future Price"
+        },
+        {
+          "sentence_id": "U1-S28",
+          "text": "Natural Gas Mini MCX Option Chain"
+        },
+        {
+          "sentence_id": "U1-S29",
+          "text": "Copper MCX Option Chain"
+        },
+        {
+          "sentence_id": "U1-S30",
+          "text": "Ashok Leyland Futures"
+        },
+        {
+          "sentence_id": "U1-S31",
+          "text": "Adani Enterprises Futures"
+        },
+        {
+          "sentence_id": "U1-S32",
+          "text": "Natural Gas Future Price"
+        },
+        {
+          "sentence_id": "U1-S33",
+          "text": "Gold MCX Option Chain"
+        },
+        {
+          "sentence_id": "U1-S34",
+          "text": "Gold Mini MCX Option Chain"
+        },
+        {
+          "sentence_id": "U1-S35",
+          "text": "Commodities Expiry Calendar"
+        },
+        {
+          "sentence_id": "U1-S36",
+          "text": "Indusind Bank Options"
+        },
+        {
+          "sentence_id": "U1-S37",
+          "text": "Asian Paints Futures"
+        },
+        {
+          "sentence_id": "U1-S38",
+          "text": "IDFC First Bank Futures"
+        },
+        {
+          "sentence_id": "U1-S39",
+          "text": "Gold Mini Future Price"
+        },
+        {
+          "sentence_id": "U1-S40",
+          "text": "Natural Gas Mini Future Price"
+        },
+        {
+          "sentence_id": "U1-S41",
+          "text": "Crude Oil MCX Option Chain"
+        },
+        {
+          "sentence_id": "U1-S42",
+          "text": "Silver MCX Option Chain"
+        },
+        {
+          "sentence_id": "U1-S43",
+          "text": "Asian Paints Options"
+        },
+        {
+          "sentence_id": "U1-S44",
+          "text": "Ashok Leyland Options"
+        },
+        {
+          "sentence_id": "U1-S45",
+          "text": "Bajaj Finance Futures"
+        },
+        {
+          "sentence_id": "U1-S46",
+          "text": "Piramal Enterprises Futures"
+        },
+        {
+          "sentence_id": "U1-S47",
+          "text": "Gold Ten Future Price"
+        },
+        {
+          "sentence_id": "U1-S48",
+          "text": "Aluminium Future Price"
+        },
+        {
+          "sentence_id": "U1-S49",
+          "text": "Crude Oil Mini MCX Option Chain"
+        },
+        {
+          "sentence_id": "U1-S50",
+          "text": "Silver Mini MCX Option Chain"
+        },
+        {
+          "sentence_id": "U1-S51",
+          "text": "Adani Enterprises Options"
+        },
+        {
+          "sentence_id": "U1-S52",
+          "text": "Reliance Industries Futures"
+        },
+        {
+          "sentence_id": "U1-S53",
+          "text": "Hindustan Copper Futures"
+        },
+        {
+          "sentence_id": "U1-S54",
+          "text": "Crude Oil Future Price"
+        },
+        {
+          "sentence_id": "U1-S55",
+          "text": "Gold Guinea Future Price"
+        },
+        {
+          "sentence_id": "U1-S56",
+          "text": "Silver Mini Future Price"
+        },
+        {
+          "sentence_id": "U1-S57",
+          "text": "Electricity Future Price"
+        },
+        {
+          "sentence_id": "U1-S58",
+          "text": "Natural Gas MCX Option Chain"
+        },
+        {
+          "sentence_id": "U1-S59",
+          "text": "Zinc MCX Option Chain"
+        },
+        {
+          "sentence_id": "U1-S60",
+          "text": "Best Multicap Mutual funds"
+        },
+        {
+          "sentence_id": "U1-S61",
+          "text": "Best Contra Mutual funds"
+        },
+        {
+          "sentence_id": "U1-S62",
+          "text": "Best Conservative Hybrid Mutual funds"
+        },
+        {
+          "sentence_id": "U1-S63",
+          "text": "Nippon India Nifty 500 Momentum 50 Index Fund"
+        },
+        {
+          "sentence_id": "U1-S64",
+          "text": "HDFC Balanced Advantage Fund"
+        },
+        {
+          "sentence_id": "U1-S65",
+          "text": "Bank of India Small Cap Fund"
+        },
+        {
+          "sentence_id": "U1-S66",
+          "text": "Quant Multi Asset Fund"
+        },
+        {
+          "sentence_id": "U1-S67",
+          "text": "Compare Mutual Funds"
+        },
+        {
+          "sentence_id": "U1-S68",
+          "text": "Best Debt Mutual funds"
+        },
+        {
+          "sentence_id": "U1-S69",
+          "text": "Best Large Cap Mutual funds"
+        },
+        {
+          "sentence_id": "U1-S70",
+          "text": "Best Value Oriented Mutual funds"
+        },
+        {
+          "sentence_id": "U1-S71",
+          "text": "Parag Parikh Flexi Cap Fund"
+        },
+        {
+          "sentence_id": "U1-S72",
+          "text": "HDFC Mid Cap Opportunities Fund"
+        },
+        {
+          "sentence_id": "U1-S73",
+          "text": "Motilal Oswal Nifty India Defence Index Fund"
+        },
+        {
+          "sentence_id": "U1-S74",
+          "text": "ICICI Prudential India Opportunities Fund"
+        },
+        {
+          "sentence_id": "U1-S75",
+          "text": "Kotak Small Cap Fund"
+        },
+        {
+          "sentence_id": "U1-S76",
+          "text": "Canara Robeco Bluechip Equity Fund"
+        },
+        {
+          "sentence_id": "U1-S77",
+          "text": "Best Equity Mutual funds"
+        },
+        {
+          "sentence_id": "U1-S78",
+          "text": "Best Small Cap Mutual funds"
+        },
+        {
+          "sentence_id": "U1-S79",
+          "text": "Best Arbitrage Mutual funds"
+        },
+        {
+          "sentence_id": "U1-S80",
+          "text": "Motilal Oswal Midcap Fund"
+        },
+        {
+          "sentence_id": "U1-S81",
+          "text": "ICICI Prudential Infrastructure Fund"
+        },
+        {
+          "sentence_id": "U1-S82",
+          "text": "Bandhan Nifty Alpha 50 Index Fund"
+        },
+        {
+          "sentence_id": "U1-S83",
+          "text": "Best Hybrid Mutual funds"
+        },
+        {
+          "sentence_id": "U1-S84",
+          "text": "Best ELSS Mutual funds"
+        },
+        {
+          "sentence_id": "U1-S85",
+          "text": "Best Dividend Yield Mutual funds"
+        },
+        {
+          "sentence_id": "U1-S86",
+          "text": "Nippon India Small Cap Fund"
+        },
+        {
+          "sentence_id": "U1-S87",
+          "text": "Mirae Asset ELSS Tax Saver Fund"
+        },
+        {
+          "sentence_id": "U1-S88",
+          "text": "Quant Infrastructure Fund"
+        },
+        {
+          "sentence_id": "U1-S89",
+          "text": "Mutual Funds Categories"
+        },
+        {
+          "sentence_id": "U1-S90",
+          "text": "Best MidCap Mutual funds"
+        },
+        {
+          "sentence_id": "U1-S91",
+          "text": "Best Sectoral Mutual funds"
+        },
+        {
+          "sentence_id": "U1-S92",
+          "text": "Best Aggressive Hybrid Mutual funds"
+        },
+        {
+          "sentence_id": "U1-S93",
+          "text": "Quant Small Cap Fund"
+        },
+        {
+          "sentence_id": "U1-S94",
+          "text": "SBI Magnum Children's Benefit Fund"
+        },
+        {
+          "sentence_id": "U1-S95",
+          "text": "UTI Nifty 50 Index Fund"
+        },
+        {
+          "sentence_id": "U1-S96",
+          "text": "Franklin India Multi Cap Fund"
+        },
+        {
+          "sentence_id": "U1-S97",
+          "text": "Groww Arbitrage Fund"
+        },
+        {
+          "sentence_id": "U1-S98",
+          "text": "Groww ELSS Tax Saver Fund"
+        },
+        {
+          "sentence_id": "U1-S99",
+          "text": "Groww Banking & Financial Services Fund"
+        },
+        {
+          "sentence_id": "U1-S100",
+          "text": "Groww Short Duration Fund"
+        },
+        {
+          "sentence_id": "U1-S101",
+          "text": "Groww Aggressive Hybrid Fund"
+        },
+        {
+          "sentence_id": "U1-S102",
+          "text": "Groww Nifty Smallcap 250 Index Fund"
+        },
+        {
+          "sentence_id": "U1-S103",
+          "text": "Groww Nifty India Defence ETF"
+        },
+        {
+          "sentence_id": "U1-S104",
+          "text": "Groww Dynamic Bond Fund"
+        },
+        {
+          "sentence_id": "U1-S105",
+          "text": "Groww Nifty Non Cyclical Consumer Index Fund"
+        },
+        {
+          "sentence_id": "U1-S106",
+          "text": "Groww Nifty India Railways PSU Index Fund"
+        },
+        {
+          "sentence_id": "U1-S107",
+          "text": "Groww Nifty India Railways ETF"
+        },
+        {
+          "sentence_id": "U1-S108",
+          "text": "Groww Large Cap Fund"
+        },
+        {
+          "sentence_id": "U1-S109",
+          "text": "Groww Overnight Fund"
+        },
+        {
+          "sentence_id": "U1-S110",
+          "text": "Groww Nifty EV & New Age Automotive ETF FoF"
+        },
+        {
+          "sentence_id": "U1-S111",
+          "text": "Groww Nifty 200 ETF FoF"
+        },
+        {
+          "sentence_id": "U1-S112",
+          "text": "Groww Nifty Total Market Index Fund"
+        },
+        {
+          "sentence_id": "U1-S113",
+          "text": "Groww Nifty India Defence ETF FoF"
+        },
+        {
+          "sentence_id": "U1-S114",
+          "text": "Brokerage Calculator"
+        },
+        {
+          "sentence_id": "U1-S115",
+          "text": "Home Loan EMI Calculator"
+        },
+        {
+          "sentence_id": "U1-S116",
+          "text": "Stock Average Calculator"
+        },
+        {
+          "sentence_id": "U1-S117",
+          "text": "Income Tax Calculator"
+        },
+        {
+          "sentence_id": "U1-S118",
+          "text": "Step-Up SIP Calculator"
+        },
+        {
+          "sentence_id": "U1-S119",
+          "text": "Car Loan EMI Calculator"
+        },
+        {
+          "sentence_id": "U1-S120",
+          "text": "How to Apply for an IPO"
+        },
+        {
+          "sentence_id": "U1-S121",
+          "text": "What is Grey Market Premium?"
+        },
+        {
+          "sentence_id": "U1-S122",
+          "text": "IPO Subscription Status"
+        },
+        {
+          "sentence_id": "U1-S123",
+          "text": "IPO Allotment Status"
+        },
+        {
+          "sentence_id": "U1-S124",
+          "text": "Terms and Conditions"
+        },
+        {
+          "sentence_id": "U1-S125",
+          "text": "Policies and Procedures"
+        },
+        {
+          "sentence_id": "U1-S126",
+          "text": "Regulatory & Other Info"
+        },
+        {
+          "sentence_id": "U1-S127",
+          "text": "Information Security Practices"
+        },
+        {
+          "sentence_id": "U1-S128",
+          "text": "Investor Charter and Grievance"
+        },
+        {
+          "sentence_id": "U1-S129",
+          "text": "Groww Pay - Terms of use"
+        },
+        {
+          "sentence_id": "U1-S130",
+          "text": "Groww Pay - Privacy policy"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "source_id": "U2",
+      "url": "https://groww.in/help/stocks,-f&o,-ipo-&-mtf/searchable/how-much-is-the-brokerage",
+      "title": "How much is the brokerage? | Groww",
+      "status": "ok",
+      "http_status": 200,
+      "fetched_at": "2026-11-30T18:31:56+00:00",
+      "text_sha256": "ab667a2d629f39084c77858c79a20cd100cea789ae15f00befdd864902dd5918",
+      "text": "How much is the brokerage? | Groww\nCustomer Support\nHelp and Support\nEn\n\u0939\u093f\nHow much is the brokerage?\nThe brokerage charges for trading on Groww are as follows:\nStock Trading:\n\u20b920 or 0.1% of trade value per order, whichever is lower. However, if the brokerage per trade is less than \u20b95, then the minimum charge will be the lower of \u20b95 or 2.5% of your trade value\nF&O Trading:\n\u20b920 per order\nAdditional charges like regulatory fees, statutory charges, penalties, and GST apply depending on the type of order placed.\nFor an accurate estimate of the charges, you can use our Brokerage Calculator. For a detailed breakdown of fees, please visit our Pricing Section.\nYou can access the Brokerage Calculator or view the Pricing Page by clicking the buttons below\nWas the answer helpful?\nCHECK PRICING\nBROKERAGE CALCULATOR\nVaishnavi Tech Park, South Tower, 3rd Floor\nSarjapur Main Road, Bellandur, Bengaluru \u2013 560103\nKarnataka\nContact Us\nDownload the App\nGROWW\nAbout Us\nPricing\nBlog\nMedia & Press\nCareers\nHelp & Support\nTrust & Safety\nInvestor Relations\nPRODUCTS\nStocks\nF&O\nMTF\nETF\nIPO\nMutual Funds\nCommodities\nGroww Terminal\n915 Terminal\nStock Screens\nAlgo Trading\nGroww Charts\nGroww Digest\nDemat Account\nGroww AMC\nPMS\nBonds\nCredit\nUS Stocks\n\u00a9 2016-\n2026\nGroww. All rights reserved.\nVersion:\n8.2.3\nShare Market\nIndices\nF&O\nMutual Funds\nETFs\nFunds By Groww\nCalculators\nIPO\nMiscellaneous\nTop Gainers Stocks\n52 Weeks High Stocks\nTata Motors\nNHPC\nITC\nWipro\nBSE\nNTPC\nTop Losers Stocks\n52 Weeks Low Stocks\nIREDA\nState Bank of India\nAdani Power\nCDSL\nCochin Shipyard\nSJVN\nMost Traded Stocks\nStocks Market Calender\nTata Steel\nTata Power\nBharat Heavy Electricals\nIndian Oil Corporation\nHUDCO\nSAIL\nStocks Feed\nSuzlon Energy\nZomato (Eternal)\nYes Bank\nInfosys\nNBCC\nIRCTC\nShare Market Live Update\nFII DII Activity\nIRFC\nBharat Electronics\nHDFC Bank\nVedanta\nReliance Power\nJaiprakash Power Ventures\nStocks Sectors\nNIFTY 50\nNIFTY Midcap 100\nNIFTY 100\nUS Tech 100\nNIFTY Realty\nNikkei index\nSENSEX\nNIFTY Smallcap 100\nNIFTY Auto\nDow Jones Futures\nNIFTY PSU Bank\nNIFTY FMCG\nNIFTY BANK\nNIFTY MIDCAP 150\nKOSPI Index\nDow Jones Index\nGift Nifty\nBSE BANKEX\nIndia VIX\nNIFTY Pharma\nHANG SENG Index\nBSE 100\nFTSE 100 Index\nS&P 500\nNIFTY NEXT 50\nNIFTY Metal\nDAX Index\nNIFTY Fin Service\nCAC Index\nNifty Pvt Bank\nNIFTY Bank Options\nSBI Options\nBajaj Finance Options\nAxis Bank Options\nHindustan Unilever Options\nNIFTY Bank Futures\nFinnifty Futures\nITC Futures\nICICI Bank Futures\nBiocon Futures\nIndusind Bank Futures\nCrude Oil Mini Future Price\nGold Petal Future Price\nSilver Micro Future Price\nNickel Future Price\nNatural Gas Mini MCX Option Chain\nCopper MCX Option Chain\nNIFTY 50 Options\nHDFC Bank Options\nWipro  Options\nDLF Options\nREC  Options\nYes Bank Futures\nZomato Futures\nAshok Leyland Futures\nHDFC Bank Futures\nUPL Futures\nAdani Enterprises Futures\nGold Future Price\nNatural Gas Future Price\nZinc Future Price\nGold MCX Option Chain\nGold Mini MCX Option Chain\nCommodities Expiry Calendar\nBse Sensex Options\nTata Steel Options\nNTPC Options\nBajaj Auto Options\nIndusind Bank Options\nTata Motors Futures\nInfosys Futures\nAsian Paints Futures\nLupin Futures\nCipla Futures\nIDFC First Bank Futures\nGold Mini Future Price\nNatural Gas Mini Future Price\nCopper Future Price\nCrude Oil MCX Option Chain\nSilver MCX Option Chain\nFinnifty Options\nInfosys Options\nAsian Paints Options\nCoal India Options\nAshok Leyland Options\nTata Steel Futures\nBSE Sensex Futures\nWipro Futures\nDLF Futures\nBajaj Finance Futures\nPiramal Enterprises Futures\nGold Ten Future Price\nSilver Future Price\nAluminium Future Price\nCrude Oil Mini MCX Option Chain\nSilver Mini MCX Option Chain\nTata Motors Options\nITC Options\nICICI Bank Options\nAdani Enterprises Options\nNIFTY 50 Futures\nCoal India Futures\nAxis Bank Futures\nVedanta Futures\nReliance Industries Futures\nHindustan Copper Futures\nCrude Oil Future Price\nGold Guinea Future Price\nSilver Mini Future Price\nElectricity Future Price\nNatural Gas MCX Option Chain\nZinc MCX Option Chain\nMF Screener\nDebt Mutual Funds\nBest Multicap Mutual funds\nBest Contra Mutual funds\nBest Conservative Hybrid Mutual funds\nSBI Contra Fund\nNippon India Nifty 500 Momentum 50 Index Fund\nHDFC Balanced Advantage Fund\nQuant Mid Cap Fund\nBank of India Small Cap Fund\nQuant Multi Asset Fund\nNippon India\nTATA\nBandhan\nEdelweiss\nHSBC\nUnion\nQuantum\nShriram\nCompare Mutual Funds\nBest Debt Mutual funds\nBest Large Cap Mutual funds\nBest Value Oriented Mutual funds\nParag Parikh Flexi Cap Fund\nHDFC Mid Cap Opportunities Fund\nMotilal Oswal Nifty India Defence Index Fund\nICICI Prudential India Opportunities Fund\nKotak Small Cap Fund\nCanara Robeco Bluechip Equity Fund\nGrowwMF\nMotilal Oswal\nAditya Birla\nAxis\nBank of India\nBajaj Finserv\nHelios\nITI\nTrust\nMF Knowledge Centre\nBest Equity Mutual funds\nBest Small Cap Mutual funds\nBest Arbitrage Mutual funds\nMotilal Oswal Midcap Fund\nSBI Small Cap Fund\nHDFC Small Cap Fund\nKotak Multicap Fund\nICICI Prudential Infrastructure Fund\nBandhan Nifty Alpha 50 Index Fund\nSBI\nQuant\nMirae Asset\nDSP\nBaroda BNP Paribas\nMahindra Manulife\nSundaram\nSamco\nTaurus\nMutual Fund Houses\nBest Hybrid Mutual funds\nBest ELSS Mutual funds\nBest Dividend Yield Mutual funds\nNippon India Small Cap Fund\nHDFC Flexi Cap Fund\nTata Small Cap Fund\nTata Ethical Fund\nMirae Asset ELSS Tax Saver Fund\nQuant Infrastructure Fund\nHDFC\nPPFAS\nUTI\nKotak Mahindra\nZerodha\nInvesco\nNavi\nPGIM\nMutual Funds Categories\nBest MidCap Mutual funds\nBest Sectoral Mutual funds\nBest Aggressive Hybrid Mutual funds\nQuant Small Cap Fund\nSBI Magnum Children's Benefit Fund\nUTI Nifty 50 Index Fund\nJM Flexicap Fund\nHSBC Small Cap Fund\nFranklin India Multi Cap Fund\nICICI Prudential\nLIC\nCanara Robeco\nWhiteoak\nFranklin Templeton\nNJ\nJM\n360 One\nInternational\nSilver\nMidcap\nLiquid\nDebt\nIndex\nBank Nifty\nNifty IT\nEquity\nNifty 50\nNifty Metal\nNifty Auto\nCommodity\nNifty Next 50\nHealthcare\nGroww\nGold\nSensex\nDefence\nGroww Arbitrage Fund\nGroww ELSS Tax Saver Fund\nGroww Banking & Financial Services Fund\nGroww Gold ETF FOF\nGroww Gold ETF\nGroww Short Duration Fund\nGroww Aggressive Hybrid Fund\nGroww Nifty Smallcap 250 Index Fund\nGroww Multicap Fund\nGroww Nifty India Defence ETF\nGroww Liquid Fund\nGroww Dynamic Bond Fund\nGroww Nifty Non Cyclical Consumer Index Fund\nGroww Nifty India Railways PSU Index Fund\nGroww Nifty India Railways ETF\nGroww Large Cap Fund\nGroww Overnight Fund\nGroww Nifty EV & New Age Automotive ETF FoF\nGroww Nifty 200 ETF FoF\nGroww Value Fund\nGroww Nifty Total Market Index Fund\nGroww Nifty India Defence ETF FoF\nGroww Silver ETF\nSIP Calculator\nBrokerage Calculator\nRD Calculator\nHRA Calculator\nHome Loan EMI Calculator\nLumpsum Calculator\nMargin Calculator\nFD Calculator\nSalary Calculator\nROI Calculator\nSWP Calculator\nStock Average Calculator\nEPF Calculator\nTDS Calculator\nMF Calculator\nSSY Calculator\nIncome Tax Calculator\nEMI Calculator\nStep-Up SIP Calculator\nPPF Calculator\nGST Calculator\nCar Loan EMI Calculator\nWhat is IPO?\nHow to Apply for an IPO\nOpen IPOs\nWhat is Grey Market Premium?\nUpcoming IPOs\nMainboard IPOs\nClosed IPOs\nSME IPOs\nIPO Subscription Status\nIPO Allotment Status\nNFO\nPricing\nTrust & Safety\nGroww Digest\nMinor Demat Account\nIntraday\nBlog\nInvestor Relations\nInvest in Gold\nCorporate Bonds\nMedia & Press\nGold Rates\nInvest in Silver\nHUF Demat Account\nCareers\nSilver Rates\nSitemap\nAbout Us\nHelp & Support\nGlossary\nNRI Demat Account\nShow More\nOthers:\nNSE\nBSE\nMCX\nTerms and Conditions\nPolicies and Procedures\nRegulatory & Other Info\nPrivacy Policy\nDisclosure\nSMART ODR\nDownload Forms\nInformation Security Practices\nInvestor Charter and Grievance\nBug Bounty\nGroww Pay - Terms of use\nGroww Pay - Privacy policy\nGroww IFSC\nMutual Funds\n:\nA\nB\nC\nD\nE\nF\nG\nH\nI\nJ\nK\nL\nM\nN\nO\nP\nQ\nR\nS\nT\nU\nV\nW\nX\nY\nZ\nOthers\nStocks\n:\nA\nB\nC\nD\nE\nF\nG\nH\nI\nJ\nK\nL\nM\nN\nO\nP\nQ\nR\nS\nT\nU\nV\nW\nX\nY\nZ\nOthers",
+      "sentences": [
+        {
+          "sentence_id": "U2-S1",
+          "text": "How much is the brokerage?"
+        },
+        {
+          "sentence_id": "U2-S2",
+          "text": "How much is the brokerage?"
+        },
+        {
+          "sentence_id": "U2-S3",
+          "text": "The brokerage charges for trading on Groww are as follows:"
+        },
+        {
+          "sentence_id": "U2-S4",
+          "text": "\u20b920 or 0.1% of trade value per order, whichever is lower."
+        },
+        {
+          "sentence_id": "U2-S5",
+          "text": "However, if the brokerage per trade is less than \u20b95, then the minimum charge will be the lower of \u20b95 or 2.5% of your trade value"
+        },
+        {
+          "sentence_id": "U2-S6",
+          "text": "Additional charges like regulatory fees, statutory charges, penalties, and GST apply depending on the type of order placed."
+        },
+        {
+          "sentence_id": "U2-S7",
+          "text": "For an accurate estimate of the charges, you can use our Brokerage Calculator."
+        },
+        {
+          "sentence_id": "U2-S8",
+          "text": "For a detailed breakdown of fees, please visit our Pricing Section."
+        },
+        {
+          "sentence_id": "U2-S9",
+          "text": "You can access the Brokerage Calculator or view the Pricing Page by clicking the buttons below"
+        },
+        {
+          "sentence_id": "U2-S10",
+          "text": "Was the answer helpful?"
+        },
+        {
+          "sentence_id": "U2-S11",
+          "text": "BROKERAGE CALCULATOR"
+        },
+        {
+          "sentence_id": "U2-S12",
+          "text": "Vaishnavi Tech Park, South Tower, 3rd Floor"
+        },
+        {
+          "sentence_id": "U2-S13",
+          "text": "Sarjapur Main Road, Bellandur, Bengaluru \u2013 560103"
+        },
+        {
+          "sentence_id": "U2-S14",
+          "text": "All rights reserved."
+        },
+        {
+          "sentence_id": "U2-S15",
+          "text": "52 Weeks High Stocks"
+        },
+        {
+          "sentence_id": "U2-S16",
+          "text": "Stocks Market Calender"
+        },
+        {
+          "sentence_id": "U2-S17",
+          "text": "Bharat Heavy Electricals"
+        },
+        {
+          "sentence_id": "U2-S18",
+          "text": "Indian Oil Corporation"
+        },
+        {
+          "sentence_id": "U2-S19",
+          "text": "Share Market Live Update"
+        },
+        {
+          "sentence_id": "U2-S20",
+          "text": "Jaiprakash Power Ventures"
+        },
+        {
+          "sentence_id": "U2-S21",
+          "text": "Bajaj Finance Options"
+        },
+        {
+          "sentence_id": "U2-S22",
+          "text": "Hindustan Unilever Options"
+        },
+        {
+          "sentence_id": "U2-S23",
+          "text": "Indusind Bank Futures"
+        },
+        {
+          "sentence_id": "U2-S24",
+          "text": "Crude Oil Mini Future Price"
+        },
+        {
+          "sentence_id": "U2-S25",
+          "text": "Gold Petal Future Price"
+        },
+        {
+          "sentence_id": "U2-S26",
+          "text": "Silver Micro Future Price"
+        },
+        {
+          "sentence_id": "U2-S27",
+          "text": "Natural Gas Mini MCX Option Chain"
+        },
+        {
+          "sentence_id": "U2-S28",
+          "text": "Copper MCX Option Chain"
+        },
+        {
+          "sentence_id": "U2-S29",
+          "text": "Ashok Leyland Futures"
+        },
+        {
+          "sentence_id": "U2-S30",
+          "text": "Adani Enterprises Futures"
+        },
+        {
+          "sentence_id": "U2-S31",
+          "text": "Natural Gas Future Price"
+        },
+        {
+          "sentence_id": "U2-S32",
+          "text": "Gold MCX Option Chain"
+        },
+        {
+          "sentence_id": "U2-S33",
+          "text": "Gold Mini MCX Option Chain"
+        },
+        {
+          "sentence_id": "U2-S34",
+          "text": "Commodities Expiry Calendar"
+        },
+        {
+          "sentence_id": "U2-S35",
+          "text": "Indusind Bank Options"
+        },
+        {
+          "sentence_id": "U2-S36",
+          "text": "Asian Paints Futures"
+        },
+        {
+          "sentence_id": "U2-S37",
+          "text": "IDFC First Bank Futures"
+        },
+        {
+          "sentence_id": "U2-S38",
+          "text": "Gold Mini Future Price"
+        },
+        {
+          "sentence_id": "U2-S39",
+          "text": "Natural Gas Mini Future Price"
+        },
+        {
+          "sentence_id": "U2-S40",
+          "text": "Crude Oil MCX Option Chain"
+        },
+        {
+          "sentence_id": "U2-S41",
+          "text": "Silver MCX Option Chain"
+        },
+        {
+          "sentence_id": "U2-S42",
+          "text": "Asian Paints Options"
+        },
+        {
+          "sentence_id": "U2-S43",
+          "text": "Ashok Leyland Options"
+        },
+        {
+          "sentence_id": "U2-S44",
+          "text": "Bajaj Finance Futures"
+        },
+        {
+          "sentence_id": "U2-S45",
+          "text": "Piramal Enterprises Futures"
+        },
+        {
+          "sentence_id": "U2-S46",
+          "text": "Gold Ten Future Price"
+        },
+        {
+          "sentence_id": "U2-S47",
+          "text": "Aluminium Future Price"
+        },
+        {
+          "sentence_id": "U2-S48",
+          "text": "Crude Oil Mini MCX Option Chain"
+        },
+        {
+          "sentence_id": "U2-S49",
+          "text": "Silver Mini MCX Option Chain"
+        },
+        {
+          "sentence_id": "U2-S50",
+          "text": "Adani Enterprises Options"
+        },
+        {
+          "sentence_id": "U2-S51",
+          "text": "Reliance Industries Futures"
+        },
+        {
+          "sentence_id": "U2-S52",
+          "text": "Hindustan Copper Futures"
+        },
+        {
+          "sentence_id": "U2-S53",
+          "text": "Crude Oil Future Price"
+        },
+        {
+          "sentence_id": "U2-S54",
+          "text": "Gold Guinea Future Price"
+        },
+        {
+          "sentence_id": "U2-S55",
+          "text": "Silver Mini Future Price"
+        },
+        {
+          "sentence_id": "U2-S56",
+          "text": "Electricity Future Price"
+        },
+        {
+          "sentence_id": "U2-S57",
+          "text": "Natural Gas MCX Option Chain"
+        },
+        {
+          "sentence_id": "U2-S58",
+          "text": "Zinc MCX Option Chain"
+        },
+        {
+          "sentence_id": "U2-S59",
+          "text": "Best Multicap Mutual funds"
+        },
+        {
+          "sentence_id": "U2-S60",
+          "text": "Best Contra Mutual funds"
+        },
+        {
+          "sentence_id": "U2-S61",
+          "text": "Best Conservative Hybrid Mutual funds"
+        },
+        {
+          "sentence_id": "U2-S62",
+          "text": "Nippon India Nifty 500 Momentum 50 Index Fund"
+        },
+        {
+          "sentence_id": "U2-S63",
+          "text": "HDFC Balanced Advantage Fund"
+        },
+        {
+          "sentence_id": "U2-S64",
+          "text": "Bank of India Small Cap Fund"
+        },
+        {
+          "sentence_id": "U2-S65",
+          "text": "Quant Multi Asset Fund"
+        },
+        {
+          "sentence_id": "U2-S66",
+          "text": "Compare Mutual Funds"
+        },
+        {
+          "sentence_id": "U2-S67",
+          "text": "Best Debt Mutual funds"
+        },
+        {
+          "sentence_id": "U2-S68",
+          "text": "Best Large Cap Mutual funds"
+        },
+        {
+          "sentence_id": "U2-S69",
+          "text": "Best Value Oriented Mutual funds"
+        },
+        {
+          "sentence_id": "U2-S70",
+          "text": "Parag Parikh Flexi Cap Fund"
+        },
+        {
+          "sentence_id": "U2-S71",
+          "text": "HDFC Mid Cap Opportunities Fund"
+        },
+        {
+          "sentence_id": "U2-S72",
+          "text": "Motilal Oswal Nifty India Defence Index Fund"
+        },
+        {
+          "sentence_id": "U2-S73",
+          "text": "ICICI Prudential India Opportunities Fund"
+        },
+        {
+          "sentence_id": "U2-S74",
+          "text": "Kotak Small Cap Fund"
+        },
+        {
+          "sentence_id": "U2-S75",
+          "text": "Canara Robeco Bluechip Equity Fund"
+        },
+        {
+          "sentence_id": "U2-S76",
+          "text": "Best Equity Mutual funds"
+        },
+        {
+          "sentence_id": "U2-S77",
+          "text": "Best Small Cap Mutual funds"
+        },
+        {
+          "sentence_id": "U2-S78",
+          "text": "Best Arbitrage Mutual funds"
+        },
+        {
+          "sentence_id": "U2-S79",
+          "text": "Motilal Oswal Midcap Fund"
+        },
+        {
+          "sentence_id": "U2-S80",
+          "text": "ICICI Prudential Infrastructure Fund"
+        },
+        {
+          "sentence_id": "U2-S81",
+          "text": "Bandhan Nifty Alpha 50 Index Fund"
+        },
+        {
+          "sentence_id": "U2-S82",
+          "text": "Best Hybrid Mutual funds"
+        },
+        {
+          "sentence_id": "U2-S83",
+          "text": "Best ELSS Mutual funds"
+        },
+        {
+          "sentence_id": "U2-S84",
+          "text": "Best Dividend Yield Mutual funds"
+        },
+        {
+          "sentence_id": "U2-S85",
+          "text": "Nippon India Small Cap Fund"
+        },
+        {
+          "sentence_id": "U2-S86",
+          "text": "Mirae Asset ELSS Tax Saver Fund"
+        },
+        {
+          "sentence_id": "U2-S87",
+          "text": "Quant Infrastructure Fund"
+        },
+        {
+          "sentence_id": "U2-S88",
+          "text": "Mutual Funds Categories"
+        },
+        {
+          "sentence_id": "U2-S89",
+          "text": "Best MidCap Mutual funds"
+        },
+        {
+          "sentence_id": "U2-S90",
+          "text": "Best Sectoral Mutual funds"
+        },
+        {
+          "sentence_id": "U2-S91",
+          "text": "Best Aggressive Hybrid Mutual funds"
+        },
+        {
+          "sentence_id": "U2-S92",
+          "text": "Quant Small Cap Fund"
+        },
+        {
+          "sentence_id": "U2-S93",
+          "text": "SBI Magnum Children's Benefit Fund"
+        },
+        {
+          "sentence_id": "U2-S94",
+          "text": "UTI Nifty 50 Index Fund"
+        },
+        {
+          "sentence_id": "U2-S95",
+          "text": "Franklin India Multi Cap Fund"
+        },
+        {
+          "sentence_id": "U2-S96",
+          "text": "Groww Arbitrage Fund"
+        },
+        {
+          "sentence_id": "U2-S97",
+          "text": "Groww ELSS Tax Saver Fund"
+        },
+        {
+          "sentence_id": "U2-S98",
+          "text": "Groww Banking & Financial Services Fund"
+        },
+        {
+          "sentence_id": "U2-S99",
+          "text": "Groww Short Duration Fund"
+        },
+        {
+          "sentence_id": "U2-S100",
+          "text": "Groww Aggressive Hybrid Fund"
+        },
+        {
+          "sentence_id": "U2-S101",
+          "text": "Groww Nifty Smallcap 250 Index Fund"
+        },
+        {
+          "sentence_id": "U2-S102",
+          "text": "Groww Nifty India Defence ETF"
+        },
+        {
+          "sentence_id": "U2-S103",
+          "text": "Groww Dynamic Bond Fund"
+        },
+        {
+          "sentence_id": "U2-S104",
+          "text": "Groww Nifty Non Cyclical Consumer Index Fund"
+        },
+        {
+          "sentence_id": "U2-S105",
+          "text": "Groww Nifty India Railways PSU Index Fund"
+        },
+        {
+          "sentence_id": "U2-S106",
+          "text": "Groww Nifty India Railways ETF"
+        },
+        {
+          "sentence_id": "U2-S107",
+          "text": "Groww Large Cap Fund"
+        },
+        {
+          "sentence_id": "U2-S108",
+          "text": "Groww Overnight Fund"
+        },
+        {
+          "sentence_id": "U2-S109",
+          "text": "Groww Nifty EV & New Age Automotive ETF FoF"
+        },
+        {
+          "sentence_id": "U2-S110",
+          "text": "Groww Nifty 200 ETF FoF"
+        },
+        {
+          "sentence_id": "U2-S111",
+          "text": "Groww Nifty Total Market Index Fund"
+        },
+        {
+          "sentence_id": "U2-S112",
+          "text": "Groww Nifty India Defence ETF FoF"
+        },
+        {
+          "sentence_id": "U2-S113",
+          "text": "Brokerage Calculator"
+        },
+        {
+          "sentence_id": "U2-S114",
+          "text": "Home Loan EMI Calculator"
+        },
+        {
+          "sentence_id": "U2-S115",
+          "text": "Stock Average Calculator"
+        },
+        {
+          "sentence_id": "U2-S116",
+          "text": "Income Tax Calculator"
+        },
+        {
+          "sentence_id": "U2-S117",
+          "text": "Step-Up SIP Calculator"
+        },
+        {
+          "sentence_id": "U2-S118",
+          "text": "Car Loan EMI Calculator"
+        },
+        {
+          "sentence_id": "U2-S119",
+          "text": "How to Apply for an IPO"
+        },
+        {
+          "sentence_id": "U2-S120",
+          "text": "What is Grey Market Premium?"
+        },
+        {
+          "sentence_id": "U2-S121",
+          "text": "IPO Subscription Status"
+        },
+        {
+          "sentence_id": "U2-S122",
+          "text": "IPO Allotment Status"
+        },
+        {
+          "sentence_id": "U2-S123",
+          "text": "Terms and Conditions"
+        },
+        {
+          "sentence_id": "U2-S124",
+          "text": "Policies and Procedures"
+        },
+        {
+          "sentence_id": "U2-S125",
+          "text": "Regulatory & Other Info"
+        },
+        {
+          "sentence_id": "U2-S126",
+          "text": "Information Security Practices"
+        },
+        {
+          "sentence_id": "U2-S127",
+          "text": "Investor Charter and Grievance"
+        },
+        {
+          "sentence_id": "U2-S128",
+          "text": "Groww Pay - Terms of use"
+        },
+        {
+          "sentence_id": "U2-S129",
+          "text": "Groww Pay - Privacy policy"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "source_id": "U3",
+      "url": "https://groww.in/help/payments-&-withdrawals/payments-charges/why-is-my-brokerage-more-than-20-rupees--71",
+      "title": "Why is my brokerage more than 20 rupees? | Groww",
+      "status": "ok",
+      "http_status": 200,
+      "fetched_at": "2026-11-30T18:31:57+00:00",
+      "text_sha256": "48e8c58e0798ae1de78a1510a6849c6eb622a172737d363a3823821d8822d3f2",
+      "text": "Why is my brokerage more than 20 rupees? | Groww\nCustomer Support\nHelp and Support\nEn\n\u0939\u093f\nWhy is my brokerage more than 20 rupees?\nBrokerage Fees:\nEquity Trading:\nGroww charges the lower of \u20b920 or 0.1% of your trade value (the amount you buy or sell for). The minimum charge is lower of \u20b95 or 2.5% of your trade value\nF&O Trading:\nThe brokerage is a flat \u20b920 per order\nKeep in mind, if you place multiple orders in a day, your total brokerage fees can exceed \u20b920.\nYou can check out our complete pricing and charges by clicking the 'PRICING AND CHARGES' button.\nWas the answer helpful?\nPRICING AND CHARGES\nVaishnavi Tech Park, South Tower, 3rd Floor\nSarjapur Main Road, Bellandur, Bengaluru \u2013 560103\nKarnataka\nContact Us\nDownload the App\nGROWW\nAbout Us\nPricing\nBlog\nMedia & Press\nCareers\nHelp & Support\nTrust & Safety\nInvestor Relations\nPRODUCTS\nStocks\nF&O\nMTF\nETF\nIPO\nMutual Funds\nCommodities\nGroww Terminal\n915 Terminal\nStock Screens\nAlgo Trading\nGroww Charts\nGroww Digest\nDemat Account\nGroww AMC\nPMS\nBonds\nCredit\nUS Stocks\n\u00a9 2016-\n2026\nGroww. All rights reserved.\nVersion:\n8.2.3\nShare Market\nIndices\nF&O\nMutual Funds\nETFs\nFunds By Groww\nCalculators\nIPO\nMiscellaneous\nTop Gainers Stocks\n52 Weeks High Stocks\nTata Motors\nNHPC\nITC\nWipro\nBSE\nNTPC\nTop Losers Stocks\n52 Weeks Low Stocks\nIREDA\nState Bank of India\nAdani Power\nCDSL\nCochin Shipyard\nSJVN\nMost Traded Stocks\nStocks Market Calender\nTata Steel\nTata Power\nBharat Heavy Electricals\nIndian Oil Corporation\nHUDCO\nSAIL\nStocks Feed\nSuzlon Energy\nZomato (Eternal)\nYes Bank\nInfosys\nNBCC\nIRCTC\nShare Market Live Update\nFII DII Activity\nIRFC\nBharat Electronics\nHDFC Bank\nVedanta\nReliance Power\nJaiprakash Power Ventures\nStocks Sectors\nNIFTY 50\nNIFTY Midcap 100\nNIFTY 100\nUS Tech 100\nNIFTY Realty\nNikkei index\nSENSEX\nNIFTY Smallcap 100\nNIFTY Auto\nDow Jones Futures\nNIFTY PSU Bank\nNIFTY FMCG\nNIFTY BANK\nNIFTY MIDCAP 150\nKOSPI Index\nDow Jones Index\nGift Nifty\nBSE BANKEX\nIndia VIX\nNIFTY Pharma\nHANG SENG Index\nBSE 100\nFTSE 100 Index\nS&P 500\nNIFTY NEXT 50\nNIFTY Metal\nDAX Index\nNIFTY Fin Service\nCAC Index\nNifty Pvt Bank\nNIFTY Bank Options\nSBI Options\nBajaj Finance Options\nAxis Bank Options\nHindustan Unilever Options\nNIFTY Bank Futures\nFinnifty Futures\nITC Futures\nICICI Bank Futures\nBiocon Futures\nIndusind Bank Futures\nCrude Oil Mini Future Price\nGold Petal Future Price\nSilver Micro Future Price\nNickel Future Price\nNatural Gas Mini MCX Option Chain\nCopper MCX Option Chain\nNIFTY 50 Options\nHDFC Bank Options\nWipro  Options\nDLF Options\nREC  Options\nYes Bank Futures\nZomato Futures\nAshok Leyland Futures\nHDFC Bank Futures\nUPL Futures\nAdani Enterprises Futures\nGold Future Price\nNatural Gas Future Price\nZinc Future Price\nGold MCX Option Chain\nGold Mini MCX Option Chain\nCommodities Expiry Calendar\nBse Sensex Options\nTata Steel Options\nNTPC Options\nBajaj Auto Options\nIndusind Bank Options\nTata Motors Futures\nInfosys Futures\nAsian Paints Futures\nLupin Futures\nCipla Futures\nIDFC First Bank Futures\nGold Mini Future Price\nNatural Gas Mini Future Price\nCopper Future Price\nCrude Oil MCX Option Chain\nSilver MCX Option Chain\nFinnifty Options\nInfosys Options\nAsian Paints Options\nCoal India Options\nAshok Leyland Options\nTata Steel Futures\nBSE Sensex Futures\nWipro Futures\nDLF Futures\nBajaj Finance Futures\nPiramal Enterprises Futures\nGold Ten Future Price\nSilver Future Price\nAluminium Future Price\nCrude Oil Mini MCX Option Chain\nSilver Mini MCX Option Chain\nTata Motors Options\nITC Options\nICICI Bank Options\nAdani Enterprises Options\nNIFTY 50 Futures\nCoal India Futures\nAxis Bank Futures\nVedanta Futures\nReliance Industries Futures\nHindustan Copper Futures\nCrude Oil Future Price\nGold Guinea Future Price\nSilver Mini Future Price\nElectricity Future Price\nNatural Gas MCX Option Chain\nZinc MCX Option Chain\nMF Screener\nDebt Mutual Funds\nBest Multicap Mutual funds\nBest Contra Mutual funds\nBest Conservative Hybrid Mutual funds\nSBI Contra Fund\nNippon India Nifty 500 Momentum 50 Index Fund\nHDFC Balanced Advantage Fund\nQuant Mid Cap Fund\nBank of India Small Cap Fund\nQuant Multi Asset Fund\nNippon India\nTATA\nBandhan\nEdelweiss\nHSBC\nUnion\nQuantum\nShriram\nCompare Mutual Funds\nBest Debt Mutual funds\nBest Large Cap Mutual funds\nBest Value Oriented Mutual funds\nParag Parikh Flexi Cap Fund\nHDFC Mid Cap Opportunities Fund\nMotilal Oswal Nifty India Defence Index Fund\nICICI Prudential India Opportunities Fund\nKotak Small Cap Fund\nCanara Robeco Bluechip Equity Fund\nGrowwMF\nMotilal Oswal\nAditya Birla\nAxis\nBank of India\nBajaj Finserv\nHelios\nITI\nTrust\nMF Knowledge Centre\nBest Equity Mutual funds\nBest Small Cap Mutual funds\nBest Arbitrage Mutual funds\nMotilal Oswal Midcap Fund\nSBI Small Cap Fund\nHDFC Small Cap Fund\nKotak Multicap Fund\nICICI Prudential Infrastructure Fund\nBandhan Nifty Alpha 50 Index Fund\nSBI\nQuant\nMirae Asset\nDSP\nBaroda BNP Paribas\nMahindra Manulife\nSundaram\nSamco\nTaurus\nMutual Fund Houses\nBest Hybrid Mutual funds\nBest ELSS Mutual funds\nBest Dividend Yield Mutual funds\nNippon India Small Cap Fund\nHDFC Flexi Cap Fund\nTata Small Cap Fund\nTata Ethical Fund\nMirae Asset ELSS Tax Saver Fund\nQuant Infrastructure Fund\nHDFC\nPPFAS\nUTI\nKotak Mahindra\nZerodha\nInvesco\nNavi\nPGIM\nMutual Funds Categories\nBest MidCap Mutual funds\nBest Sectoral Mutual funds\nBest Aggressive Hybrid Mutual funds\nQuant Small Cap Fund\nSBI Magnum Children's Benefit Fund\nUTI Nifty 50 Index Fund\nJM Flexicap Fund\nHSBC Small Cap Fund\nFranklin India Multi Cap Fund\nICICI Prudential\nLIC\nCanara Robeco\nWhiteoak\nFranklin Templeton\nNJ\nJM\n360 One\nInternational\nSilver\nMidcap\nLiquid\nDebt\nIndex\nBank Nifty\nNifty IT\nEquity\nNifty 50\nNifty Metal\nNifty Auto\nCommodity\nNifty Next 50\nHealthcare\nGroww\nGold\nSensex\nDefence\nGroww Arbitrage Fund\nGroww ELSS Tax Saver Fund\nGroww Banking & Financial Services Fund\nGroww Gold ETF FOF\nGroww Gold ETF\nGroww Short Duration Fund\nGroww Aggressive Hybrid Fund\nGroww Nifty Smallcap 250 Index Fund\nGroww Multicap Fund\nGroww Nifty India Defence ETF\nGroww Liquid Fund\nGroww Dynamic Bond Fund\nGroww Nifty Non Cyclical Consumer Index Fund\nGroww Nifty India Railways PSU Index Fund\nGroww Nifty India Railways ETF\nGroww Large Cap Fund\nGroww Overnight Fund\nGroww Nifty EV & New Age Automotive ETF FoF\nGroww Nifty 200 ETF FoF\nGroww Value Fund\nGroww Nifty Total Market Index Fund\nGroww Nifty India Defence ETF FoF\nGroww Silver ETF\nSIP Calculator\nBrokerage Calculator\nRD Calculator\nHRA Calculator\nHome Loan EMI Calculator\nLumpsum Calculator\nMargin Calculator\nFD Calculator\nSalary Calculator\nROI Calculator\nSWP Calculator\nStock Average Calculator\nEPF Calculator\nTDS Calculator\nMF Calculator\nSSY Calculator\nIncome Tax Calculator\nEMI Calculator\nStep-Up SIP Calculator\nPPF Calculator\nGST Calculator\nCar Loan EMI Calculator\nWhat is IPO?\nHow to Apply for an IPO\nOpen IPOs\nWhat is Grey Market Premium?\nUpcoming IPOs\nMainboard IPOs\nClosed IPOs\nSME IPOs\nIPO Subscription Status\nIPO Allotment Status\nNFO\nPricing\nTrust & Safety\nGroww Digest\nMinor Demat Account\nIntraday\nBlog\nInvestor Relations\nInvest in Gold\nCorporate Bonds\nMedia & Press\nGold Rates\nInvest in Silver\nHUF Demat Account\nCareers\nSilver Rates\nSitemap\nAbout Us\nHelp & Support\nGlossary\nNRI Demat Account\nShow More\nOthers:\nNSE\nBSE\nMCX\nTerms and Conditions\nPolicies and Procedures\nRegulatory & Other Info\nPrivacy Policy\nDisclosure\nSMART ODR\nDownload Forms\nInformation Security Practices\nInvestor Charter and Grievance\nBug Bounty\nGroww Pay - Terms of use\nGroww Pay - Privacy policy\nGroww IFSC\nMutual Funds\n:\nA\nB\nC\nD\nE\nF\nG\nH\nI\nJ\nK\nL\nM\nN\nO\nP\nQ\nR\nS\nT\nU\nV\nW\nX\nY\nZ\nOthers\nStocks\n:\nA\nB\nC\nD\nE\nF\nG\nH\nI\nJ\nK\nL\nM\nN\nO\nP\nQ\nR\nS\nT\nU\nV\nW\nX\nY\nZ\nOthers",
+      "sentences": [
+        {
+          "sentence_id": "U3-S1",
+          "text": "Why is my brokerage more than 20 rupees?"
+        },
+        {
+          "sentence_id": "U3-S2",
+          "text": "Why is my brokerage more than 20 rupees?"
+        },
+        {
+          "sentence_id": "U3-S3",
+          "text": "Groww charges the lower of \u20b920 or 0.1% of your trade value (the amount you buy or sell for)."
+        },
+        {
+          "sentence_id": "U3-S4",
+          "text": "The minimum charge is lower of \u20b95 or 2.5% of your trade value"
+        },
+        {
+          "sentence_id": "U3-S5",
+          "text": "The brokerage is a flat \u20b920 per order"
+        },
+        {
+          "sentence_id": "U3-S6",
+          "text": "Keep in mind, if you place multiple orders in a day, your total brokerage fees can exceed \u20b920."
+        },
+        {
+          "sentence_id": "U3-S7",
+          "text": "You can check out our complete pricing and charges by clicking the 'PRICING AND CHARGES' button."
+        },
+        {
+          "sentence_id": "U3-S8",
+          "text": "Was the answer helpful?"
+        },
+        {
+          "sentence_id": "U3-S9",
+          "text": "Vaishnavi Tech Park, South Tower, 3rd Floor"
+        },
+        {
+          "sentence_id": "U3-S10",
+          "text": "Sarjapur Main Road, Bellandur, Bengaluru \u2013 560103"
+        },
+        {
+          "sentence_id": "U3-S11",
+          "text": "All rights reserved."
+        },
+        {
+          "sentence_id": "U3-S12",
+          "text": "52 Weeks High Stocks"
+        },
+        {
+          "sentence_id": "U3-S13",
+          "text": "Stocks Market Calender"
+        },
+        {
+          "sentence_id": "U3-S14",
+          "text": "Bharat Heavy Electricals"
+        },
+        {
+          "sentence_id": "U3-S15",
+          "text": "Indian Oil Corporation"
+        },
+        {
+          "sentence_id": "U3-S16",
+          "text": "Share Market Live Update"
+        },
+        {
+          "sentence_id": "U3-S17",
+          "text": "Jaiprakash Power Ventures"
+        },
+        {
+          "sentence_id": "U3-S18",
+          "text": "Bajaj Finance Options"
+        },
+        {
+          "sentence_id": "U3-S19",
+          "text": "Hindustan Unilever Options"
+        },
+        {
+          "sentence_id": "U3-S20",
+          "text": "Indusind Bank Futures"
+        },
+        {
+          "sentence_id": "U3-S21",
+          "text": "Crude Oil Mini Future Price"
+        },
+        {
+          "sentence_id": "U3-S22",
+          "text": "Gold Petal Future Price"
+        },
+        {
+          "sentence_id": "U3-S23",
+          "text": "Silver Micro Future Price"
+        },
+        {
+          "sentence_id": "U3-S24",
+          "text": "Natural Gas Mini MCX Option Chain"
+        },
+        {
+          "sentence_id": "U3-S25",
+          "text": "Copper MCX Option Chain"
+        },
+        {
+          "sentence_id": "U3-S26",
+          "text": "Ashok Leyland Futures"
+        },
+        {
+          "sentence_id": "U3-S27",
+          "text": "Adani Enterprises Futures"
+        },
+        {
+          "sentence_id": "U3-S28",
+          "text": "Natural Gas Future Price"
+        },
+        {
+          "sentence_id": "U3-S29",
+          "text": "Gold MCX Option Chain"
+        },
+        {
+          "sentence_id": "U3-S30",
+          "text": "Gold Mini MCX Option Chain"
+        },
+        {
+          "sentence_id": "U3-S31",
+          "text": "Commodities Expiry Calendar"
+        },
+        {
+          "sentence_id": "U3-S32",
+          "text": "Indusind Bank Options"
+        },
+        {
+          "sentence_id": "U3-S33",
+          "text": "Asian Paints Futures"
+        },
+        {
+          "sentence_id": "U3-S34",
+          "text": "IDFC First Bank Futures"
+        },
+        {
+          "sentence_id": "U3-S35",
+          "text": "Gold Mini Future Price"
+        },
+        {
+          "sentence_id": "U3-S36",
+          "text": "Natural Gas Mini Future Price"
+        },
+        {
+          "sentence_id": "U3-S37",
+          "text": "Crude Oil MCX Option Chain"
+        },
+        {
+          "sentence_id": "U3-S38",
+          "text": "Silver MCX Option Chain"
+        },
+        {
+          "sentence_id": "U3-S39",
+          "text": "Asian Paints Options"
+        },
+        {
+          "sentence_id": "U3-S40",
+          "text": "Ashok Leyland Options"
+        },
+        {
+          "sentence_id": "U3-S41",
+          "text": "Bajaj Finance Futures"
+        },
+        {
+          "sentence_id": "U3-S42",
+          "text": "Piramal Enterprises Futures"
+        },
+        {
+          "sentence_id": "U3-S43",
+          "text": "Gold Ten Future Price"
+        },
+        {
+          "sentence_id": "U3-S44",
+          "text": "Aluminium Future Price"
+        },
+        {
+          "sentence_id": "U3-S45",
+          "text": "Crude Oil Mini MCX Option Chain"
+        },
+        {
+          "sentence_id": "U3-S46",
+          "text": "Silver Mini MCX Option Chain"
+        },
+        {
+          "sentence_id": "U3-S47",
+          "text": "Adani Enterprises Options"
+        },
+        {
+          "sentence_id": "U3-S48",
+          "text": "Reliance Industries Futures"
+        },
+        {
+          "sentence_id": "U3-S49",
+          "text": "Hindustan Copper Futures"
+        },
+        {
+          "sentence_id": "U3-S50",
+          "text": "Crude Oil Future Price"
+        },
+        {
+          "sentence_id": "U3-S51",
+          "text": "Gold Guinea Future Price"
+        },
+        {
+          "sentence_id": "U3-S52",
+          "text": "Silver Mini Future Price"
+        },
+        {
+          "sentence_id": "U3-S53",
+          "text": "Electricity Future Price"
+        },
+        {
+          "sentence_id": "U3-S54",
+          "text": "Natural Gas MCX Option Chain"
+        },
+        {
+          "sentence_id": "U3-S55",
+          "text": "Zinc MCX Option Chain"
+        },
+        {
+          "sentence_id": "U3-S56",
+          "text": "Best Multicap Mutual funds"
+        },
+        {
+          "sentence_id": "U3-S57",
+          "text": "Best Contra Mutual funds"
+        },
+        {
+          "sentence_id": "U3-S58",
+          "text": "Best Conservative Hybrid Mutual funds"
+        },
+        {
+          "sentence_id": "U3-S59",
+          "text": "Nippon India Nifty 500 Momentum 50 Index Fund"
+        },
+        {
+          "sentence_id": "U3-S60",
+          "text": "HDFC Balanced Advantage Fund"
+        },
+        {
+          "sentence_id": "U3-S61",
+          "text": "Bank of India Small Cap Fund"
+        },
+        {
+          "sentence_id": "U3-S62",
+          "text": "Quant Multi Asset Fund"
+        },
+        {
+          "sentence_id": "U3-S63",
+          "text": "Compare Mutual Funds"
+        },
+        {
+          "sentence_id": "U3-S64",
+          "text": "Best Debt Mutual funds"
+        },
+        {
+          "sentence_id": "U3-S65",
+          "text": "Best Large Cap Mutual funds"
+        },
+        {
+          "sentence_id": "U3-S66",
+          "text": "Best Value Oriented Mutual funds"
+        },
+        {
+          "sentence_id": "U3-S67",
+          "text": "Parag Parikh Flexi Cap Fund"
+        },
+        {
+          "sentence_id": "U3-S68",
+          "text": "HDFC Mid Cap Opportunities Fund"
+        },
+        {
+          "sentence_id": "U3-S69",
+          "text": "Motilal Oswal Nifty India Defence Index Fund"
+        },
+        {
+          "sentence_id": "U3-S70",
+          "text": "ICICI Prudential India Opportunities Fund"
+        },
+        {
+          "sentence_id": "U3-S71",
+          "text": "Kotak Small Cap Fund"
+        },
+        {
+          "sentence_id": "U3-S72",
+          "text": "Canara Robeco Bluechip Equity Fund"
+        },
+        {
+          "sentence_id": "U3-S73",
+          "text": "Best Equity Mutual funds"
+        },
+        {
+          "sentence_id": "U3-S74",
+          "text": "Best Small Cap Mutual funds"
+        },
+        {
+          "sentence_id": "U3-S75",
+          "text": "Best Arbitrage Mutual funds"
+        },
+        {
+          "sentence_id": "U3-S76",
+          "text": "Motilal Oswal Midcap Fund"
+        },
+        {
+          "sentence_id": "U3-S77",
+          "text": "ICICI Prudential Infrastructure Fund"
+        },
+        {
+          "sentence_id": "U3-S78",
+          "text": "Bandhan Nifty Alpha 50 Index Fund"
+        },
+        {
+          "sentence_id": "U3-S79",
+          "text": "Best Hybrid Mutual funds"
+        },
+        {
+          "sentence_id": "U3-S80",
+          "text": "Best ELSS Mutual funds"
+        },
+        {
+          "sentence_id": "U3-S81",
+          "text": "Best Dividend Yield Mutual funds"
+        },
+        {
+          "sentence_id": "U3-S82",
+          "text": "Nippon India Small Cap Fund"
+        },
+        {
+          "sentence_id": "U3-S83",
+          "text": "Mirae Asset ELSS Tax Saver Fund"
+        },
+        {
+          "sentence_id": "U3-S84",
+          "text": "Quant Infrastructure Fund"
+        },
+        {
+          "sentence_id": "U3-S85",
+          "text": "Mutual Funds Categories"
+        },
+        {
+          "sentence_id": "U3-S86",
+          "text": "Best MidCap Mutual funds"
+        },
+        {
+          "sentence_id": "U3-S87",
+          "text": "Best Sectoral Mutual funds"
+        },
+        {
+          "sentence_id": "U3-S88",
+          "text": "Best Aggressive Hybrid Mutual funds"
+        },
+        {
+          "sentence_id": "U3-S89",
+          "text": "Quant Small Cap Fund"
+        },
+        {
+          "sentence_id": "U3-S90",
+          "text": "SBI Magnum Children's Benefit Fund"
+        },
+        {
+          "sentence_id": "U3-S91",
+          "text": "UTI Nifty 50 Index Fund"
+        },
+        {
+          "sentence_id": "U3-S92",
+          "text": "Franklin India Multi Cap Fund"
+        },
+        {
+          "sentence_id": "U3-S93",
+          "text": "Groww Arbitrage Fund"
+        },
+        {
+          "sentence_id": "U3-S94",
+          "text": "Groww ELSS Tax Saver Fund"
+        },
+        {
+          "sentence_id": "U3-S95",
+          "text": "Groww Banking & Financial Services Fund"
+        },
+        {
+          "sentence_id": "U3-S96",
+          "text": "Groww Short Duration Fund"
+        },
+        {
+          "sentence_id": "U3-S97",
+          "text": "Groww Aggressive Hybrid Fund"
+        },
+        {
+          "sentence_id": "U3-S98",
+          "text": "Groww Nifty Smallcap 250 Index Fund"
+        },
+        {
+          "sentence_id": "U3-S99",
+          "text": "Groww Nifty India Defence ETF"
+        },
+        {
+          "sentence_id": "U3-S100",
+          "text": "Groww Dynamic Bond Fund"
+        },
+        {
+          "sentence_id": "U3-S101",
+          "text": "Groww Nifty Non Cyclical Consumer Index Fund"
+        },
+        {
+          "sentence_id": "U3-S102",
+          "text": "Groww Nifty India Railways PSU Index Fund"
+        },
+        {
+          "sentence_id": "U3-S103",
+          "text": "Groww Nifty India Railways ETF"
+        },
+        {
+          "sentence_id": "U3-S104",
+          "text": "Groww Large Cap Fund"
+        },
+        {
+          "sentence_id": "U3-S105",
+          "text": "Groww Overnight Fund"
+        },
+        {
+          "sentence_id": "U3-S106",
+          "text": "Groww Nifty EV & New Age Automotive ETF FoF"
+        },
+        {
+          "sentence_id": "U3-S107",
+          "text": "Groww Nifty 200 ETF FoF"
+        },
+        {
+          "sentence_id": "U3-S108",
+          "text": "Groww Nifty Total Market Index Fund"
+        },
+        {
+          "sentence_id": "U3-S109",
+          "text": "Groww Nifty India Defence ETF FoF"
+        },
+        {
+          "sentence_id": "U3-S110",
+          "text": "Brokerage Calculator"
+        },
+        {
+          "sentence_id": "U3-S111",
+          "text": "Home Loan EMI Calculator"
+        },
+        {
+          "sentence_id": "U3-S112",
+          "text": "Stock Average Calculator"
+        },
+        {
+          "sentence_id": "U3-S113",
+          "text": "Income Tax Calculator"
+        },
+        {
+          "sentence_id": "U3-S114",
+          "text": "Step-Up SIP Calculator"
+        },
+        {
+          "sentence_id": "U3-S115",
+          "text": "Car Loan EMI Calculator"
+        },
+        {
+          "sentence_id": "U3-S116",
+          "text": "How to Apply for an IPO"
+        },
+        {
+          "sentence_id": "U3-S117",
+          "text": "What is Grey Market Premium?"
+        },
+        {
+          "sentence_id": "U3-S118",
+          "text": "IPO Subscription Status"
+        },
+        {
+          "sentence_id": "U3-S119",
+          "text": "IPO Allotment Status"
+        },
+        {
+          "sentence_id": "U3-S120",
+          "text": "Terms and Conditions"
+        },
+        {
+          "sentence_id": "U3-S121",
+          "text": "Policies and Procedures"
+        },
+        {
+          "sentence_id": "U3-S122",
+          "text": "Regulatory & Other Info"
+        },
+        {
+          "sentence_id": "U3-S123",
+          "text": "Information Security Practices"
+        },
+        {
+          "sentence_id": "U3-S124",
+          "text": "Investor Charter and Grievance"
+        },
+        {
+          "sentence_id": "U3-S125",
+          "text": "Groww Pay - Terms of use"
+        },
+        {
+          "sentence_id": "U3-S126",
+          "text": "Groww Pay - Privacy policy"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "source_id": "U4",
+      "url": "https://groww.in/help/stocks,-f&o,-ipo-&-mtf/order/what-amount-was-charged-for-my-order--86",
+      "title": "What amount was charged for my order? | Groww",
+      "status": "ok",
+      "http_status": 200,
+      "fetched_at": "2026-11-30T18:31:57+00:00",
+      "text_sha256": "f8c33116226d9dab528994c72305da89ddcced3c8678c18c4f39e41ade44cfb5",
+      "text": "What amount was charged for my order? | Groww\nCustomer Support\nHelp and Support\nEn\n\u0939\u093f\nWhat amount was charged for my order?\nTo check the charges for your order, follow these steps:\nVisit the Pricing Page\n: Click the button below to view detailed pricing information on Groww.\nCheck Contract Note\n: At the end of each trading day, you'll receive a contract note by email with all applicable charges. You can also download it from the 'Reports' section.\nPreview Charges Before Order\n: On the order card, check the approximate charges by looking at the dotted line below the required margin before placing the order.\nWas the answer helpful?\nPRICING SECTION\nCONTACT US\nVaishnavi Tech Park, South Tower, 3rd Floor\nSarjapur Main Road, Bellandur, Bengaluru \u2013 560103\nKarnataka\nContact Us\nDownload the App\nGROWW\nAbout Us\nPricing\nBlog\nMedia & Press\nCareers\nHelp & Support\nTrust & Safety\nInvestor Relations\nPRODUCTS\nStocks\nF&O\nMTF\nETF\nIPO\nMutual Funds\nCommodities\nGroww Terminal\n915 Terminal\nStock Screens\nAlgo Trading\nGroww Charts\nGroww Digest\nDemat Account\nGroww AMC\nPMS\nBonds\nCredit\nUS Stocks\n\u00a9 2016-\n2026\nGroww. All rights reserved.\nVersion:\n8.2.3\nShare Market\nIndices\nF&O\nMutual Funds\nETFs\nFunds By Groww\nCalculators\nIPO\nMiscellaneous\nTop Gainers Stocks\n52 Weeks High Stocks\nTata Motors\nNHPC\nITC\nWipro\nBSE\nNTPC\nTop Losers Stocks\n52 Weeks Low Stocks\nIREDA\nState Bank of India\nAdani Power\nCDSL\nCochin Shipyard\nSJVN\nMost Traded Stocks\nStocks Market Calender\nTata Steel\nTata Power\nBharat Heavy Electricals\nIndian Oil Corporation\nHUDCO\nSAIL\nStocks Feed\nSuzlon Energy\nZomato (Eternal)\nYes Bank\nInfosys\nNBCC\nIRCTC\nShare Market Live Update\nFII DII Activity\nIRFC\nBharat Electronics\nHDFC Bank\nVedanta\nReliance Power\nJaiprakash Power Ventures\nStocks Sectors\nNIFTY 50\nNIFTY Midcap 100\nNIFTY 100\nUS Tech 100\nNIFTY Realty\nNikkei index\nSENSEX\nNIFTY Smallcap 100\nNIFTY Auto\nDow Jones Futures\nNIFTY PSU Bank\nNIFTY FMCG\nNIFTY BANK\nNIFTY MIDCAP 150\nKOSPI Index\nDow Jones Index\nGift Nifty\nBSE BANKEX\nIndia VIX\nNIFTY Pharma\nHANG SENG Index\nBSE 100\nFTSE 100 Index\nS&P 500\nNIFTY NEXT 50\nNIFTY Metal\nDAX Index\nNIFTY Fin Service\nCAC Index\nNifty Pvt Bank\nNIFTY Bank Options\nSBI Options\nBajaj Finance Options\nAxis Bank Options\nHindustan Unilever Options\nNIFTY Bank Futures\nFinnifty Futures\nITC Futures\nICICI Bank Futures\nBiocon Futures\nIndusind Bank Futures\nCrude Oil Mini Future Price\nGold Petal Future Price\nSilver Micro Future Price\nNickel Future Price\nNatural Gas Mini MCX Option Chain\nCopper MCX Option Chain\nNIFTY 50 Options\nHDFC Bank Options\nWipro  Options\nDLF Options\nREC  Options\nYes Bank Futures\nZomato Futures\nAshok Leyland Futures\nHDFC Bank Futures\nUPL Futures\nAdani Enterprises Futures\nGold Future Price\nNatural Gas Future Price\nZinc Future Price\nGold MCX Option Chain\nGold Mini MCX Option Chain\nCommodities Expiry Calendar\nBse Sensex Options\nTata Steel Options\nNTPC Options\nBajaj Auto Options\nIndusind Bank Options\nTata Motors Futures\nInfosys Futures\nAsian Paints Futures\nLupin Futures\nCipla Futures\nIDFC First Bank Futures\nGold Mini Future Price\nNatural Gas Mini Future Price\nCopper Future Price\nCrude Oil MCX Option Chain\nSilver MCX Option Chain\nFinnifty Options\nInfosys Options\nAsian Paints Options\nCoal India Options\nAshok Leyland Options\nTata Steel Futures\nBSE Sensex Futures\nWipro Futures\nDLF Futures\nBajaj Finance Futures\nPiramal Enterprises Futures\nGold Ten Future Price\nSilver Future Price\nAluminium Future Price\nCrude Oil Mini MCX Option Chain\nSilver Mini MCX Option Chain\nTata Motors Options\nITC Options\nICICI Bank Options\nAdani Enterprises Options\nNIFTY 50 Futures\nCoal India Futures\nAxis Bank Futures\nVedanta Futures\nReliance Industries Futures\nHindustan Copper Futures\nCrude Oil Future Price\nGold Guinea Future Price\nSilver Mini Future Price\nElectricity Future Price\nNatural Gas MCX Option Chain\nZinc MCX Option Chain\nMF Screener\nDebt Mutual Funds\nBest Multicap Mutual funds\nBest Contra Mutual funds\nBest Conservative Hybrid Mutual funds\nSBI Contra Fund\nNippon India Nifty 500 Momentum 50 Index Fund\nHDFC Balanced Advantage Fund\nQuant Mid Cap Fund\nBank of India Small Cap Fund\nQuant Multi Asset Fund\nNippon India\nTATA\nBandhan\nEdelweiss\nHSBC\nUnion\nQuantum\nShriram\nCompare Mutual Funds\nBest Debt Mutual funds\nBest Large Cap Mutual funds\nBest Value Oriented Mutual funds\nParag Parikh Flexi Cap Fund\nHDFC Mid Cap Opportunities Fund\nMotilal Oswal Nifty India Defence Index Fund\nICICI Prudential India Opportunities Fund\nKotak Small Cap Fund\nCanara Robeco Bluechip Equity Fund\nGrowwMF\nMotilal Oswal\nAditya Birla\nAxis\nBank of India\nBajaj Finserv\nHelios\nITI\nTrust\nMF Knowledge Centre\nBest Equity Mutual funds\nBest Small Cap Mutual funds\nBest Arbitrage Mutual funds\nMotilal Oswal Midcap Fund\nSBI Small Cap Fund\nHDFC Small Cap Fund\nKotak Multicap Fund\nICICI Prudential Infrastructure Fund\nBandhan Nifty Alpha 50 Index Fund\nSBI\nQuant\nMirae Asset\nDSP\nBaroda BNP Paribas\nMahindra Manulife\nSundaram\nSamco\nTaurus\nMutual Fund Houses\nBest Hybrid Mutual funds\nBest ELSS Mutual funds\nBest Dividend Yield Mutual funds\nNippon India Small Cap Fund\nHDFC Flexi Cap Fund\nTata Small Cap Fund\nTata Ethical Fund\nMirae Asset ELSS Tax Saver Fund\nQuant Infrastructure Fund\nHDFC\nPPFAS\nUTI\nKotak Mahindra\nZerodha\nInvesco\nNavi\nPGIM\nMutual Funds Categories\nBest MidCap Mutual funds\nBest Sectoral Mutual funds\nBest Aggressive Hybrid Mutual funds\nQuant Small Cap Fund\nSBI Magnum Children's Benefit Fund\nUTI Nifty 50 Index Fund\nJM Flexicap Fund\nHSBC Small Cap Fund\nFranklin India Multi Cap Fund\nICICI Prudential\nLIC\nCanara Robeco\nWhiteoak\nFranklin Templeton\nNJ\nJM\n360 One\nInternational\nSilver\nMidcap\nLiquid\nDebt\nIndex\nBank Nifty\nNifty IT\nEquity\nNifty 50\nNifty Metal\nNifty Auto\nCommodity\nNifty Next 50\nHealthcare\nGroww\nGold\nSensex\nDefence\nGroww Arbitrage Fund\nGroww ELSS Tax Saver Fund\nGroww Banking & Financial Services Fund\nGroww Gold ETF FOF\nGroww Gold ETF\nGroww Short Duration Fund\nGroww Aggressive Hybrid Fund\nGroww Nifty Smallcap 250 Index Fund\nGroww Multicap Fund\nGroww Nifty India Defence ETF\nGroww Liquid Fund\nGroww Dynamic Bond Fund\nGroww Nifty Non Cyclical Consumer Index Fund\nGroww Nifty India Railways PSU Index Fund\nGroww Nifty India Railways ETF\nGroww Large Cap Fund\nGroww Overnight Fund\nGroww Nifty EV & New Age Automotive ETF FoF\nGroww Nifty 200 ETF FoF\nGroww Value Fund\nGroww Nifty Total Market Index Fund\nGroww Nifty India Defence ETF FoF\nGroww Silver ETF\nSIP Calculator\nBrokerage Calculator\nRD Calculator\nHRA Calculator\nHome Loan EMI Calculator\nLumpsum Calculator\nMargin Calculator\nFD Calculator\nSalary Calculator\nROI Calculator\nSWP Calculator\nStock Average Calculator\nEPF Calculator\nTDS Calculator\nMF Calculator\nSSY Calculator\nIncome Tax Calculator\nEMI Calculator\nStep-Up SIP Calculator\nPPF Calculator\nGST Calculator\nCar Loan EMI Calculator\nWhat is IPO?\nHow to Apply for an IPO\nOpen IPOs\nWhat is Grey Market Premium?\nUpcoming IPOs\nMainboard IPOs\nClosed IPOs\nSME IPOs\nIPO Subscription Status\nIPO Allotment Status\nNFO\nPricing\nTrust & Safety\nGroww Digest\nMinor Demat Account\nIntraday\nBlog\nInvestor Relations\nInvest in Gold\nCorporate Bonds\nMedia & Press\nGold Rates\nInvest in Silver\nHUF Demat Account\nCareers\nSilver Rates\nSitemap\nAbout Us\nHelp & Support\nGlossary\nNRI Demat Account\nShow More\nOthers:\nNSE\nBSE\nMCX\nTerms and Conditions\nPolicies and Procedures\nRegulatory & Other Info\nPrivacy Policy\nDisclosure\nSMART ODR\nDownload Forms\nInformation Security Practices\nInvestor Charter and Grievance\nBug Bounty\nGroww Pay - Terms of use\nGroww Pay - Privacy policy\nGroww IFSC\nMutual Funds\n:\nA\nB\nC\nD\nE\nF\nG\nH\nI\nJ\nK\nL\nM\nN\nO\nP\nQ\nR\nS\nT\nU\nV\nW\nX\nY\nZ\nOthers\nStocks\n:\nA\nB\nC\nD\nE\nF\nG\nH\nI\nJ\nK\nL\nM\nN\nO\nP\nQ\nR\nS\nT\nU\nV\nW\nX\nY\nZ\nOthers",
+      "sentences": [
+        {
+          "sentence_id": "U4-S1",
+          "text": "What amount was charged for my order?"
+        },
+        {
+          "sentence_id": "U4-S2",
+          "text": "What amount was charged for my order?"
+        },
+        {
+          "sentence_id": "U4-S3",
+          "text": "To check the charges for your order, follow these steps:"
+        },
+        {
+          "sentence_id": "U4-S4",
+          "text": "Visit the Pricing Page"
+        },
+        {
+          "sentence_id": "U4-S5",
+          "text": ": Click the button below to view detailed pricing information on Groww."
+        },
+        {
+          "sentence_id": "U4-S6",
+          "text": ": At the end of each trading day, you'll receive a contract note by email with all applicable charges."
+        },
+        {
+          "sentence_id": "U4-S7",
+          "text": "You can also download it from the 'Reports' section."
+        },
+        {
+          "sentence_id": "U4-S8",
+          "text": "Preview Charges Before Order"
+        },
+        {
+          "sentence_id": "U4-S9",
+          "text": ": On the order card, check the approximate charges by looking at the dotted line below the required margin before placing the order."
+        },
+        {
+          "sentence_id": "U4-S10",
+          "text": "Was the answer helpful?"
+        },
+        {
+          "sentence_id": "U4-S11",
+          "text": "Vaishnavi Tech Park, South Tower, 3rd Floor"
+        },
+        {
+          "sentence_id": "U4-S12",
+          "text": "Sarjapur Main Road, Bellandur, Bengaluru \u2013 560103"
+        },
+        {
+          "sentence_id": "U4-S13",
+          "text": "All rights reserved."
+        },
+        {
+          "sentence_id": "U4-S14",
+          "text": "52 Weeks High Stocks"
+        },
+        {
+          "sentence_id": "U4-S15",
+          "text": "Stocks Market Calender"
+        },
+        {
+          "sentence_id": "U4-S16",
+          "text": "Bharat Heavy Electricals"
+        },
+        {
+          "sentence_id": "U4-S17",
+          "text": "Indian Oil Corporation"
+        },
+        {
+          "sentence_id": "U4-S18",
+          "text": "Share Market Live Update"
+        },
+        {
+          "sentence_id": "U4-S19",
+          "text": "Jaiprakash Power Ventures"
+        },
+        {
+          "sentence_id": "U4-S20",
+          "text": "Bajaj Finance Options"
+        },
+        {
+          "sentence_id": "U4-S21",
+          "text": "Hindustan Unilever Options"
+        },
+        {
+          "sentence_id": "U4-S22",
+          "text": "Indusind Bank Futures"
+        },
+        {
+          "sentence_id": "U4-S23",
+          "text": "Crude Oil Mini Future Price"
+        },
+        {
+          "sentence_id": "U4-S24",
+          "text": "Gold Petal Future Price"
+        },
+        {
+          "sentence_id": "U4-S25",
+          "text": "Silver Micro Future Price"
+        },
+        {
+          "sentence_id": "U4-S26",
+          "text": "Natural Gas Mini MCX Option Chain"
+        },
+        {
+          "sentence_id": "U4-S27",
+          "text": "Copper MCX Option Chain"
+        },
+        {
+          "sentence_id": "U4-S28",
+          "text": "Ashok Leyland Futures"
+        },
+        {
+          "sentence_id": "U4-S29",
+          "text": "Adani Enterprises Futures"
+        },
+        {
+          "sentence_id": "U4-S30",
+          "text": "Natural Gas Future Price"
+        },
+        {
+          "sentence_id": "U4-S31",
+          "text": "Gold MCX Option Chain"
+        },
+        {
+          "sentence_id": "U4-S32",
+          "text": "Gold Mini MCX Option Chain"
+        },
+        {
+          "sentence_id": "U4-S33",
+          "text": "Commodities Expiry Calendar"
+        },
+        {
+          "sentence_id": "U4-S34",
+          "text": "Indusind Bank Options"
+        },
+        {
+          "sentence_id": "U4-S35",
+          "text": "Asian Paints Futures"
+        },
+        {
+          "sentence_id": "U4-S36",
+          "text": "IDFC First Bank Futures"
+        },
+        {
+          "sentence_id": "U4-S37",
+          "text": "Gold Mini Future Price"
+        },
+        {
+          "sentence_id": "U4-S38",
+          "text": "Natural Gas Mini Future Price"
+        },
+        {
+          "sentence_id": "U4-S39",
+          "text": "Crude Oil MCX Option Chain"
+        },
+        {
+          "sentence_id": "U4-S40",
+          "text": "Silver MCX Option Chain"
+        },
+        {
+          "sentence_id": "U4-S41",
+          "text": "Asian Paints Options"
+        },
+        {
+          "sentence_id": "U4-S42",
+          "text": "Ashok Leyland Options"
+        },
+        {
+          "sentence_id": "U4-S43",
+          "text": "Bajaj Finance Futures"
+        },
+        {
+          "sentence_id": "U4-S44",
+          "text": "Piramal Enterprises Futures"
+        },
+        {
+          "sentence_id": "U4-S45",
+          "text": "Gold Ten Future Price"
+        },
+        {
+          "sentence_id": "U4-S46",
+          "text": "Aluminium Future Price"
+        },
+        {
+          "sentence_id": "U4-S47",
+          "text": "Crude Oil Mini MCX Option Chain"
+        },
+        {
+          "sentence_id": "U4-S48",
+          "text": "Silver Mini MCX Option Chain"
+        },
+        {
+          "sentence_id": "U4-S49",
+          "text": "Adani Enterprises Options"
+        },
+        {
+          "sentence_id": "U4-S50",
+          "text": "Reliance Industries Futures"
+        },
+        {
+          "sentence_id": "U4-S51",
+          "text": "Hindustan Copper Futures"
+        },
+        {
+          "sentence_id": "U4-S52",
+          "text": "Crude Oil Future Price"
+        },
+        {
+          "sentence_id": "U4-S53",
+          "text": "Gold Guinea Future Price"
+        },
+        {
+          "sentence_id": "U4-S54",
+          "text": "Silver Mini Future Price"
+        },
+        {
+          "sentence_id": "U4-S55",
+          "text": "Electricity Future Price"
+        },
+        {
+          "sentence_id": "U4-S56",
+          "text": "Natural Gas MCX Option Chain"
+        },
+        {
+          "sentence_id": "U4-S57",
+          "text": "Zinc MCX Option Chain"
+        },
+        {
+          "sentence_id": "U4-S58",
+          "text": "Best Multicap Mutual funds"
+        },
+        {
+          "sentence_id": "U4-S59",
+          "text": "Best Contra Mutual funds"
+        },
+        {
+          "sentence_id": "U4-S60",
+          "text": "Best Conservative Hybrid Mutual funds"
+        },
+        {
+          "sentence_id": "U4-S61",
+          "text": "Nippon India Nifty 500 Momentum 50 Index Fund"
+        },
+        {
+          "sentence_id": "U4-S62",
+          "text": "HDFC Balanced Advantage Fund"
+        },
+        {
+          "sentence_id": "U4-S63",
+          "text": "Bank of India Small Cap Fund"
+        },
+        {
+          "sentence_id": "U4-S64",
+          "text": "Quant Multi Asset Fund"
+        },
+        {
+          "sentence_id": "U4-S65",
+          "text": "Compare Mutual Funds"
+        },
+        {
+          "sentence_id": "U4-S66",
+          "text": "Best Debt Mutual funds"
+        },
+        {
+          "sentence_id": "U4-S67",
+          "text": "Best Large Cap Mutual funds"
+        },
+        {
+          "sentence_id": "U4-S68",
+          "text": "Best Value Oriented Mutual funds"
+        },
+        {
+          "sentence_id": "U4-S69",
+          "text": "Parag Parikh Flexi Cap Fund"
+        },
+        {
+          "sentence_id": "U4-S70",
+          "text": "HDFC Mid Cap Opportunities Fund"
+        },
+        {
+          "sentence_id": "U4-S71",
+          "text": "Motilal Oswal Nifty India Defence Index Fund"
+        },
+        {
+          "sentence_id": "U4-S72",
+          "text": "ICICI Prudential India Opportunities Fund"
+        },
+        {
+          "sentence_id": "U4-S73",
+          "text": "Kotak Small Cap Fund"
+        },
+        {
+          "sentence_id": "U4-S74",
+          "text": "Canara Robeco Bluechip Equity Fund"
+        },
+        {
+          "sentence_id": "U4-S75",
+          "text": "Best Equity Mutual funds"
+        },
+        {
+          "sentence_id": "U4-S76",
+          "text": "Best Small Cap Mutual funds"
+        },
+        {
+          "sentence_id": "U4-S77",
+          "text": "Best Arbitrage Mutual funds"
+        },
+        {
+          "sentence_id": "U4-S78",
+          "text": "Motilal Oswal Midcap Fund"
+        },
+        {
+          "sentence_id": "U4-S79",
+          "text": "ICICI Prudential Infrastructure Fund"
+        },
+        {
+          "sentence_id": "U4-S80",
+          "text": "Bandhan Nifty Alpha 50 Index Fund"
+        },
+        {
+          "sentence_id": "U4-S81",
+          "text": "Best Hybrid Mutual funds"
+        },
+        {
+          "sentence_id": "U4-S82",
+          "text": "Best ELSS Mutual funds"
+        },
+        {
+          "sentence_id": "U4-S83",
+          "text": "Best Dividend Yield Mutual funds"
+        },
+        {
+          "sentence_id": "U4-S84",
+          "text": "Nippon India Small Cap Fund"
+        },
+        {
+          "sentence_id": "U4-S85",
+          "text": "Mirae Asset ELSS Tax Saver Fund"
+        },
+        {
+          "sentence_id": "U4-S86",
+          "text": "Quant Infrastructure Fund"
+        },
+        {
+          "sentence_id": "U4-S87",
+          "text": "Mutual Funds Categories"
+        },
+        {
+          "sentence_id": "U4-S88",
+          "text": "Best MidCap Mutual funds"
+        },
+        {
+          "sentence_id": "U4-S89",
+          "text": "Best Sectoral Mutual funds"
+        },
+        {
+          "sentence_id": "U4-S90",
+          "text": "Best Aggressive Hybrid Mutual funds"
+        },
+        {
+          "sentence_id": "U4-S91",
+          "text": "Quant Small Cap Fund"
+        },
+        {
+          "sentence_id": "U4-S92",
+          "text": "SBI Magnum Children's Benefit Fund"
+        },
+        {
+          "sentence_id": "U4-S93",
+          "text": "UTI Nifty 50 Index Fund"
+        },
+        {
+          "sentence_id": "U4-S94",
+          "text": "Franklin India Multi Cap Fund"
+        },
+        {
+          "sentence_id": "U4-S95",
+          "text": "Groww Arbitrage Fund"
+        },
+        {
+          "sentence_id": "U4-S96",
+          "text": "Groww ELSS Tax Saver Fund"
+        },
+        {
+          "sentence_id": "U4-S97",
+          "text": "Groww Banking & Financial Services Fund"
+        },
+        {
+          "sentence_id": "U4-S98",
+          "text": "Groww Short Duration Fund"
+        },
+        {
+          "sentence_id": "U4-S99",
+          "text": "Groww Aggressive Hybrid Fund"
+        },
+        {
+          "sentence_id": "U4-S100",
+          "text": "Groww Nifty Smallcap 250 Index Fund"
+        },
+        {
+          "sentence_id": "U4-S101",
+          "text": "Groww Nifty India Defence ETF"
+        },
+        {
+          "sentence_id": "U4-S102",
+          "text": "Groww Dynamic Bond Fund"
+        },
+        {
+          "sentence_id": "U4-S103",
+          "text": "Groww Nifty Non Cyclical Consumer Index Fund"
+        },
+        {
+          "sentence_id": "U4-S104",
+          "text": "Groww Nifty India Railways PSU Index Fund"
+        },
+        {
+          "sentence_id": "U4-S105",
+          "text": "Groww Nifty India Railways ETF"
+        },
+        {
+          "sentence_id": "U4-S106",
+          "text": "Groww Large Cap Fund"
+        },
+        {
+          "sentence_id": "U4-S107",
+          "text": "Groww Overnight Fund"
+        },
+        {
+          "sentence_id": "U4-S108",
+          "text": "Groww Nifty EV & New Age Automotive ETF FoF"
+        },
+        {
+          "sentence_id": "U4-S109",
+          "text": "Groww Nifty 200 ETF FoF"
+        },
+        {
+          "sentence_id": "U4-S110",
+          "text": "Groww Nifty Total Market Index Fund"
+        },
+        {
+          "sentence_id": "U4-S111",
+          "text": "Groww Nifty India Defence ETF FoF"
+        },
+        {
+          "sentence_id": "U4-S112",
+          "text": "Brokerage Calculator"
+        },
+        {
+          "sentence_id": "U4-S113",
+          "text": "Home Loan EMI Calculator"
+        },
+        {
+          "sentence_id": "U4-S114",
+          "text": "Stock Average Calculator"
+        },
+        {
+          "sentence_id": "U4-S115",
+          "text": "Income Tax Calculator"
+        },
+        {
+          "sentence_id": "U4-S116",
+          "text": "Step-Up SIP Calculator"
+        },
+        {
+          "sentence_id": "U4-S117",
+          "text": "Car Loan EMI Calculator"
+        },
+        {
+          "sentence_id": "U4-S118",
+          "text": "How to Apply for an IPO"
+        },
+        {
+          "sentence_id": "U4-S119",
+          "text": "What is Grey Market Premium?"
+        },
+        {
+          "sentence_id": "U4-S120",
+          "text": "IPO Subscription Status"
+        },
+        {
+          "sentence_id": "U4-S121",
+          "text": "IPO Allotment Status"
+        },
+        {
+          "sentence_id": "U4-S122",
+          "text": "Terms and Conditions"
+        },
+        {
+          "sentence_id": "U4-S123",
+          "text": "Policies and Procedures"
+        },
+        {
+          "sentence_id": "U4-S124",
+          "text": "Regulatory & Other Info"
+        },
+        {
+          "sentence_id": "U4-S125",
+          "text": "Information Security Practices"
+        },
+        {
+          "sentence_id": "U4-S126",
+          "text": "Investor Charter and Grievance"
+        },
+        {
+          "sentence_id": "U4-S127",
+          "text": "Groww Pay - Terms of use"
+        },
+        {
+          "sentence_id": "U4-S128",
+          "text": "Groww Pay - Privacy policy"
+        }
+      ],
+      "error": ""
+    },
+    {
+      "source_id": "U5",
+      "url": "https://www.sebi.gov.in/sebi_data/commondocs/98203a_h.html",
+      "title": "",
+      "status": "ok",
+      "http_status": 200,
+      "fetched_at": "2026-11-30T18:31:58+00:00",
+      "text_sha256": "f1c52c9983fef876aa905b7cade6d913e35398239e8c9eecc92b4b34c34f3463",
+      "text": "Press Release\nA Quick Reference Guide For Investors\nSecurities and Exchange Board of India\nMumbai - 400 021\nDear Investor,\nNow that you have become a stakeholder in a listed company, we welcome  you to the securities market. Securities and Exchange Board of India, a  statutory body constituted by the Government of India, stands committed  to the assigned objective of\nprotecting investors in the securities  market.\nEnsuring disclosure of\nfull, fair and adequate information\nhas  been the hallmark of our regulatory principle. In continuation of our efforts  in that direction, we thought it fit and timely to write to you making  you aware of\nthe rights that you have as a stakeholder in a company,\nthe responsibilities that are cast on you,\nthe risks that you have assumed,\nthe procedures relating to trading and transfer of the securities and\nthe remedies for problems that you may encounter.\nWe hope that this material will give you appropriate guidance, though in  brief, whenever you have a question in your mind. For detailed guidance,  you may approach your broker, the investor service centres of the stock  exchanges, and of course, the Investor Guidance Division of the Securities  and Exchange Board of India.\nSecurities and Exchange Board of India\nRisk Revisited\nWhen you invested, you did so with certain expectations about the performance  of the company, the prospects of income from and/or the capital growth  of the securities that you now hold, the corporate benefits that may accrue  to you etc.\nWhile making that investment decision, you should have, obviously, taken  note of and duly evaluated the attendant risks that go with such expectations.\nYou would remember that one such risk is that your expectations on income  and/or growth may not materialise.\nYou would also recall that if you are an investor in the debt instruments,  you can have recourse against the company, besides the market, for redeeming  them. But, as an equity holder of a company, in order to realise the value  of such investment, you have recourse only to the market.\nAnd you would recollect that the dis-investment may result in capital  losses also.\nFurther, you would have also noted that apart from the above mentioned  investment risks, you also face the risk of running into problems with  the trading and transfer of the securities.\nYour Rights\nAs a shareholder in a company, you enjoy certain rights, which are  as follows:\nto receive the share certificates, on allotment or transfer as the case  may be, in due time.\nto receive copies of the abridged Annual Report, the Balance sheet and  the P&L A/c and the Auditor\u2019s Report.\nto participate and vote in General Meetings either personally or through  proxies.\nto receive Dividends in due time once approved in General Meetings.\nTo receive corporate benefits like rights, bonus etc. once approved.\nto apply to Company Law Board(CLB) to call or direct the Annual General  Meeting.\nto inspect the minute books of the General Meetings and to receive copies  thereof.\nto proceed against the company by way of civil or criminal proceedings.\nto apply for the winding-up of the Company.\nto receive the residual proceeds\nBesides the above rights which you enjoy as an individual shareholder,  you also enjoy the following rights as a group\nto requisition an Extra-ordinary General Meeting.\nto demand a poll on any resolution.\nto apply to CLB to investigate the affairs of the company.\nto apply to CLB for relief in cases of oppression and/or mismanagement.\nAs a debenture-holder, you have the right\nto receive interest/ redemption in due time.\nto receive a copy of the trust deed on request.\nto apply for winding up of the company if the company fails to pay its  debt.\nto approach the Debenture trustee with your grievance.\nYou may note that the above mentioned rights may not necessarily be absolute.  For example, the right to transfer securities is subject to the company\u2019s  right to refuse transfer as per statutory provisions.\nYour Responsibilities\nWhile you may be happy to note that you have so many rights as a stakeholder  in the company, that should not lead you to complacency ; because you have  also certain responsibilities to discharge. To be specific,\nto remain informed\nto be vigilant\nto participate and vote in general meetings.\nto exercise your rights on your own or as a group\nTrading of securities\nYou have the right to sell the securities that you hold at a price and  time that you may choose. You can do so personally with another person  or through a recognised stock exchange. Similarly you have the right to  buy securities from anyone or through a recognised stock exchange at a  mutually acceptable price and time.\nWhether it is a sale or purchase of securities, effected directly by  you or through an exchange, all trades should be executed by a valid, duly  completed and stamped transfer deed.\nIf you choose to deal (buy or sell) directly with another person, you  are exposed to counter party risk, i.e., the risk of non-performance by  that party. However, if you deal through a stock exchange, this counter  party risk is reduced due to trade/settlement guarantee offered by the  stock exchange mechanism. Further, you also have certain protections against  defaults by your broker.\nWhen you operate through an exchange, you have the right to receive  the best price prevailing at that time for the trade and the right to receive  the money or the shares on time. You also have the right to receive a contract  note from the broker confirming the trade and indicating the time of execution  of the order and other necessary details of the trade. You also have the  right to receive good delivery and the right to insist on rectification  of bad delivery. If you have a dispute with your broker, you can resolve  it through arbitration under the aegis of the exchange.\nIf you decide to operate through an exchange, you have to avail the  services of a SEBI registered broker/sub-broker. You have to enter into  a broker-client agreement and file a client registration form. Since the  contract note is a legally enforceable document, you should insist on receiving  it. You have the obligation to deliver the shares in case of sale or pay  the money in case of purchase within the time prescribed. In case of bad  delivery of securities by you, you have the responsibility to rectify them  or replace them with good ones.\nTransfer of securities\nTransfer of securities mean that the company has recorded in its books,  a change in the title of ownership of the securities effected either privately  or through an exchange transaction.\nTo effect a transfer, the securities should be sent to the company along  with a valid, duly executed and stamped transfer deed duly signed by or  on behalf of the transferor (seller) and transferee (buyer). It would be  a good idea to retain photo-copies of the securities and the transfer deed  when they are sent to the company for transfer. It is essential that you  send them by registered post with acknowledgement due and watch out for  the receipt of the acknowledgement card. If you do not receive the confirmation  of receipt within a reasonable period, you should immediately approach  the postal authorities for confirmation.\nSometimes, for your own convenience, you may choose not to transfer  the securities immediately. This may facilitate easy and quick selling  of the securities. In that case you should take care that the transfer  deed remains valid. However, in order to avail the corporate benefits like  the Dividends, Bonus or Rights from the company, it is essential that you  get the securities transferred in your name.\nOn receipt of your request for transfer, the company proceeds to transfer  the securities as per provisions of the law. In case they cannot effect  the transfer, the company returns back the securities giving details of  the grounds under which the transfer could not be effected. This is known  as Company Objection.\nWhen you happen to receive a company objection for transfer, you should  proceed to get the errors/ discrepancies corrected. You may have to contact  the transferor (the seller) either directly or through your broker for  rectification or replacement with good securities. Then you can resubmit  the securities and the transfer deed to the company for effecting the transfer.\nIn case you are unable to get the errors rectified or get them replaced,  you have recourse to the seller and his broker through the stock exchange  to get back your money. However, if you had transacted directly with the  seller originally, you have to settle the matter with the seller directly.\nSometimes, your securities may be lost or misplaced. You should immediately  request the company to record a stop transfer of the securities and simultaneously  apply for issue of duplicate securities. For effecting stop transfer, the  company may require you to produce a court order or the copy of the FIR  filed by you with the Police Further, to issue duplicate securities to  you, the company may require you to submit indemnity bonds, affidavit,  sureties etc. besides issue of a public notice. You have to comply with  these requirements in order to protect your own interest.\nSometimes, it may so happen that the securities are lost in transit  either from you to the company or from the company to you. You have to  be on your guard and write to the company within a month of your sending  the securities to the company. The moment it comes to your notice that  either the company has not received the securities that you sent or you  did not receive the securities that the company claims to have sent to  you, you should immediately request the company to record stop transfer  and proceed to apply for duplicate securities.\nDepository and dematerialisation\nShares are traditionally held in physical or paper form. This method  has its own inherent weaknesses like loss/theft of certificates, forged/fake  certificates, cumbersome and time consuming procedure for transfer of shares  etc. Therefore, to eliminate these weaknesses, a new system called Depository  System has been established.\nA depository is a system which holds your shares in the form of electronic  accounts in the same way a bank holds your money in a savings account.\nDepository System provides the following advantages to an investor.\nYour shares cannot be lost or stolen or mutilated.\nYou never need to doubt the genuineness of your shares i.e., whether they  are forged or fake.\nShare transactions like transfer, transmission etc. can be effected immediately.\nTransaction costs are usually lower than on the physical segment.\nThere is no risk of bad delivery.\nBonus /Rights shares allotted to you will be immediately credited to your  account.\nYou will receive the statement of accounts of your transactions/ holdings  periodically.\nWhen you decide to have your shares in electronic form, you should approach  a Depository Participant (DP) who is an agent of the depository and open  an account. You should surrender your share certificates in physical form  and your DP will arrange to get them sent to and verified by the company  and on confirmation credit your account with an equivalent number of shares.  This process is known as de-materialisation. You can always reverse this  process if you so desire and get your shares reconverted into paper format.  This process is known as re-materialisation.\nShare transactions (like sale or purchase and transfer/transmission  etc.) in the electronic form can be effected in a much simpler and faster  way. All you need to do is that after confirmation of sales/purchase transaction  by your broker, you should approach your DP with a request to debit/credit  your account for the transaction. The Depository will immediately arrange  to complete the transaction by updating your account. There is no need  for separate communication to the company to register the transfer.\nGrievance Redressal\nThere will be occasions when you have a grievance against the company  in which you are a stake-holder. It may be that you have not received the  share certificates on Allotment or on transfer; it may be that you did  not receive the dividend/interest warrant or refund order; perhaps you  did not receive the Annual accounts etc. while you would first approach  the company in that regard, you may not be satisfied with the company\u2019s  response there to. You would like to know whom you should turn to get your  grievance redressed. The following table would provide you the guidance  in this regard.\nNature of grievance\nCan be taken up with\nIn case of any Public Issue, non-receipt  of\nRefund order\nInterest on delayed refund.\nAllotment advice\nShare certificates\nDuplicates for all of the above\nRe-validations.\n-\u00a0 SEBI\n-\u00a0 Dept. Of Company Affairs\n- Dept. Of Company Affairs\n- Stock Exchange\n- Registrars to the issue\n- Registrars to the issue\nIn case of a listed security,\nnon-receipt  of the certificates after:\ntransfer\ntransmission\nconversion\nendorsement\nconsolidation\nsplitting\nduplicates of securities\n- SEBI\n- SEBI\n- SEBI\n- Dept. of Company Affairs\n- Stock Exchange\n- Stock Exchange\n- Stock Exchange\nRegarding\nlisted Debentures\n, non-receipt  of\ninterest due\nredemption proceeds\ninterest on delayed payment\n- SEBI\n- Dept. of Company Affairs\n- The Debenture Trustees\n- Stock Exchange\nRegarding bad delivery of shares\nBad delivery cell of the stock exchange.\nRegarding shares or debentures in unlisted companies\nDept. of Company Affairs\nDeposits in collective investment schemes like  plantations etc.\nSEBI\nUnits of Mutual Funds\nSEBI\nFixed Deposits in Banks and Finance Companies\nReserve Bank OF India\nFixed Deposits in manufacturing companies\nDept. of Company Affairs\nInvestor Information Centres have been set up in every recognised stock  exchange which in addition to the complaints to the securities traded/listed  with them, will take up all other complaints regarding the trades effected  in the exchange and the relevant member of the exchange.\nMoreover two other avenues are always available to the investors to  seek redressal of their complaints which are through\nComplaints with Consumers\u2019 Disputes Redressal Forums\nSuits in the Court of Law.\nOffices of SEBI\nSEBI Offices\nJurisdiction\nFor the companies having their Registered Offices in\nHead Office :\nMittal Court, \u2018B\u2019 Wing, 1\nst\nFloor, 224 Nariman Point, MUMBAI  - 400 021\nNorthern Regional office:\nBlock No.1, Rajendra Bhawan, Rajendra Place, Dist. Centre,\nNEW DELHI-110 008\nEastern Regional Office:\nFMC Fortuna, 5\nth\nFloor, 234/3A AJC Bose Road, KOLKATA- 700  020\nSouthern Regional Office:\n3\nrd\nFloor, D\u2019Monte Bldg. No.32, D\u2019Monte Colony, TTK Road,  Alwarpet, CHENNAI-600 018\nGujarat, Maharashtra, Madhya Pradesh, Goa, Daman Diu, Dadra and Nagar  Haveli, Chhattisgarh\nHaryana, Himachal Pradesh, Jammu and Kasmir, Punjab, Rajasthan, Uttar  Pradesh, Delhi and Chandigarh, Uttaranchal\nAssam, Bihar, Manipur, Meghalaya, Nagaland, Orissa, West Bengal, Sikkim,  Arunachal Pradesh, Mizoram, Tripura, Andaman and Nicobar Islands, Jharkhand\nAndhra Pradesh, Karnataka, Kerala, Tamilnadu, Pondicherry, Lakshadweep  and Minicoy\nKEY TERMS\nArbitration :\nSettlement of claims differences or disputes between one member and  another and between a member and his clients, authorised clerks, sub-brokers,  etc., through appointed arbitrators. It is a quasi-judicial process that  is faster and is an inexpensive way of resolving a dispute. The Exchange  facilitates the process of arbitration between the members and their clients.  The disputes between the parties are resolved through an arbitration in  accordance with the bye-laws of the exchange.\nAuction :\nAn auction is a mechanism utilised by the Exchange to fulfil its obligation  to a counter party member when a member fails to deliver good securities  or make the payment. Through auction, the Exchange arranges to buy good  securities and deliver them to the buying broker or arranges to realise  the cash and pay it to the selling broker.\nBad delivery cell :\nWhen a delivery of shares turns out to be bad because of company objection  etc., the investor can approach the bad delivery cell of the stock exchange  through his broker for correction or replacement with good delivery.\nBid and offer :\nBid is the price of a share a prospective buyer is prepared to pay for  a particular scrip. Offer is the price at which a share is offered for  sale.\nBrokerage :\nBrokerage is the commission charged by the broker for purchase/sale  transaction through him. The maximum brokerage chargeable, as stipulated  by SEBI, is at present 2.5% of the trade value.\nCarry forward trading :\nCarry forward trading has evolved in response to local needs in India  and it refers to the trading in which the settlement is postponed to the  next account period on payment of contango charges (known as \u2018vyaj badla\u2019)  in which the buyer pays interest on borrowed funds or the backwardation  charges (known as \u2018undha badla\u2019) in which the short seller pays a charge  for borrowing securities.\nCircuit breakers :\nIt is a mechanism by which Exchanges temporarily suspend the trading  in a security when its prices are volatile and tend to breach the price  band.\nClearing :\nClearing refers to the process by which all transactions between members  is settled through multilateral netting.\nCompany objection :\nAn investor sends the certificate along with the transfer deed to the  company for transfer. In certain cases the registration is rejected because  of signature difference, or if the shares are fake, forged or stolen etc;.  In such cases the company returns the shares along with a letter which  is termed as a company objection.\nCum-bonus :\nThe share is described as cum-bonus when a purchaser is entitled to  receive the current bonus.\nCum-rights :\nThe share is described as cum-rights when a\u00a0 purchaser is entitled  to receive the current rights.\nDay order :\nA day order, as the name suggests, is an order which is valid for the  day on which it is entered. If the order is not matched during the day,  at the end of the trading day the order gets cancelled automatically.\nDematerialisation:\nDematerialisation is the process by which shares in the physical/paper  form are cancelled and credit in the form of electronic balances are maintained  on highly secure systems at the depository.\nEx-bonus :\nThe share is described as ex-bonus when a purchaser is not entitled  to receive the current bonus, the right to which remains with the seller.\nEx-rights :\nThe share is described as ex-rights when a\u00a0 purchaser is not entitled  to receive the current rights, the right of which remains with the seller.\nForward trading :\nForward trading refers to trading where contracts traded today are settled  at some future date at prices decided today.\nGood-bad delivery :\nA share certificate together with its transfer form which meet all the  requirements of title transfer from seller to buyer is called good delivery  in the market.\nDelivery of a share certificate, together with a deed of transfer, which  does not meet requirements of title transfer from seller to buyer is called  a bad delivery in the market.\nInsider trading :\nTrading in a Company\u2019s shares by a connected person having non-public,  price sensitive information, such as expansion plans, financial results,  takeover bids, etc., by virtue of his association with that Company, is  called insider trading. Jumbo certificate : A jumbo share certificate is  a single composite share certificate formed by consolidating/aggregating  a large number of market lots.\nMarket lot :\nMarket lot is the minimum number of shares of a particular security  that must be transacted on the Exchange. Multiples of the market lot may  also be transacted.\nNo-delivery period :\nWhenever a book closure or record date is announced by a company, the  Exchange sets a no-delivery period for that security. During this period,  trading is permitted in that security. However, these trades are settled  only after the no-delivery period is over. This is done to ensure that  investor\u2019s entitlement for corporate benefits is clearly determined.\nOdd lot :\nA number of shares that are less than the market lot are known as odd  lots. Under the scrip based delivery system, these shares are normally  traded at a discount to the prevailing price for the marketable lot.\nOrder driven trading :\nIt is a trading initiated by buy/sell orders from investors/brokers.\nOver the counter trading :\nTrading in those stocks which are not listed on a stock exchange.\nPay-in :\nPay-in day is the designated day on which the securities or funds are  paid in by the members to the clearing house of the Exchange.\nPay-out :\nPay-out is the designated day on which securities and funds are paid  out to the members by the clearing house of the Exchange.\nPrice band :\nThe daily/weekly price limits within which price of a security is allowed  to rise or fall.\nPrice rigging :\nWhen a person or person acting in concert with each other collude to  artificially increase or decrease the prices of a security, that process  is called price rigging.\nQuote driven trading :\nTrading where brokers/market makers give buy/sell quote for a scrip  simultaneously.\nRecord date :\nRecord date is the date on which the beneficial ownership of an investor  is entered into the register of members. Such a member is entitled to get  all the corporate benefits.\nRematerialisation of shares :\nIt is the process through which shares held in electronic form in a  depository are converted into physical form.\nScreen based trading :\nWhen buying/selling of securities is done using computers and matching  of trades is done by a stock exchange computer.\nSettlement :\nIt refers to the scrip-wise netting of trades by a broker after the  trading period is over.\nSettlement guarantee :\nSettlement guarantee is the guarantee provided by the clearing corporation  for settlement of all trades even if a party defaults to deliver securities  or pay cash.\nSplitting/Consolidation :\nThe process of splitting shares that have a high face value into shares  of a lower face value is known as splitting. The reverse process of combining  shares that have a low face value into one share of higher value is known  as consolidation.\nSpot trading :\nTrading by delivery of shares and payment for the same on the date of  purchase or on the next day.\nStop transfer :\nThe instruction given by a registered holder of shares to the company  to stop the transfer of shares as a result of theft, loss etc,.\nTrade guarantee :\nTrade guarantee is the guarantee provided by the clearing corporation  for all trades that are executed on the Exchange. In contrast the settlement  guarantee guarantees the settlement of trade after multilateral netting.\nTrading for delivery :\nTrading conducted with an intention to deliver shares as opposed to  a position that is squared off within the settlement.\nTransfer deed :\nA transfer deed is a form that is used for effecting transfer of shares  or debentures and is valid for a specified period. It should be sent to  the company along-with the share certificate for registering the transfer.  The transfer deed must be duly stamped and signed by or on behalf of the  transferor and transferee and complete in all respects.\nTransmission :\nTransmission is the lawful process by which the ownership of securities  is transferred to the legal heir/s of the deceased.\nThe readers are requested to refer to the specific Acts, rules  and regulations for exact details and clarifications and are reminded that  this booklet does not purport to explain the laws or rules in force, with  respect to any particular fact pattern. Answers to questions involving  particular facts depend upon interpretations, administrative decisions  and court actions. While every effort has been made to ensure the accuracy  and completeness of the information contained, the Board assumes no liability  for any errors or omission of information given above.",
+      "sentences": [
+        {
+          "sentence_id": "U5-S1",
+          "text": "A Quick Reference Guide For Investors"
+        },
+        {
+          "sentence_id": "U5-S2",
+          "text": "Securities and Exchange Board of India"
+        },
+        {
+          "sentence_id": "U5-S3",
+          "text": "Now that you have become a stakeholder in a listed company, we welcome  you to the securities market."
+        },
+        {
+          "sentence_id": "U5-S4",
+          "text": "Securities and Exchange Board of India, a  statutory body constituted by the Government of India, stands committed  to the assigned objective of"
+        },
+        {
+          "sentence_id": "U5-S5",
+          "text": "protecting investors in the securities  market."
+        },
+        {
+          "sentence_id": "U5-S6",
+          "text": "Ensuring disclosure of"
+        },
+        {
+          "sentence_id": "U5-S7",
+          "text": "full, fair and adequate information"
+        },
+        {
+          "sentence_id": "U5-S8",
+          "text": "has  been the hallmark of our regulatory principle."
+        },
+        {
+          "sentence_id": "U5-S9",
+          "text": "In continuation of our efforts  in that direction, we thought it fit and timely to write to you making  you aware of"
+        },
+        {
+          "sentence_id": "U5-S10",
+          "text": "the rights that you have as a stakeholder in a company,"
+        },
+        {
+          "sentence_id": "U5-S11",
+          "text": "the responsibilities that are cast on you,"
+        },
+        {
+          "sentence_id": "U5-S12",
+          "text": "the risks that you have assumed,"
+        },
+        {
+          "sentence_id": "U5-S13",
+          "text": "the procedures relating to trading and transfer of the securities and"
+        },
+        {
+          "sentence_id": "U5-S14",
+          "text": "the remedies for problems that you may encounter."
+        },
+        {
+          "sentence_id": "U5-S15",
+          "text": "We hope that this material will give you appropriate guidance, though in  brief, whenever you have a question in your mind."
+        },
+        {
+          "sentence_id": "U5-S16",
+          "text": "For detailed guidance,  you may approach your broker, the investor service centres of the stock  exchanges, and of course, the Investor Guidance Division of the Securities  and Exchange Board of India."
+        },
+        {
+          "sentence_id": "U5-S17",
+          "text": "Securities and Exchange Board of India"
+        },
+        {
+          "sentence_id": "U5-S18",
+          "text": "When you invested, you did so with certain expectations about the performance  of the company, the prospects of income from and/or the capital growth  of the securities that you now hold, the corporate benefits that may accrue  to you etc."
+        },
+        {
+          "sentence_id": "U5-S19",
+          "text": "While making that investment decision, you should have, obviously, taken  note of and duly evaluated the attendant risks that go with such expectations."
+        },
+        {
+          "sentence_id": "U5-S20",
+          "text": "You would remember that one such risk is that your expectations on income  and/or growth may not materialise."
+        },
+        {
+          "sentence_id": "U5-S21",
+          "text": "You would also recall that if you are an investor in the debt instruments,  you can have recourse against the company, besides the market, for redeeming  them."
+        },
+        {
+          "sentence_id": "U5-S22",
+          "text": "But, as an equity holder of a company, in order to realise the value  of such investment, you have recourse only to the market."
+        },
+        {
+          "sentence_id": "U5-S23",
+          "text": "And you would recollect that the dis-investment may result in capital  losses also."
+        },
+        {
+          "sentence_id": "U5-S24",
+          "text": "Further, you would have also noted that apart from the above mentioned  investment risks, you also face the risk of running into problems with  the trading and transfer of the securities."
+        },
+        {
+          "sentence_id": "U5-S25",
+          "text": "As a shareholder in a company, you enjoy certain rights, which are  as follows:"
+        },
+        {
+          "sentence_id": "U5-S26",
+          "text": "to receive the share certificates, on allotment or transfer as the case  may be, in due time."
+        },
+        {
+          "sentence_id": "U5-S27",
+          "text": "to receive copies of the abridged Annual Report, the Balance sheet and  the P&L A/c and the Auditor\u2019s Report."
+        },
+        {
+          "sentence_id": "U5-S28",
+          "text": "to participate and vote in General Meetings either personally or through  proxies."
+        },
+        {
+          "sentence_id": "U5-S29",
+          "text": "to receive Dividends in due time once approved in General Meetings."
+        },
+        {
+          "sentence_id": "U5-S30",
+          "text": "To receive corporate benefits like rights, bonus etc."
+        },
+        {
+          "sentence_id": "U5-S31",
+          "text": "to apply to Company Law Board(CLB) to call or direct the Annual General  Meeting."
+        },
+        {
+          "sentence_id": "U5-S32",
+          "text": "to inspect the minute books of the General Meetings and to receive copies  thereof."
+        },
+        {
+          "sentence_id": "U5-S33",
+          "text": "to proceed against the company by way of civil or criminal proceedings."
+        },
+        {
+          "sentence_id": "U5-S34",
+          "text": "to apply for the winding-up of the Company."
+        },
+        {
+          "sentence_id": "U5-S35",
+          "text": "to receive the residual proceeds"
+        },
+        {
+          "sentence_id": "U5-S36",
+          "text": "Besides the above rights which you enjoy as an individual shareholder,  you also enjoy the following rights as a group"
+        },
+        {
+          "sentence_id": "U5-S37",
+          "text": "to requisition an Extra-ordinary General Meeting."
+        },
+        {
+          "sentence_id": "U5-S38",
+          "text": "to demand a poll on any resolution."
+        },
+        {
+          "sentence_id": "U5-S39",
+          "text": "to apply to CLB to investigate the affairs of the company."
+        },
+        {
+          "sentence_id": "U5-S40",
+          "text": "to apply to CLB for relief in cases of oppression and/or mismanagement."
+        },
+        {
+          "sentence_id": "U5-S41",
+          "text": "As a debenture-holder, you have the right"
+        },
+        {
+          "sentence_id": "U5-S42",
+          "text": "to receive interest/ redemption in due time."
+        },
+        {
+          "sentence_id": "U5-S43",
+          "text": "to receive a copy of the trust deed on request."
+        },
+        {
+          "sentence_id": "U5-S44",
+          "text": "to apply for winding up of the company if the company fails to pay its  debt."
+        },
+        {
+          "sentence_id": "U5-S45",
+          "text": "to approach the Debenture trustee with your grievance."
+        },
+        {
+          "sentence_id": "U5-S46",
+          "text": "You may note that the above mentioned rights may not necessarily be absolute."
+        },
+        {
+          "sentence_id": "U5-S47",
+          "text": "For example, the right to transfer securities is subject to the company\u2019s  right to refuse transfer as per statutory provisions."
+        },
+        {
+          "sentence_id": "U5-S48",
+          "text": "Your Responsibilities"
+        },
+        {
+          "sentence_id": "U5-S49",
+          "text": "While you may be happy to note that you have so many rights as a stakeholder  in the company, that should not lead you to complacency ; because you have  also certain responsibilities to discharge."
+        },
+        {
+          "sentence_id": "U5-S50",
+          "text": "to participate and vote in general meetings."
+        },
+        {
+          "sentence_id": "U5-S51",
+          "text": "to exercise your rights on your own or as a group"
+        },
+        {
+          "sentence_id": "U5-S52",
+          "text": "Trading of securities"
+        },
+        {
+          "sentence_id": "U5-S53",
+          "text": "You have the right to sell the securities that you hold at a price and  time that you may choose."
+        },
+        {
+          "sentence_id": "U5-S54",
+          "text": "You can do so personally with another person  or through a recognised stock exchange."
+        },
+        {
+          "sentence_id": "U5-S55",
+          "text": "Similarly you have the right to  buy securities from anyone or through a recognised stock exchange at a  mutually acceptable price and time."
+        },
+        {
+          "sentence_id": "U5-S56",
+          "text": "Whether it is a sale or purchase of securities, effected directly by  you or through an exchange, all trades should be executed by a valid, duly  completed and stamped transfer deed."
+        },
+        {
+          "sentence_id": "U5-S57",
+          "text": "If you choose to deal (buy or sell) directly with another person, you  are exposed to counter party risk, i.e., the risk of non-performance by  that party."
+        },
+        {
+          "sentence_id": "U5-S58",
+          "text": "However, if you deal through a stock exchange, this counter  party risk is reduced due to trade/settlement guarantee offered by the  stock exchange mechanism."
+        },
+        {
+          "sentence_id": "U5-S59",
+          "text": "Further, you also have certain protections against  defaults by your broker."
+        },
+        {
+          "sentence_id": "U5-S60",
+          "text": "When you operate through an exchange, you have the right to receive  the best price prevailing at that time for the trade and the right to receive  the money or the shares on time."
+        },
+        {
+          "sentence_id": "U5-S61",
+          "text": "You also have the right to receive a contract  note from the broker confirming the trade and indicating the time of execution  of the order and other necessary details of the trade."
+        },
+        {
+          "sentence_id": "U5-S62",
+          "text": "You also have the  right to receive good delivery and the right to insist on rectification  of bad delivery."
+        },
+        {
+          "sentence_id": "U5-S63",
+          "text": "If you have a dispute with your broker, you can resolve  it through arbitration under the aegis of the exchange."
+        },
+        {
+          "sentence_id": "U5-S64",
+          "text": "If you decide to operate through an exchange, you have to avail the  services of a SEBI registered broker/sub-broker."
+        },
+        {
+          "sentence_id": "U5-S65",
+          "text": "You have to enter into  a broker-client agreement and file a client registration form."
+        },
+        {
+          "sentence_id": "U5-S66",
+          "text": "Since the  contract note is a legally enforceable document, you should insist on receiving  it."
+        },
+        {
+          "sentence_id": "U5-S67",
+          "text": "You have the obligation to deliver the shares in case of sale or pay  the money in case of purchase within the time prescribed."
+        },
+        {
+          "sentence_id": "U5-S68",
+          "text": "In case of bad  delivery of securities by you, you have the responsibility to rectify them  or replace them with good ones."
+        },
+        {
+          "sentence_id": "U5-S69",
+          "text": "Transfer of securities"
+        },
+        {
+          "sentence_id": "U5-S70",
+          "text": "Transfer of securities mean that the company has recorded in its books,  a change in the title of ownership of the securities effected either privately  or through an exchange transaction."
+        },
+        {
+          "sentence_id": "U5-S71",
+          "text": "To effect a transfer, the securities should be sent to the company along  with a valid, duly executed and stamped transfer deed duly signed by or  on behalf of the transferor (seller) and transferee (buyer)."
+        },
+        {
+          "sentence_id": "U5-S72",
+          "text": "It would be  a good idea to retain photo-copies of the securities and the transfer deed  when they are sent to the company for transfer."
+        },
+        {
+          "sentence_id": "U5-S73",
+          "text": "It is essential that you  send them by registered post with acknowledgement due and watch out for  the receipt of the acknowledgement card."
+        },
+        {
+          "sentence_id": "U5-S74",
+          "text": "If you do not receive the confirmation  of receipt within a reasonable period, you should immediately approach  the postal authorities for confirmation."
+        },
+        {
+          "sentence_id": "U5-S75",
+          "text": "Sometimes, for your own convenience, you may choose not to transfer  the securities immediately."
+        },
+        {
+          "sentence_id": "U5-S76",
+          "text": "This may facilitate easy and quick selling  of the securities."
+        },
+        {
+          "sentence_id": "U5-S77",
+          "text": "In that case you should take care that the transfer  deed remains valid."
+        },
+        {
+          "sentence_id": "U5-S78",
+          "text": "However, in order to avail the corporate benefits like  the Dividends, Bonus or Rights from the company, it is essential that you  get the securities transferred in your name."
+        },
+        {
+          "sentence_id": "U5-S79",
+          "text": "On receipt of your request for transfer, the company proceeds to transfer  the securities as per provisions of the law."
+        },
+        {
+          "sentence_id": "U5-S80",
+          "text": "In case they cannot effect  the transfer, the company returns back the securities giving details of  the grounds under which the transfer could not be effected."
+        },
+        {
+          "sentence_id": "U5-S81",
+          "text": "This is known  as Company Objection."
+        },
+        {
+          "sentence_id": "U5-S82",
+          "text": "When you happen to receive a company objection for transfer, you should  proceed to get the errors/ discrepancies corrected."
+        },
+        {
+          "sentence_id": "U5-S83",
+          "text": "You may have to contact  the transferor (the seller) either directly or through your broker for  rectification or replacement with good securities."
+        },
+        {
+          "sentence_id": "U5-S84",
+          "text": "Then you can resubmit  the securities and the transfer deed to the company for effecting the transfer."
+        },
+        {
+          "sentence_id": "U5-S85",
+          "text": "In case you are unable to get the errors rectified or get them replaced,  you have recourse to the seller and his broker through the stock exchange  to get back your money."
+        },
+        {
+          "sentence_id": "U5-S86",
+          "text": "However, if you had transacted directly with the  seller originally, you have to settle the matter with the seller directly."
+        },
+        {
+          "sentence_id": "U5-S87",
+          "text": "Sometimes, your securities may be lost or misplaced."
+        },
+        {
+          "sentence_id": "U5-S88",
+          "text": "You should immediately  request the company to record a stop transfer of the securities and simultaneously  apply for issue of duplicate securities."
+        },
+        {
+          "sentence_id": "U5-S89",
+          "text": "For effecting stop transfer, the  company may require you to produce a court order or the copy of the FIR  filed by you with the Police Further, to issue duplicate securities to  you, the company may require you to submit indemnity bonds, affidavit,  sureties etc."
+        },
+        {
+          "sentence_id": "U5-S90",
+          "text": "besides issue of a public notice."
+        },
+        {
+          "sentence_id": "U5-S91",
+          "text": "You have to comply with  these requirements in order to protect your own interest."
+        },
+        {
+          "sentence_id": "U5-S92",
+          "text": "Sometimes, it may so happen that the securities are lost in transit  either from you to the company or from the company to you."
+        },
+        {
+          "sentence_id": "U5-S93",
+          "text": "You have to  be on your guard and write to the company within a month of your sending  the securities to the company."
+        },
+        {
+          "sentence_id": "U5-S94",
+          "text": "The moment it comes to your notice that  either the company has not received the securities that you sent or you  did not receive the securities that the company claims to have sent to  you, you should immediately request the company to record stop transfer  and proceed to apply for duplicate securities."
+        },
+        {
+          "sentence_id": "U5-S95",
+          "text": "Depository and dematerialisation"
+        },
+        {
+          "sentence_id": "U5-S96",
+          "text": "Shares are traditionally held in physical or paper form."
+        },
+        {
+          "sentence_id": "U5-S97",
+          "text": "This method  has its own inherent weaknesses like loss/theft of certificates, forged/fake  certificates, cumbersome and time consuming procedure for transfer of shares  etc."
+        },
+        {
+          "sentence_id": "U5-S98",
+          "text": "Therefore, to eliminate these weaknesses, a new system called Depository  System has been established."
+        },
+        {
+          "sentence_id": "U5-S99",
+          "text": "A depository is a system which holds your shares in the form of electronic  accounts in the same way a bank holds your money in a savings account."
+        },
+        {
+          "sentence_id": "U5-S100",
+          "text": "Depository System provides the following advantages to an investor."
+        },
+        {
+          "sentence_id": "U5-S101",
+          "text": "Your shares cannot be lost or stolen or mutilated."
+        },
+        {
+          "sentence_id": "U5-S102",
+          "text": "You never need to doubt the genuineness of your shares i.e., whether they  are forged or fake."
+        },
+        {
+          "sentence_id": "U5-S103",
+          "text": "Share transactions like transfer, transmission etc."
+        },
+        {
+          "sentence_id": "U5-S104",
+          "text": "can be effected immediately."
+        },
+        {
+          "sentence_id": "U5-S105",
+          "text": "Transaction costs are usually lower than on the physical segment."
+        },
+        {
+          "sentence_id": "U5-S106",
+          "text": "There is no risk of bad delivery."
+        },
+        {
+          "sentence_id": "U5-S107",
+          "text": "Bonus /Rights shares allotted to you will be immediately credited to your  account."
+        },
+        {
+          "sentence_id": "U5-S108",
+          "text": "You will receive the statement of accounts of your transactions/ holdings  periodically."
+        },
+        {
+          "sentence_id": "U5-S109",
+          "text": "When you decide to have your shares in electronic form, you should approach  a Depository Participant (DP) who is an agent of the depository and open  an account."
+        },
+        {
+          "sentence_id": "U5-S110",
+          "text": "You should surrender your share certificates in physical form  and your DP will arrange to get them sent to and verified by the company  and on confirmation credit your account with an equivalent number of shares."
+        },
+        {
+          "sentence_id": "U5-S111",
+          "text": "This process is known as de-materialisation."
+        },
+        {
+          "sentence_id": "U5-S112",
+          "text": "You can always reverse this  process if you so desire and get your shares reconverted into paper format."
+        },
+        {
+          "sentence_id": "U5-S113",
+          "text": "This process is known as re-materialisation."
+        },
+        {
+          "sentence_id": "U5-S114",
+          "text": "Share transactions (like sale or purchase and transfer/transmission  etc.) in the electronic form can be effected in a much simpler and faster  way."
+        },
+        {
+          "sentence_id": "U5-S115",
+          "text": "All you need to do is that after confirmation of sales/purchase transaction  by your broker, you should approach your DP with a request to debit/credit  your account for the transaction."
+        },
+        {
+          "sentence_id": "U5-S116",
+          "text": "The Depository will immediately arrange  to complete the transaction by updating your account."
+        },
+        {
+          "sentence_id": "U5-S117",
+          "text": "There is no need  for separate communication to the company to register the transfer."
+        },
+        {
+          "sentence_id": "U5-S118",
+          "text": "There will be occasions when you have a grievance against the company  in which you are a stake-holder."
+        },
+        {
+          "sentence_id": "U5-S119",
+          "text": "It may be that you have not received the  share certificates on Allotment or on transfer; it may be that you did  not receive the dividend/interest warrant or refund order; perhaps you  did not receive the Annual accounts etc."
+        },
+        {
+          "sentence_id": "U5-S120",
+          "text": "while you would first approach  the company in that regard, you may not be satisfied with the company\u2019s  response there to."
+        },
+        {
+          "sentence_id": "U5-S121",
+          "text": "You would like to know whom you should turn to get your  grievance redressed."
+        },
+        {
+          "sentence_id": "U5-S122",
+          "text": "The following table would provide you the guidance  in this regard."
+        },
+        {
+          "sentence_id": "U5-S123",
+          "text": "Can be taken up with"
+        },
+        {
+          "sentence_id": "U5-S124",
+          "text": "In case of any Public Issue, non-receipt  of"
+        },
+        {
+          "sentence_id": "U5-S125",
+          "text": "Interest on delayed refund."
+        },
+        {
+          "sentence_id": "U5-S126",
+          "text": "Duplicates for all of the above"
+        },
+        {
+          "sentence_id": "U5-S127",
+          "text": "- Registrars to the issue"
+        },
+        {
+          "sentence_id": "U5-S128",
+          "text": "- Registrars to the issue"
+        },
+        {
+          "sentence_id": "U5-S129",
+          "text": "In case of a listed security,"
+        },
+        {
+          "sentence_id": "U5-S130",
+          "text": "non-receipt  of the certificates after:"
+        },
+        {
+          "sentence_id": "U5-S131",
+          "text": "duplicates of securities"
+        },
+        {
+          "sentence_id": "U5-S132",
+          "text": "interest on delayed payment"
+        },
+        {
+          "sentence_id": "U5-S133",
+          "text": "- The Debenture Trustees"
+        },
+        {
+          "sentence_id": "U5-S134",
+          "text": "Regarding bad delivery of shares"
+        },
+        {
+          "sentence_id": "U5-S135",
+          "text": "Bad delivery cell of the stock exchange."
+        },
+        {
+          "sentence_id": "U5-S136",
+          "text": "Regarding shares or debentures in unlisted companies"
+        },
+        {
+          "sentence_id": "U5-S137",
+          "text": "Deposits in collective investment schemes like  plantations etc."
+        },
+        {
+          "sentence_id": "U5-S138",
+          "text": "Units of Mutual Funds"
+        },
+        {
+          "sentence_id": "U5-S139",
+          "text": "Fixed Deposits in Banks and Finance Companies"
+        },
+        {
+          "sentence_id": "U5-S140",
+          "text": "Reserve Bank OF India"
+        },
+        {
+          "sentence_id": "U5-S141",
+          "text": "Fixed Deposits in manufacturing companies"
+        },
+        {
+          "sentence_id": "U5-S142",
+          "text": "Investor Information Centres have been set up in every recognised stock  exchange which in addition to the complaints to the securities traded/listed  with them, will take up all other complaints regarding the trades effected  in the exchange and the relevant member of the exchange."
+        },
+        {
+          "sentence_id": "U5-S143",
+          "text": "Moreover two other avenues are always available to the investors to  seek redressal of their complaints which are through"
+        },
+        {
+          "sentence_id": "U5-S144",
+          "text": "Complaints with Consumers\u2019 Disputes Redressal Forums"
+        },
+        {
+          "sentence_id": "U5-S145",
+          "text": "Suits in the Court of Law."
+        },
+        {
+          "sentence_id": "U5-S146",
+          "text": "For the companies having their Registered Offices in"
+        },
+        {
+          "sentence_id": "U5-S147",
+          "text": "Mittal Court, \u2018B\u2019 Wing, 1"
+        },
+        {
+          "sentence_id": "U5-S148",
+          "text": "Floor, 224 Nariman Point, MUMBAI  - 400 021"
+        },
+        {
+          "sentence_id": "U5-S149",
+          "text": "Northern Regional office:"
+        },
+        {
+          "sentence_id": "U5-S150",
+          "text": "Block No.1, Rajendra Bhawan, Rajendra Place, Dist."
+        },
+        {
+          "sentence_id": "U5-S151",
+          "text": "Eastern Regional Office:"
+        },
+        {
+          "sentence_id": "U5-S152",
+          "text": "Floor, 234/3A AJC Bose Road, KOLKATA- 700  020"
+        },
+        {
+          "sentence_id": "U5-S153",
+          "text": "Southern Regional Office:"
+        },
+        {
+          "sentence_id": "U5-S154",
+          "text": "Floor, D\u2019Monte Bldg."
+        },
+        {
+          "sentence_id": "U5-S155",
+          "text": "No.32, D\u2019Monte Colony, TTK Road,  Alwarpet, CHENNAI-600 018"
+        },
+        {
+          "sentence_id": "U5-S156",
+          "text": "Gujarat, Maharashtra, Madhya Pradesh, Goa, Daman Diu, Dadra and Nagar  Haveli, Chhattisgarh"
+        },
+        {
+          "sentence_id": "U5-S157",
+          "text": "Haryana, Himachal Pradesh, Jammu and Kasmir, Punjab, Rajasthan, Uttar  Pradesh, Delhi and Chandigarh, Uttaranchal"
+        },
+        {
+          "sentence_id": "U5-S158",
+          "text": "Assam, Bihar, Manipur, Meghalaya, Nagaland, Orissa, West Bengal, Sikkim,  Arunachal Pradesh, Mizoram, Tripura, Andaman and Nicobar Islands, Jharkhand"
+        },
+        {
+          "sentence_id": "U5-S159",
+          "text": "Andhra Pradesh, Karnataka, Kerala, Tamilnadu, Pondicherry, Lakshadweep  and Minicoy"
+        },
+        {
+          "sentence_id": "U5-S160",
+          "text": "Settlement of claims differences or disputes between one member and  another and between a member and his clients, authorised clerks, sub-brokers,  etc., through appointed arbitrators."
+        },
+        {
+          "sentence_id": "U5-S161",
+          "text": "It is a quasi-judicial process that  is faster and is an inexpensive way of resolving a dispute."
+        },
+        {
+          "sentence_id": "U5-S162",
+          "text": "The Exchange  facilitates the process of arbitration between the members and their clients."
+        },
+        {
+          "sentence_id": "U5-S163",
+          "text": "The disputes between the parties are resolved through an arbitration in  accordance with the bye-laws of the exchange."
+        },
+        {
+          "sentence_id": "U5-S164",
+          "text": "An auction is a mechanism utilised by the Exchange to fulfil its obligation  to a counter party member when a member fails to deliver good securities  or make the payment."
+        },
+        {
+          "sentence_id": "U5-S165",
+          "text": "Through auction, the Exchange arranges to buy good  securities and deliver them to the buying broker or arranges to realise  the cash and pay it to the selling broker."
+        },
+        {
+          "sentence_id": "U5-S166",
+          "text": "When a delivery of shares turns out to be bad because of company objection  etc., the investor can approach the bad delivery cell of the stock exchange  through his broker for correction or replacement with good delivery."
+        },
+        {
+          "sentence_id": "U5-S167",
+          "text": "Bid is the price of a share a prospective buyer is prepared to pay for  a particular scrip."
+        },
+        {
+          "sentence_id": "U5-S168",
+          "text": "Offer is the price at which a share is offered for  sale."
+        },
+        {
+          "sentence_id": "U5-S169",
+          "text": "Brokerage is the commission charged by the broker for purchase/sale  transaction through him."
+        },
+        {
+          "sentence_id": "U5-S170",
+          "text": "The maximum brokerage chargeable, as stipulated  by SEBI, is at present 2.5% of the trade value."
+        },
+        {
+          "sentence_id": "U5-S171",
+          "text": "Carry forward trading :"
+        },
+        {
+          "sentence_id": "U5-S172",
+          "text": "Carry forward trading has evolved in response to local needs in India  and it refers to the trading in which the settlement is postponed to the  next account period on payment of contango charges (known as \u2018vyaj badla\u2019)  in which the buyer pays interest on borrowed funds or the backwardation  charges (known as \u2018undha badla\u2019) in which the short seller pays a charge  for borrowing securities."
+        },
+        {
+          "sentence_id": "U5-S173",
+          "text": "It is a mechanism by which Exchanges temporarily suspend the trading  in a security when its prices are volatile and tend to breach the price  band."
+        },
+        {
+          "sentence_id": "U5-S174",
+          "text": "Clearing refers to the process by which all transactions between members  is settled through multilateral netting."
+        },
+        {
+          "sentence_id": "U5-S175",
+          "text": "An investor sends the certificate along with the transfer deed to the  company for transfer."
+        },
+        {
+          "sentence_id": "U5-S176",
+          "text": "In certain cases the registration is rejected because  of signature difference, or if the shares are fake, forged or stolen etc;."
+        },
+        {
+          "sentence_id": "U5-S177",
+          "text": "In such cases the company returns the shares along with a letter which  is termed as a company objection."
+        },
+        {
+          "sentence_id": "U5-S178",
+          "text": "The share is described as cum-bonus when a purchaser is entitled to  receive the current bonus."
+        },
+        {
+          "sentence_id": "U5-S179",
+          "text": "The share is described as cum-rights when a\u00a0 purchaser is entitled  to receive the current rights."
+        },
+        {
+          "sentence_id": "U5-S180",
+          "text": "A day order, as the name suggests, is an order which is valid for the  day on which it is entered."
+        },
+        {
+          "sentence_id": "U5-S181",
+          "text": "If the order is not matched during the day,  at the end of the trading day the order gets cancelled automatically."
+        },
+        {
+          "sentence_id": "U5-S182",
+          "text": "Dematerialisation is the process by which shares in the physical/paper  form are cancelled and credit in the form of electronic balances are maintained  on highly secure systems at the depository."
+        },
+        {
+          "sentence_id": "U5-S183",
+          "text": "The share is described as ex-bonus when a purchaser is not entitled  to receive the current bonus, the right to which remains with the seller."
+        },
+        {
+          "sentence_id": "U5-S184",
+          "text": "The share is described as ex-rights when a\u00a0 purchaser is not entitled  to receive the current rights, the right of which remains with the seller."
+        },
+        {
+          "sentence_id": "U5-S185",
+          "text": "Forward trading refers to trading where contracts traded today are settled  at some future date at prices decided today."
+        },
+        {
+          "sentence_id": "U5-S186",
+          "text": "A share certificate together with its transfer form which meet all the  requirements of title transfer from seller to buyer is called good delivery  in the market."
+        },
+        {
+          "sentence_id": "U5-S187",
+          "text": "Delivery of a share certificate, together with a deed of transfer, which  does not meet requirements of title transfer from seller to buyer is called  a bad delivery in the market."
+        },
+        {
+          "sentence_id": "U5-S188",
+          "text": "Trading in a Company\u2019s shares by a connected person having non-public,  price sensitive information, such as expansion plans, financial results,  takeover bids, etc., by virtue of his association with that Company, is  called insider trading."
+        },
+        {
+          "sentence_id": "U5-S189",
+          "text": "Jumbo certificate : A jumbo share certificate is  a single composite share certificate formed by consolidating/aggregating  a large number of market lots."
+        },
+        {
+          "sentence_id": "U5-S190",
+          "text": "Market lot is the minimum number of shares of a particular security  that must be transacted on the Exchange."
+        },
+        {
+          "sentence_id": "U5-S191",
+          "text": "Multiples of the market lot may  also be transacted."
+        },
+        {
+          "sentence_id": "U5-S192",
+          "text": "No-delivery period :"
+        },
+        {
+          "sentence_id": "U5-S193",
+          "text": "Whenever a book closure or record date is announced by a company, the  Exchange sets a no-delivery period for that security."
+        },
+        {
+          "sentence_id": "U5-S194",
+          "text": "During this period,  trading is permitted in that security."
+        },
+        {
+          "sentence_id": "U5-S195",
+          "text": "However, these trades are settled  only after the no-delivery period is over."
+        },
+        {
+          "sentence_id": "U5-S196",
+          "text": "This is done to ensure that  investor\u2019s entitlement for corporate benefits is clearly determined."
+        },
+        {
+          "sentence_id": "U5-S197",
+          "text": "A number of shares that are less than the market lot are known as odd  lots."
+        },
+        {
+          "sentence_id": "U5-S198",
+          "text": "Under the scrip based delivery system, these shares are normally  traded at a discount to the prevailing price for the marketable lot."
+        },
+        {
+          "sentence_id": "U5-S199",
+          "text": "Order driven trading :"
+        },
+        {
+          "sentence_id": "U5-S200",
+          "text": "It is a trading initiated by buy/sell orders from investors/brokers."
+        },
+        {
+          "sentence_id": "U5-S201",
+          "text": "Over the counter trading :"
+        },
+        {
+          "sentence_id": "U5-S202",
+          "text": "Trading in those stocks which are not listed on a stock exchange."
+        },
+        {
+          "sentence_id": "U5-S203",
+          "text": "Pay-in day is the designated day on which the securities or funds are  paid in by the members to the clearing house of the Exchange."
+        },
+        {
+          "sentence_id": "U5-S204",
+          "text": "Pay-out is the designated day on which securities and funds are paid  out to the members by the clearing house of the Exchange."
+        },
+        {
+          "sentence_id": "U5-S205",
+          "text": "The daily/weekly price limits within which price of a security is allowed  to rise or fall."
+        },
+        {
+          "sentence_id": "U5-S206",
+          "text": "When a person or person acting in concert with each other collude to  artificially increase or decrease the prices of a security, that process  is called price rigging."
+        },
+        {
+          "sentence_id": "U5-S207",
+          "text": "Quote driven trading :"
+        },
+        {
+          "sentence_id": "U5-S208",
+          "text": "Trading where brokers/market makers give buy/sell quote for a scrip  simultaneously."
+        },
+        {
+          "sentence_id": "U5-S209",
+          "text": "Record date is the date on which the beneficial ownership of an investor  is entered into the register of members."
+        },
+        {
+          "sentence_id": "U5-S210",
+          "text": "Such a member is entitled to get  all the corporate benefits."
+        },
+        {
+          "sentence_id": "U5-S211",
+          "text": "Rematerialisation of shares :"
+        },
+        {
+          "sentence_id": "U5-S212",
+          "text": "It is the process through which shares held in electronic form in a  depository are converted into physical form."
+        },
+        {
+          "sentence_id": "U5-S213",
+          "text": "Screen based trading :"
+        },
+        {
+          "sentence_id": "U5-S214",
+          "text": "When buying/selling of securities is done using computers and matching  of trades is done by a stock exchange computer."
+        },
+        {
+          "sentence_id": "U5-S215",
+          "text": "It refers to the scrip-wise netting of trades by a broker after the  trading period is over."
+        },
+        {
+          "sentence_id": "U5-S216",
+          "text": "Settlement guarantee :"
+        },
+        {
+          "sentence_id": "U5-S217",
+          "text": "Settlement guarantee is the guarantee provided by the clearing corporation  for settlement of all trades even if a party defaults to deliver securities  or pay cash."
+        },
+        {
+          "sentence_id": "U5-S218",
+          "text": "Splitting/Consolidation :"
+        },
+        {
+          "sentence_id": "U5-S219",
+          "text": "The process of splitting shares that have a high face value into shares  of a lower face value is known as splitting."
+        },
+        {
+          "sentence_id": "U5-S220",
+          "text": "The reverse process of combining  shares that have a low face value into one share of higher value is known  as consolidation."
+        },
+        {
+          "sentence_id": "U5-S221",
+          "text": "Trading by delivery of shares and payment for the same on the date of  purchase or on the next day."
+        },
+        {
+          "sentence_id": "U5-S222",
+          "text": "The instruction given by a registered holder of shares to the company  to stop the transfer of shares as a result of theft, loss etc,."
+        },
+        {
+          "sentence_id": "U5-S223",
+          "text": "Trade guarantee is the guarantee provided by the clearing corporation  for all trades that are executed on the Exchange."
+        },
+        {
+          "sentence_id": "U5-S224",
+          "text": "In contrast the settlement  guarantee guarantees the settlement of trade after multilateral netting."
+        },
+        {
+          "sentence_id": "U5-S225",
+          "text": "Trading for delivery :"
+        },
+        {
+          "sentence_id": "U5-S226",
+          "text": "Trading conducted with an intention to deliver shares as opposed to  a position that is squared off within the settlement."
+        },
+        {
+          "sentence_id": "U5-S227",
+          "text": "A transfer deed is a form that is used for effecting transfer of shares  or debentures and is valid for a specified period."
+        },
+        {
+          "sentence_id": "U5-S228",
+          "text": "It should be sent to  the company along-with the share certificate for registering the transfer."
+        },
+        {
+          "sentence_id": "U5-S229",
+          "text": "The transfer deed must be duly stamped and signed by or on behalf of the  transferor and transferee and complete in all respects."
+        },
+        {
+          "sentence_id": "U5-S230",
+          "text": "Transmission is the lawful process by which the ownership of securities  is transferred to the legal heir/s of the deceased."
+        },
+        {
+          "sentence_id": "U5-S231",
+          "text": "The readers are requested to refer to the specific Acts, rules  and regulations for exact details and clarifications and are reminded that  this booklet does not purport to explain the laws or rules in force, with  respect to any particular fact pattern."
+        },
+        {
+          "sentence_id": "U5-S232",
+          "text": "Answers to questions involving  particular facts depend upon interpretations, administrative decisions  and court actions."
+        },
+        {
+          "sentence_id": "U5-S233",
+          "text": "While every effort has been made to ensure the accuracy  and completeness of the information contained, the Board assumes no liability  for any errors or omission of information given above."
+        }
+      ],
+      "error": ""
+    },
+    {
+      "source_id": "U6",
+      "url": "https://www.sebi.gov.in/legal/circulars/feb-1991/contract-notes-and-brokerage_19281.html",
+      "title": "SEBI | Contract notes and brokerage",
+      "status": "ok",
+      "http_status": 200,
+      "fetched_at": "2026-11-30T18:31:59+00:00",
+      "text_sha256": "ff80bbfbdaf8e0c935940063ca2735bbcc7089af20e6af1f3d5952c0a0511291",
+      "text": "SEBI | Contract notes and brokerage\nHome\n\u00bb\nLegal\n\u00bb\nCirculars\nContract notes and brokerage\nFeb 04, 1991\n|\nCirculars\nRef SE/\nFebruary 4, 1991\nTo\nPresidents/Executive Directors\nof all recognised Stock Exchanges in India\nDear Sir,\nContract notes and brokerage\nWe invite your attention to the bye-laws and rules framed by the Stock Exchange under the Securities Contracts (Regulation) Act, and the Rules thereunder which require that the member-brokers of the Stock Exchange should issue contract notes to their clients for the securities sold and purchased by them on behalf of the clients. We shall appreciate it if you could please issue necessary instructions to the member-brokers to invariably issue contract notes to the clients as required under the bye-laws of the Stock Exchange and advise the member-brokers that non-compliance of these instructions by member-brokers would be viewed seriously and would invite stringent action against them.\nFurthermore, at present according to the bye-laws of some Stock Exchanges, it should be stated in the contract note that brokerage at rates not exceeding the official scale of brokerage fixed by the Exchange has been charged and allowed for in the price. It would be worthwhile to emphasise in this context that with a view to introduce transparency and also to encourage confidence and credibility among investors, it is necessary that the transaction price and brokerage are shown separately in the contract note. You are requested to please take necessary measures in this connection including addition of requisite details to existing bye-laws and rules and requlations if needed, and issue necessary instructions to the member-brokers in this regard and ensure that the instructions are followed scrupulously.\nYours faithfully,\nsd/-\n(U.C. Dikshit)\nAdviser",
+      "sentences": [
+        {
+          "sentence_id": "U6-S1",
+          "text": "SEBI | Contract notes and brokerage"
+        },
+        {
+          "sentence_id": "U6-S2",
+          "text": "Contract notes and brokerage"
+        },
+        {
+          "sentence_id": "U6-S3",
+          "text": "Presidents/Executive Directors"
+        },
+        {
+          "sentence_id": "U6-S4",
+          "text": "of all recognised Stock Exchanges in India"
+        },
+        {
+          "sentence_id": "U6-S5",
+          "text": "Contract notes and brokerage"
+        },
+        {
+          "sentence_id": "U6-S6",
+          "text": "We invite your attention to the bye-laws and rules framed by the Stock Exchange under the Securities Contracts (Regulation) Act, and the Rules thereunder which require that the member-brokers of the Stock Exchange should issue contract notes to their clients for the securities sold and purchased by them on behalf of the clients."
+        },
+        {
+          "sentence_id": "U6-S7",
+          "text": "We shall appreciate it if you could please issue necessary instructions to the member-brokers to invariably issue contract notes to the clients as required under the bye-laws of the Stock Exchange and advise the member-brokers that non-compliance of these instructions by member-brokers would be viewed seriously and would invite stringent action against them."
+        },
+        {
+          "sentence_id": "U6-S8",
+          "text": "Furthermore, at present according to the bye-laws of some Stock Exchanges, it should be stated in the contract note that brokerage at rates not exceeding the official scale of brokerage fixed by the Exchange has been charged and allowed for in the price."
+        },
+        {
+          "sentence_id": "U6-S9",
+          "text": "It would be worthwhile to emphasise in this context that with a view to introduce transparency and also to encourage confidence and credibility among investors, it is necessary that the transaction price and brokerage are shown separately in the contract note."
+        },
+        {
+          "sentence_id": "U6-S10",
+          "text": "You are requested to please take necessary measures in this connection including addition of requisite details to existing bye-laws and rules and requlations if needed, and issue necessary instructions to the member-brokers in this regard and ensure that the instructions are followed scrupulously."
+        }
+      ],
+      "error": ""
+    }
+  ]
+}

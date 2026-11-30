@@ -1,0 +1,12 @@
+google-play-scraper
+requests
+beautifulsoup4
+pandas
+python-dotenv
+google-genai
+streamlit
+fastmcp
+google-api-python-client
+google-auth-oauthlib
+google-auth
+google-auth-httplib2

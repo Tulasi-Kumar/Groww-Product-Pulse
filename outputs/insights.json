@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0",
+  "run_id": "26b75478-2026-09-21_to_2026-11-30-20261130-183154",
+  "generated_at": "2026-11-30T18:31:54+00:00",
+  "source": {
+    "app": "Groww",
+    "package": "com.nextbillion.groww",
+    "csv_path": "data/reviews_2026-09-21_2026-11-30.csv",
+    "csv_sha256": "26b75478b7453398e3d020dde7e94d4623b8ae8ddce17a141c938f518931f83b"
+  },
+  "review_window": {
+    "start_date": "2026-09-21",
+    "end_date": "2026-11-30"
+  },
+  "review_count": 4000,
+  "prompt_review_count": 4000,
+  "analyzed_review_count": 4000,
+  "pii_excluded_count": 0,
+  "theme_model_output": {
+    "themes": [
+      {
+        "theme_id": "T1",
+        "label": "Positive User Experience",
+        "review_ids": [
+          "ad073f20-38e8-40a0-86b7-2c67cbefb807",
+          "28fe0358-793e-48e4-8d16-8dc406394765",
+          "89d61968-8abb-47f9-a3c6-24ad544d8939",
+          "2fa9bdc5-a427-4f21-8f25-a98513b502cb",
+          "2dce3b36-d6e2-430a-8eda-b8e079257205",
+          "82601ebb-9920-4ed9-93ce-700b5ba5ac29",
+          "ec3f5969-80a2-4d5e-b941-953d340b2a69",
+          "4b7ec52b-a1a9-453a-b226-37b9ba492f71"
+        ]
+      },
+      {
+        "theme_id": "T4",
+        "label": "Customer Support Issues",
+        "review_ids": [
+          "4f5185aa-eb13-4842-b39d-4827f3dcdd4c",
+          "472cfaf9-710b-4627-8c9c-43274d56b771",
+          "72aad1cf-e495-4835-80e1-6689e2398bc1",
+          "9c95e4ae-74f6-4055-a90f-de9377282ce5",
+          "4caac4e2-85ed-4b28-9d06-5aef8927c63d",
+          "15d394fc-ca4d-4a85-931f-e7893be6060d",
+          "97f8c43c-c22e-4a57-bb76-43a4650e2ad9",
+          "aa5e7b64-3889-4b1c-b1d9-cb224cb31595"
+        ]
+      },
+      {
+        "theme_id": "T2",
+        "label": "High Fees and Charges",
+        "review_ids": [
+          "bd92e35b-e799-44cd-85d2-043f6361cb23",
+          "42688f69-3f09-4d54-8714-60cec96d4ad2",
+          "3f53ca61-dd84-4dda-8cb2-2d32865e0917",
+          "7b36d9ae-3265-4249-a915-c5131d6de877",
+          "188d4d9f-f948-4a60-9c8d-5ca024338ae6",
+          "6a49784b-08c4-4751-a8d8-a1c3eb1ab6e6",
+          "c6c2ad30-d2c1-4599-8259-a5d233369c67",
+          "2e78a161-c140-41ff-a6f8-2cdfd2fcfb03"
+        ]
+      },
+      {
+        "theme_id": "T5",
+        "label": "Fee and Charge Concerns",
+        "review_ids": [
+          "4c24bab8-aaae-4189-bdde-c411483bba99",
+          "97698af4-7b4b-446f-baed-7f02f7796a40",
+          "2c7dcabf-fbb6-4e3e-9213-d64d2ef670a4",
+          "ce4f91d5-7c27-4759-9466-3ac143b0eff4",
+          "cd911c00-c011-40d5-8afe-fe7a4670bcdd",
+          "bb79c895-2bf3-4820-bcfa-fd5912144b11",
+          "0eb8397c-7d86-4bb6-9a31-0e98d11bd4bc",
+          "439235ed-1e0a-4a45-962a-40c6488b803a"
+        ]
+      },
+      {
+        "theme_id": "T3",
+        "label": "Technical Issues and Bugs",
+        "review_ids": [
+          "53bb4bce-7579-41af-8315-0a0b5bbaab2f",
+          "8521b389-ab20-44d2-b880-f7844a775b38",
+          "396ca654-94ef-49cc-803a-b35370b9d425",
+          "6e9d18d4-bebe-4806-9a45-6e1f9f978b39",
+          "8612238b-31ee-4597-9be4-655d2304b70c",
+          "cad83b92-61df-4b1f-ba5a-8fe8c7a021ee",
+          "373fc2bd-ca09-4487-b63b-85b1a678955d",
+          "8b2bda97-d41f-48a2-ae89-0c463ed2c1bd"
+        ]
+      }
+    ],
+    "top_theme_ids": [
+      "T1",
+      "T4",
+      "T2"
+    ],
+    "quote_review_ids": [
+      "ac7146ca-6bc1-4abe-86ed-5ca63ec711ef",
+      "0c360f3b-0052-4789-97ff-ccf4c14e260a",
+      "ed4552f1-dc8e-4ff2-8a3b-bdc9b896f85f"
+    ],
+    "quote_hint_ids": [
+      "82601ebb-9920-4ed9-93ce-700b5ba5ac29",
+      "fcd4b5ac-80bf-4e60-9e6d-36f5571378d6",
+      "3f53ca61-dd84-4dda-8cb2-2d32865e0917"
+    ],
+    "fee_issue": {
+      "found": true,
+      "fee_code": "brokerage",
+      "evidence_review_ids": [
+        "188d4d9f-f948-4a60-9c8d-5ca024338ae6",
+        "7b36d9ae-3265-4249-a915-c5131d6de877",
+        "6a49784b-08c4-4751-a8d8-a1c3eb1ab6e6"
+      ]
+    }
+  },
+  "themes": [
+    {
+      "theme_id": "T1",
+      "label": "Positive User Experience",
+      "review_ids": [
+        "ad073f20-38e8-40a0-86b7-2c67cbefb807",
+        "28fe0358-793e-48e4-8d16-8dc406394765",
+        "89d61968-8abb-47f9-a3c6-24ad544d8939",
+        "2fa9bdc5-a427-4f21-8f25-a98513b502cb",
+        "2dce3b36-d6e2-430a-8eda-b8e079257205",
+        "82601ebb-9920-4ed9-93ce-700b5ba5ac29",
+        "ec3f5969-80a2-4d5e-b941-953d340b2a69",
+        "4b7ec52b-a1a9-453a-b226-37b9ba492f71"
+      ],
+      "rank": 1,
+      "review_count": 2200
+    },
+    {
+      "theme_id": "T4",
+      "label": "Customer Support Issues",
+      "review_ids": [
+        "4f5185aa-eb13-4842-b39d-4827f3dcdd4c",
+        "472cfaf9-710b-4627-8c9c-43274d56b771",
+        "72aad1cf-e495-4835-80e1-6689e2398bc1",
+        "9c95e4ae-74f6-4055-a90f-de9377282ce5",
+        "4caac4e2-85ed-4b28-9d06-5aef8927c63d",
+        "15d394fc-ca4d-4a85-931f-e7893be6060d",
+        "97f8c43c-c22e-4a57-bb76-43a4650e2ad9",
+        "aa5e7b64-3889-4b1c-b1d9-cb224cb31595"
+      ],
+      "rank": 2,
+      "review_count": 74
+    },
+    {
+      "theme_id": "T2",
+      "label": "High Fees and Charges",
+      "review_ids": [
+        "bd92e35b-e799-44cd-85d2-043f6361cb23",
+        "42688f69-3f09-4d54-8714-60cec96d4ad2",
+        "3f53ca61-dd84-4dda-8cb2-2d32865e0917",
+        "7b36d9ae-3265-4249-a915-c5131d6de877",
+        "188d4d9f-f948-4a60-9c8d-5ca024338ae6",
+        "6a49784b-08c4-4751-a8d8-a1c3eb1ab6e6",
+        "c6c2ad30-d2c1-4599-8259-a5d233369c67",
+        "2e78a161-c140-41ff-a6f8-2cdfd2fcfb03"
+      ],
+      "rank": 3,
+      "review_count": 35
+    },
+    {
+      "theme_id": "T5",
+      "label": "Fee and Charge Concerns",
+      "review_ids": [
+        "4c24bab8-aaae-4189-bdde-c411483bba99",
+        "97698af4-7b4b-446f-baed-7f02f7796a40",
+        "2c7dcabf-fbb6-4e3e-9213-d64d2ef670a4",
+        "ce4f91d5-7c27-4759-9466-3ac143b0eff4",
+        "cd911c00-c011-40d5-8afe-fe7a4670bcdd",
+        "bb79c895-2bf3-4820-bcfa-fd5912144b11",
+        "0eb8397c-7d86-4bb6-9a31-0e98d11bd4bc",
+        "439235ed-1e0a-4a45-962a-40c6488b803a"
+      ],
+      "rank": 4,
+      "review_count": 18
+    },
+    {
+      "theme_id": "T3",
+      "label": "Technical Issues and Bugs",
+      "review_ids": [
+        "53bb4bce-7579-41af-8315-0a0b5bbaab2f",
+        "8521b389-ab20-44d2-b880-f7844a775b38",
+        "396ca654-94ef-49cc-803a-b35370b9d425",
+        "6e9d18d4-bebe-4806-9a45-6e1f9f978b39",
+        "8612238b-31ee-4597-9be4-655d2304b70c",
+        "cad83b92-61df-4b1f-ba5a-8fe8c7a021ee",
+        "373fc2bd-ca09-4487-b63b-85b1a678955d",
+        "8b2bda97-d41f-48a2-ae89-0c463ed2c1bd"
+      ],
+      "rank": 5,
+      "review_count": 15
+    }
+  ],
+  "top_theme_ids": [
+    "T1",
+    "T4",
+    "T2"
+  ],
+  "quotes": [
+    {
+      "review_id": "ac7146ca-6bc1-4abe-86ed-5ca63ec711ef",
+      "theme_id": "T1",
+      "text": "This app is very good and very useful",
+      "rating": 5,
+      "review_date": "2026-11-28"
+    },
+    {
+      "review_id": "0c360f3b-0052-4789-97ff-ccf4c14e260a",
+      "theme_id": "T4",
+      "text": "except customer support when it required everything is good",
+      "rating": 4,
+      "review_date": "2026-11-09"
+    },
+    {
+      "review_id": "ed4552f1-dc8e-4ff2-8a3b-bdc9b896f85f",
+      "theme_id": "T2",
+      "text": "charges too high and no trust too much risky",
+      "rating": 1,
+      "review_date": "2026-09-25"
+    }
+  ],
+  "fee_confusion": {
+    "found": true,
+    "fee_code": "brokerage",
+    "fee_label": "Brokerage",
+    "evidence_review_ids": [
+      "188d4d9f-f948-4a60-9c8d-5ca024338ae6",
+      "7b36d9ae-3265-4249-a915-c5131d6de877",
+      "6a49784b-08c4-4751-a8d8-a1c3eb1ab6e6"
+    ],
+    "evidence_texts": [
+      "kuch brokerage kam kar diya jaye",
+      "mtf brokerage charges is to high",
+      "REALITY LOOT BY GROWW . ALL BROKERAGE APP TAKING ON INTRADAY AND EQUITY.05% OR 20 BUT GROWW TAKING .1% OR 20 WITHOUT PRIOR NOTICE. AFTER LISTING ON MARKET GROWW NOT LISTENING OF CLIENTS. ITS NEED MONEY AT ANY COST SO AVOID THIS APP FROM YOUR TRADING AND INVESTMENT"
+    ]
+  }
+}

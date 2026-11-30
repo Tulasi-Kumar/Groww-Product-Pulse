@@ -1,0 +1,12 @@
+# Rules
+- Product: Groww (Play Store reviews). Free tools only.
+- Stack: Python, Streamlit, Gemini free tier (temperature 0), google-play-scraper.
+- Architecture: 2-stage pipeline with JSON handoff (insights.json). No agent frameworks.
+- LLM returns review IDs only. Code pulls quote text from the CSV. Never let the LLM write quotes.
+- Fee explainer uses ONLY text fetched from allowlisted official URLs in config.py. If not in source: "not stated".
+- validate.py must check: pulse <=250 words, <=5 themes, <=6 bullets, quotes verbatim in CSV, links in allowlist, numbers in explainer present in source text.
+- mcp_actions.py has append_to_doc and create_email_draft ONLY. No send function.
+- MCP actions run only after the Approve button.
+- Keep files under ~150 lines, add comments, no extra features.
+- Never commit secrets. Use .env.
+- Finish one phase at a time and wait for my approval before the next.

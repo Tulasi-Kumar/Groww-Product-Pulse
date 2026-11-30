@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "run_id": "26b75478-2026-09-21_to_2026-11-30-20261130-183154",
+  "generated_at": "2026-11-30T18:32:01+00:00",
+  "last_checked": "2026-11-30",
+  "pulse": {
+    "markdown": "# Weekly Product Pulse - 2026-11-30\n\nReview window: 2026-09-21 to 2026-11-29; analyzed 4000 reviews.\n\n**Top themes**\n1. **Positive User Experience** (2200 reviews)\n2. **Customer Support Issues** (74 reviews)\n3. **High Fees and Charges** (35 reviews)\n\n**Supporting quotes**\n\n> \"This app is very good and very useful\" \u2014 2026-11-28\n\n> \"except customer support when it required everything is good\" \u2014 2026-11-09\n\n> \"charges too high and no trust too much risky\" \u2014 2026-09-25\n\n**Key observation**: Positive User Experience led with 2200 reviews; brokerage confusion spans 3 reviews.\n\n**Action ideas**\n1. Preview brokerage before orders.\n2. Show rate, cap, and minimum.\n3. Embed official-source fee snippet in the app.",
+    "word_count": 107,
+    "themes": [
+      {
+        "theme_id": "T1",
+        "label": "Positive User Experience",
+        "review_count": 2200
+      },
+      {
+        "theme_id": "T4",
+        "label": "Customer Support Issues",
+        "review_count": 74
+      },
+      {
+        "theme_id": "T2",
+        "label": "High Fees and Charges",
+        "review_count": 35
+      }
+    ],
+    "quotes": [
+      {
+        "review_id": "ac7146ca-6bc1-4abe-86ed-5ca63ec711ef",
+        "text": "This app is very good and very useful"
+      },
+      {
+        "review_id": "0c360f3b-0052-4789-97ff-ccf4c14e260a",
+        "text": "except customer support when it required everything is good"
+      },
+      {
+        "review_id": "ed4552f1-dc8e-4ff2-8a3b-bdc9b896f85f",
+        "text": "charges too high and no trust too much risky"
+      }
+    ],
+    "action_ideas": [
+      "Preview brokerage before orders.",
+      "Show rate, cap, and minimum.",
+      "Embed official-source fee snippet in the app."
+    ]
+  },
+  "fee_explainer": {
+    "markdown": "# Brokerage explainer\n\nLast checked: 2026-11-30\n\n- Groww states that it charges brokerage for executing trades.  (U1-S3)\n- For equity trading, Groww states a fee of \u20b920 or 0.1% of trade value, whichever is lower, with a \u20b95 minimum.  (U1-S4, U1-S5)\n- Groww states that brokerage for equity delivery trades cannot exceed 2.5% of the trade value under SEBI guidelines.  (U1-S6)\n- Groww lists a flat \u20b920 fee per F&O order.  (U1-S7)\n- SEBI defines brokerage as the commission charged by the broker for a purchase/sale transaction.  (U5-S169)\n- Groww states that approximate charges can be checked on the order card before placing an order; SEBI states that transaction price and brokerage should be shown separately in the contract note.  (U4-S9, U6-S9)\n\nOfficial source links: [Groww](https://groww.in/help/payments-&-withdrawals/payments-charges/what-fees-does-groww-charge--58) | [SEBI](https://www.sebi.gov.in/sebi_data/commondocs/98203a_h.html).",
+    "bullets": [
+      {
+        "text": "Groww states that it charges brokerage for executing trades.",
+        "sentence_ids": [
+          "U1-S3"
+        ]
+      },
+      {
+        "text": "For equity trading, Groww states a fee of \u20b920 or 0.1% of trade value, whichever is lower, with a \u20b95 minimum.",
+        "sentence_ids": [
+          "U1-S4",
+          "U1-S5"
+        ]
+      },
+      {
+        "text": "Groww states that brokerage for equity delivery trades cannot exceed 2.5% of the trade value under SEBI guidelines.",
+        "sentence_ids": [
+          "U1-S6"
+        ]
+      },
+      {
+        "text": "Groww lists a flat \u20b920 fee per F&O order.",
+        "sentence_ids": [
+          "U1-S7"
+        ]
+      },
+      {
+        "text": "SEBI defines brokerage as the commission charged by the broker for a purchase/sale transaction.",
+        "sentence_ids": [
+          "U5-S169"
+        ]
+      },
+      {
+        "text": "Groww states that approximate charges can be checked on the order card before placing an order; SEBI states that transaction price and brokerage should be shown separately in the contract note.",
+        "sentence_ids": [
+          "U4-S9",
+          "U6-S9"
+        ]
+      }
+    ],
+    "source_links": [
+      "https://groww.in/help/payments-&-withdrawals/payments-charges/what-fees-does-groww-charge--58",
+      "https://www.sebi.gov.in/sebi_data/commondocs/98203a_h.html"
+    ]
+  }
+}
