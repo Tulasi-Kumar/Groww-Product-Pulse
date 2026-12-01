@@ -115,7 +115,7 @@ def reject_callback() -> None:
     if st.session_state["approved"]: return
     st.session_state.update({
         "approved": False, "reviewed_checkbox": False, "approval_message": None,
-        "action_message": None, "rejection_message": reject()["message"], "mcp_result": None,
+        "action_message": None, "rejection_message": ("info", reject()["message"]), "mcp_result": None,
     })
 def action_callback(name: str) -> None:
     try:

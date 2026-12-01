@@ -5,10 +5,10 @@ from src.user_errors import analysis_error
 from src.review_actions import (
     action_callback, analysis_callback, approve_callback, do_analysis, reject_callback,
 )
-def show_message(message: tuple[str, str] | None) -> None:
+def show_message(message: tuple[str, str] | str | None) -> None:
     if not message: return
-    kind, text = message
-    (st.error if kind == "error" else st.success)(text)
+    kind, text = message if isinstance(message, tuple) else ("info", message)
+    (st.error if kind == "error" else st.info if kind == "info" else st.success)(text)
 def render_header(frame, comms: dict) -> None:
     from src.review_state import frame_dates
     min_date, max_date = frame_dates(frame)

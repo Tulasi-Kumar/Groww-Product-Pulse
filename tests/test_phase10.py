@@ -41,6 +41,30 @@ class PhaseTests(unittest.TestCase):
         store.assert_called_once_with(path)
         self.assertFalse(state["results_stale"])
 
+    def test_reject_message_is_displayed_safely(self):
+        from src import review_ui as rui
+        calls = []
+        fake_st = SimpleNamespace(
+            info=lambda text: calls.append(("info", text)),
+            error=lambda text: calls.append(("error", text)),
+            success=lambda text: calls.append(("success", text)),
+        )
+        with patch.object(rui, "st", fake_st):
+            rui.show_message("Rejected. No external action was run.")
+        self.assertEqual(calls, [("info", "Rejected. No external action was run.")])
+
+    def test_reject_callback_stores_message_tuple(self):
+        state = {
+            "approved": False, "reviewed_checkbox": True, "approval_message": None,
+            "action_message": None, "rejection_message": None, "mcp_result": {"run_id": "r"},
+        }
+        with patch.object(ra, "reject", return_value={"message": "Rejected. No external action was run."}), patch.object(
+            ra, "st", SimpleNamespace(session_state=state)
+        ):
+            ra.reject_callback()
+        self.assertEqual(state["rejection_message"], ("info", "Rejected. No external action was run."))
+        self.assertIsNone(state["mcp_result"])
+
 
 if __name__ == "__main__":
     unittest.main()
