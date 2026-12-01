@@ -1,6 +1,6 @@
 """Shared configuration for the Groww milestone prototype."""
 
-import json
+import hashlib, json
 from pathlib import Path
 
 # All paths stay relative to the project root so commands work from anywhere.
@@ -10,6 +10,8 @@ OUTPUT_DIR = ROOT / "outputs"
 SOURCE_TEXT_DIR = DATA_DIR / "source_text"
 
 REVIEWS_MANIFEST_JSON = OUTPUT_DIR / "reviews_manifest.json"
+def csv_sha256(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 def active_reviews_csv() -> Path:
     manifest = json.loads(REVIEWS_MANIFEST_JSON.read_text(encoding="utf-8"))
     return ROOT / manifest["csv_path"]

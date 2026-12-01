@@ -1,13 +1,12 @@
 """Stage 1 data collection for a selected Groww review date range."""
 from datetime import date, datetime, timezone
-import hashlib
 import json
 from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import pandas as pd
 from google_play_scraper import Sort, reviews
-from config import APP, DATA_DIR, MAX_FETCH_ROWS, MAX_REVIEW_ROWS, OUTPUT_DIR, REVIEW_PAGE_SIZE, REVIEWS_MANIFEST_JSON, ROOT
+from config import APP, DATA_DIR, MAX_FETCH_ROWS, MAX_REVIEW_ROWS, OUTPUT_DIR, REVIEW_PAGE_SIZE, REVIEWS_MANIFEST_JSON, ROOT, csv_sha256
 CSV_COLUMNS = ["review_id", "review_date", "rating", "text", "helpful_count", "app_version", "scraped_at"]
 def fetch_range(start: date, end: date) -> pd.DataFrame:
     """Page newest-first until a batch contains reviews older than start."""
@@ -64,7 +63,7 @@ def write_outputs(frame: pd.DataFrame, path: Path, start: date, end: date) -> di
         "start_date": start.isoformat(), "end_date": end.isoformat(),
         "window_days": (end - start).days, "window_weeks": (end - start).days // 7,
         "row_cap": MAX_REVIEW_ROWS, "span_days": span_days(frame),
-        "csv_path": path.relative_to(ROOT).as_posix(), "csv_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+        "csv_path": path.relative_to(ROOT).as_posix(), "csv_sha256": csv_sha256(path),
     }
     REVIEWS_MANIFEST_JSON.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     return manifest

@@ -1,6 +1,6 @@
 """Session state and output loading for the Streamlit review pipeline."""
 from datetime import date, datetime, timedelta, timezone
-import hashlib, json, os
+import json, os
 from pathlib import Path
 import pandas as pd
 import streamlit as st
@@ -51,7 +51,7 @@ def make_report(errors: list[str]) -> dict: return {"errors": errors, "checks": 
 def frame_dates(frame: pd.DataFrame) -> tuple[str, str]:
     dates = pd.to_datetime(frame["review_date"]).dt.date
     return str(min(dates)), str(max(dates))
-def checksum(path) -> str: return hashlib.sha256(path.read_bytes()).hexdigest()
+def checksum(path) -> str: return config.csv_sha256(path)
 def outputs_are_cached(path) -> bool:
     """Return True when committed outputs match the selected review CSV."""
     try:

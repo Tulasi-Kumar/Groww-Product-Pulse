@@ -1,5 +1,5 @@
 """Stage 1 runner: Gemini proposes labels and IDs in chunks; code owns quote text."""
-import hashlib, json, os, sys, time
+import json, os, sys, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from dotenv import load_dotenv
@@ -10,7 +10,7 @@ from config import (
     FEE_CODES_WITH_SOURCES, GEMINI_MAX_OUTPUT_TOKENS, GEMINI_MODEL, GEMINI_TEMPERATURE,
     INSIGHTS_JSON, MAX_FEE_EVIDENCE_IDS, MAX_REVIEW_IDS_PER_THEME, MAX_THEMES,
     MIN_FEE_EVIDENCE_IDS, OUTPUT_DIR, QUOTE_COUNT, REVIEW_PROMPT_TEXT_CHARS, ROOT,
-    STAGE1_CHUNK_SIZE, STAGE1_MODELS_JSON, STAGE1_REVIEW_LIMIT, TOP_THEME_COUNT,
+    STAGE1_CHUNK_SIZE, STAGE1_MODELS_JSON, STAGE1_REVIEW_LIMIT, TOP_THEME_COUNT, csv_sha256,
 )
 from src.insight_builder import build_insights, safe_reviews
 JSON_RETRIES = 2
@@ -34,7 +34,7 @@ def prompt_sample(frame: pd.DataFrame) -> pd.DataFrame:
 def cache_key(path: Path, manifest: dict) -> dict:
     """Identify checkpoint models tied to one CSV, date range, and prompt shape."""
     return {
-        "csv_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+        "csv_sha256": csv_sha256(path),
         "start_date": manifest["start_date"], "end_date": manifest["end_date"],
         "model": GEMINI_MODEL, "chunk_size": STAGE1_CHUNK_SIZE,
         "prompt_limit": STAGE1_REVIEW_LIMIT, "prompt_chars": REVIEW_PROMPT_TEXT_CHARS,

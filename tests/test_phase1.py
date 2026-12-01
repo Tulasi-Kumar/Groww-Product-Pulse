@@ -1,7 +1,6 @@
 """Phase 0 and Phase 1 checks; no network calls are made here."""
 
 from datetime import date
-import hashlib
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -54,7 +53,7 @@ class PhaseTests(unittest.TestCase):
 
     def test_manifest_matches_csv(self):
         manifest = json.loads(config.REVIEWS_MANIFEST_JSON.read_text(encoding="utf-8"))
-        digest = hashlib.sha256(config.active_reviews_csv().read_bytes()).hexdigest()
+        digest = config.csv_sha256(config.active_reviews_csv())
         self.assertEqual(manifest["csv_sha256"], digest)
         frame = pd.read_csv(config.active_reviews_csv())
         self.assertEqual(manifest["row_count"], len(frame))
