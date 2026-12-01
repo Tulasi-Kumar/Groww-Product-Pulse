@@ -108,5 +108,6 @@ def email_body(payload: dict) -> str:
     bullets = "\n".join(f"- {b['text']}" for b in payload["explanation_bullets"])
     sources = "\n".join(payload["source_links"])
     return (
-        f"{payload['weekly_pulse']}\n\nFee explainer\n\n{bullets}\n\nSources:\n{sources}"
+        f"{payload['weekly_pulse']}\n\nFee explainer\n\n"
+        f"Last checked: {payload['date']}\n\n{bullets}\n\nSources:\n{sources}"
     )

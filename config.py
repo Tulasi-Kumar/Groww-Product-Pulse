@@ -60,6 +60,7 @@ SOURCE_URLS_BY_FEE_CODE = {
     ]
 }
 OFFICIAL_SOURCE_URLS = SOURCE_URLS_BY_FEE_CODE["brokerage"]
+FEE_CODES_WITH_SOURCES = tuple(SOURCE_URLS_BY_FEE_CODE)
 ALLOWED_SOURCE_DOMAINS = ("groww.in", "sebi.gov.in")
 
 # Map a JS-rendered URL to a saved UTF-8 text file when HTTP text is unusable.

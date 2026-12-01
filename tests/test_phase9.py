@@ -1,4 +1,6 @@
-"""Checks friendly errors, cloud Google auth, and faster Stage 1 prompts."""
+"""Checks friendly errors, cloud Google auth, speed, and data fallback."""
+from datetime import date
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
@@ -6,6 +8,8 @@ import pandas as pd
 
 import config
 from src import google_clients as gc
+from src import review_actions as ra
+from src.review_state import bundled_csv
 from src.themes import prompt_sample
 from src.user_errors import action_error, analysis_error
 
@@ -67,6 +71,40 @@ class PhaseTests(unittest.TestCase):
             creds = gc.credentials()
         self.assertIsInstance(creds, FakeCredentials)
         parse.assert_called_once_with(token, config.GOOGLE_SCOPES)
+
+    def test_live_fetch_failure_uses_bundled_csv(self):
+        bundle = bundled_csv()
+        self.assertIsNotNone(bundle)
+
+        class Status:
+            def __init__(self):
+                self.messages = []
+
+            def write(self, message):
+                self.messages.append(message)
+
+            def warning(self, message):
+                self.messages.append(message)
+
+        status = Status()
+        state = {
+            "busy": False, "reviews": None, "review_range": None,
+            "review_csv_path": None, "results_stale": False,
+            "analysis_results": None, "window_override": None,
+        }
+        with patch.object(ra, "st", SimpleNamespace(session_state=state)), patch.object(
+            ra, "sync_window", return_value=(date(2026, 12, 1), date(2026, 12, 1))
+        ), patch.object(ra, "cached_frame", return_value=None), patch.object(
+            ra, "clear_stale_outputs"
+        ), patch.object(ra.scrape, "fetch_range", side_effect=RuntimeError("offline")), patch.object(
+            ra, "bundled_csv", return_value=bundle
+        ):
+            frame, path, start, end = ra.ensure_reviews(status)
+        self.assertGreater(len(frame), 0)
+        self.assertEqual(path, bundle[2])
+        self.assertEqual((start, end), bundle[:2])
+        self.assertEqual(state["window_override"], bundle)
+        self.assertTrue(any("bundled data" in message for message in status.messages))
 
 
 if __name__ == "__main__":

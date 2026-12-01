@@ -110,6 +110,12 @@ class PhaseTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "recognized fee confusion"):
             build_insights(model, sample_frame(), sample_manifest())
 
+    def test_fee_code_without_official_sources_fails(self):
+        model = sample_model()
+        model["fee_issue"]["fee_code"] = "dp_charges"
+        with self.assertRaisesRegex(ValueError, "official sources"):
+            build_insights(model, sample_frame(), sample_manifest())
+
     def test_generated_insights_match_csv(self):
         if not config.INSIGHTS_JSON.exists():
             self.skipTest("Run src/themes.py first")

@@ -7,7 +7,7 @@ import pandas as pd
 from google import genai
 from google.genai import types
 from config import (
-    FEE_TERM_CATALOG, GEMINI_MAX_OUTPUT_TOKENS, GEMINI_MODEL, GEMINI_TEMPERATURE,
+    FEE_CODES_WITH_SOURCES, GEMINI_MAX_OUTPUT_TOKENS, GEMINI_MODEL, GEMINI_TEMPERATURE,
     INSIGHTS_JSON, MAX_FEE_EVIDENCE_IDS, MAX_REVIEW_IDS_PER_THEME, MAX_THEMES,
     MIN_FEE_EVIDENCE_IDS, OUTPUT_DIR, QUOTE_COUNT, REVIEW_PROMPT_TEXT_CHARS, ROOT,
     STAGE1_CHUNK_SIZE, STAGE1_MODELS_JSON, STAGE1_REVIEW_LIMIT, TOP_THEME_COUNT,
@@ -38,6 +38,7 @@ def cache_key(path: Path, manifest: dict) -> dict:
         "start_date": manifest["start_date"], "end_date": manifest["end_date"],
         "model": GEMINI_MODEL, "chunk_size": STAGE1_CHUNK_SIZE,
         "prompt_limit": STAGE1_REVIEW_LIMIT, "prompt_chars": REVIEW_PROMPT_TEXT_CHARS,
+        "fee_codes": ",".join(FEE_CODES_WITH_SOURCES),
     }
 def load_saved_models(key: dict) -> list[dict]:
     """Load checkpointed chunk models only when the key matches exactly."""
@@ -53,7 +54,7 @@ def build_prompt(frame: pd.DataFrame) -> str:
     for row in frame.itertuples(index=False):
         text = str(row.text)[:REVIEW_PROMPT_TEXT_CHARS].replace("\n", " ")
         lines.append(json.dumps({"review_id": row.review_id, "text": text}))
-    codes = ", ".join(FEE_TERM_CATALOG)
+    codes = ", ".join(FEE_CODES_WITH_SOURCES)
     shape = (
         '{"themes":[{"theme_id":"T1","label":"Short label","review_ids":["id"]}],'
         '"top_theme_ids":["T1","T2","T3"],"quote_review_ids":["id","id","id"],'

@@ -1,6 +1,6 @@
 # Brokerage explainer
 
-Last checked: 2026-11-30
+Last checked: 2026-12-01
 
 - Groww states that it charges brokerage for executing trades.  (U1-S3)
 - For equity trading, Groww states a fee of ₹20 or 0.1% of trade value, whichever is lower, with a ₹5 minimum.  (U1-S4, U1-S5)

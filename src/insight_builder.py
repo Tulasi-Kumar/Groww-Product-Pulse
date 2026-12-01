@@ -6,6 +6,7 @@ import re
 import pandas as pd
 
 from config import (
+    FEE_CODES_WITH_SOURCES,
     FEE_SIGNAL_PATTERN,
     FEE_TERM_CATALOG,
     MAX_FEE_EVIDENCE_IDS,
@@ -78,8 +79,8 @@ def build_insights(
     if not fee or not fee.get("found"):
         raise ValueError("No fee confusion found in reviews.")
     code = fee.get("fee_code")
-    if code not in FEE_TERM_CATALOG:
-        raise ValueError("No recognized fee confusion found in the fee catalog.")
+    if code not in FEE_TERM_CATALOG or code not in FEE_CODES_WITH_SOURCES:
+        raise ValueError("No recognized fee confusion found with official sources.")
     evidence = list(dict.fromkeys(fee.get("evidence_review_ids") or []))
     if not MIN_FEE_EVIDENCE_IDS <= len(evidence) <= MAX_FEE_EVIDENCE_IDS:
         raise ValueError("Fee confusion needs 2 to 3 evidence review IDs.")

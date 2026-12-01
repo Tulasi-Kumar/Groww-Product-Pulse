@@ -8,7 +8,7 @@ from config import APPROVAL_JSON, OUTPUT_DIR, REVIEWS_MANIFEST_JSON
 from src import mcp_client, scrape
 from src.user_errors import action_error
 from src.review_state import (
-    cache_path, checksum, clear_stale_outputs, frame_dates, load_json,
+    bundled_csv, cache_path, checksum, clear_stale_outputs, frame_dates, load_json,
     read_mcp_result, store_outputs, sync_window, validation_errors,
 )
 def approval_payload(comms: dict, insights: dict) -> dict:
@@ -55,9 +55,19 @@ def ensure_reviews(status) -> tuple[pd.DataFrame, object, object, object]:
     else:
         clear_stale_outputs()
         status.write(f"Fetching Groww reviews from {start} to {end}.")
-        frame = scrape.cap_reviews(scrape.fetch_range(start, end))
-        if frame.empty: raise ValueError(f"No reviews found from {start} to {end}.")
-        scrape.write_outputs(frame, path, start, end)
+        try:
+            frame = scrape.cap_reviews(scrape.fetch_range(start, end))
+        except Exception:
+            frame = pd.DataFrame()
+        if frame.empty:
+            bundled = bundled_csv()
+            if bundled is None: raise ValueError(f"No reviews found from {start} to {end}.")
+            start, end, path = bundled
+            frame = pd.read_csv(path, dtype={"review_id": str})
+            state["window_override"] = bundled
+            status.warning(f"Live reviews are unavailable. Using bundled data from {start} to {end}.")
+        else:
+            scrape.write_outputs(frame, path, start, end)
     min_date, max_date = frame_dates(frame)
     status.write(f"CSV min date: {min_date}; max date: {max_date}; rows: {len(frame)}.")
     state.update({"reviews": frame, "review_range": (start, end), "review_csv_path": path, "results_stale": True})

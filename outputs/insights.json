@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "run_id": "26b75478-2026-09-21_to_2026-11-30-20261130-185741",
-  "generated_at": "2026-11-30T18:57:41+00:00",
+  "run_id": "26b75478-2026-09-21_to_2026-11-30-20261201-035849",
+  "generated_at": "2026-12-01T03:58:49+00:00",
   "source": {
     "app": "Groww",
     "package": "com.nextbillion.groww",
@@ -13,7 +13,7 @@
     "end_date": "2026-11-30"
   },
   "review_count": 4000,
-  "prompt_review_count": 4000,
+  "prompt_review_count": 900,
   "analyzed_review_count": 4000,
   "pii_excluded_count": 0,
   "theme_model_output": {
@@ -23,94 +23,94 @@
         "label": "Positive User Experience",
         "review_ids": [
           "ad073f20-38e8-40a0-86b7-2c67cbefb807",
-          "28fe0358-793e-48e4-8d16-8dc406394765",
-          "89d61968-8abb-47f9-a3c6-24ad544d8939",
           "2fa9bdc5-a427-4f21-8f25-a98513b502cb",
-          "2dce3b36-d6e2-430a-8eda-b8e079257205",
-          "82601ebb-9920-4ed9-93ce-700b5ba5ac29",
-          "ec3f5969-80a2-4d5e-b941-953d340b2a69",
-          "4b7ec52b-a1a9-453a-b226-37b9ba492f71"
-        ]
-      },
-      {
-        "theme_id": "T4",
-        "label": "Customer Support Issues",
-        "review_ids": [
-          "4f5185aa-eb13-4842-b39d-4827f3dcdd4c",
-          "472cfaf9-710b-4627-8c9c-43274d56b771",
-          "72aad1cf-e495-4835-80e1-6689e2398bc1",
-          "9c95e4ae-74f6-4055-a90f-de9377282ce5",
-          "4caac4e2-85ed-4b28-9d06-5aef8927c63d",
-          "15d394fc-ca4d-4a85-931f-e7893be6060d",
-          "97f8c43c-c22e-4a57-bb76-43a4650e2ad9",
-          "aa5e7b64-3889-4b1c-b1d9-cb224cb31595"
+          "38b5e539-bc3a-461c-b5ec-4513160dabd3",
+          "1babfc2e-c570-4fa7-99d3-f6692f0c4135",
+          "2a6fddd3-9e55-4450-8858-f358d2586b31",
+          "ab0f0cb9-4119-43e5-8078-297844909cd3",
+          "bbe890f1-b23b-4ac1-920b-3fdbc6cc5eb1",
+          "56f5d064-4555-430f-8f34-1b8bdc9cc643"
         ]
       },
       {
         "theme_id": "T2",
-        "label": "High Fees and Charges",
+        "label": "Customer Support Complaints",
         "review_ids": [
-          "bd92e35b-e799-44cd-85d2-043f6361cb23",
-          "42688f69-3f09-4d54-8714-60cec96d4ad2",
-          "3f53ca61-dd84-4dda-8cb2-2d32865e0917",
-          "7b36d9ae-3265-4249-a915-c5131d6de877",
-          "188d4d9f-f948-4a60-9c8d-5ca024338ae6",
-          "6a49784b-08c4-4751-a8d8-a1c3eb1ab6e6",
-          "c6c2ad30-d2c1-4599-8259-a5d233369c67",
-          "2e78a161-c140-41ff-a6f8-2cdfd2fcfb03"
-        ]
-      },
-      {
-        "theme_id": "T5",
-        "label": "Fee and Charge Concerns",
-        "review_ids": [
-          "4c24bab8-aaae-4189-bdde-c411483bba99",
-          "97698af4-7b4b-446f-baed-7f02f7796a40",
-          "2c7dcabf-fbb6-4e3e-9213-d64d2ef670a4",
-          "ce4f91d5-7c27-4759-9466-3ac143b0eff4",
-          "cd911c00-c011-40d5-8afe-fe7a4670bcdd",
-          "bb79c895-2bf3-4820-bcfa-fd5912144b11",
-          "0eb8397c-7d86-4bb6-9a31-0e98d11bd4bc",
-          "439235ed-1e0a-4a45-962a-40c6488b803a"
+          "7ac65a33-f4a4-4bf1-9d1f-cd1d7e9b93f2",
+          "d17aa6b5-218b-475a-93ea-0e49349c41ac",
+          "fc467c0a-2912-448b-af61-ea670103cbc4",
+          "70caf09e-e9f3-48e0-abf4-d33bc70d6afb",
+          "a1de06e7-143c-4347-850b-0bbc6ddb2a15",
+          "cf629ca8-da5d-42d2-b850-f56ad2a664c2",
+          "57d0430d-0a28-489b-9d5c-d8932bf7f0cc",
+          "0728effd-3df3-4eb6-b027-05ff57fa325c"
         ]
       },
       {
         "theme_id": "T3",
+        "label": "High Fees and Charges",
+        "review_ids": [
+          "42688f69-3f09-4d54-8714-60cec96d4ad2",
+          "3f53ca61-dd84-4dda-8cb2-2d32865e0917",
+          "3f2684ca-6c21-487c-b3e8-94c4c4799cec",
+          "a93f9aab-0328-4a29-95f1-9f8a81cceceb",
+          "66ab32a9-49a4-4e36-b81c-5338a5585af6",
+          "3b56299c-9553-49ab-b35e-9c1694d3b47e",
+          "f4ccc20c-7bae-4cbf-9db7-3adc98393855",
+          "2e78a161-c140-41ff-a6f8-2cdfd2fcfb03"
+        ]
+      },
+      {
+        "theme_id": "T4",
         "label": "Technical Issues and Bugs",
         "review_ids": [
-          "53bb4bce-7579-41af-8315-0a0b5bbaab2f",
-          "8521b389-ab20-44d2-b880-f7844a775b38",
-          "396ca654-94ef-49cc-803a-b35370b9d425",
-          "6e9d18d4-bebe-4806-9a45-6e1f9f978b39",
-          "8612238b-31ee-4597-9be4-655d2304b70c",
-          "cad83b92-61df-4b1f-ba5a-8fe8c7a021ee",
-          "373fc2bd-ca09-4487-b63b-85b1a678955d",
-          "8b2bda97-d41f-48a2-ae89-0c463ed2c1bd"
+          "ee64ebe6-79ae-4655-9a03-c30957e36f47",
+          "f95d63a9-22a8-4eac-8b10-9d741a0b8937",
+          "a3571329-f90b-44a5-b9b5-b273aaf56eff",
+          "f7f47717-275b-4b56-88f8-6903f32e5ae5",
+          "49f3db5d-fa27-4e5f-8a93-7a8922515cdd",
+          "ddef3eea-1c55-4f1f-8ea0-90996d19ea37",
+          "3b28c013-722d-471a-898e-cd42339b0dac",
+          "b5baf52f-45e3-4f22-8628-7aa9ab4178e8"
+        ]
+      },
+      {
+        "theme_id": "T5",
+        "label": "Technical Issues and Glitches",
+        "review_ids": [
+          "a94fca0f-816b-489e-aafb-cefb0b8b0312",
+          "1d8a4e0c-e8b7-411a-bc39-2e82f390c6a6",
+          "081411a0-7b73-4551-bb06-bb70a8e01941",
+          "167e1ec8-fe10-4d8c-a07b-fcc3455526eb",
+          "7efa0b5b-42be-48ef-9ae7-e572247dca28",
+          "e6afdabd-5336-47bd-985c-a5302b699cdb",
+          "66e315b4-5cde-4507-9456-7f3aef5d6bee",
+          "46b6cb66-1eca-4b5e-9ade-1dc0dcd7a653"
         ]
       }
     ],
     "top_theme_ids": [
       "T1",
-      "T4",
-      "T2"
+      "T2",
+      "T3"
     ],
     "quote_review_ids": [
-      "ac7146ca-6bc1-4abe-86ed-5ca63ec711ef",
+      "9120e7a0-d0bd-4612-b096-974d30b1cd09",
       "0c360f3b-0052-4789-97ff-ccf4c14e260a",
-      "ed4552f1-dc8e-4ff2-8a3b-bdc9b896f85f"
+      "59d9f5a3-ae7e-4007-b4a9-f72ca8c1fe91"
     ],
     "quote_hint_ids": [
-      "82601ebb-9920-4ed9-93ce-700b5ba5ac29",
-      "fcd4b5ac-80bf-4e60-9e6d-36f5571378d6",
-      "3f53ca61-dd84-4dda-8cb2-2d32865e0917"
+      "1babfc2e-c570-4fa7-99d3-f6692f0c4135",
+      "3b56299c-9553-49ab-b35e-9c1694d3b47e",
+      "a3571329-f90b-44a5-b9b5-b273aaf56eff"
     ],
     "fee_issue": {
       "found": true,
       "fee_code": "brokerage",
       "evidence_review_ids": [
-        "188d4d9f-f948-4a60-9c8d-5ca024338ae6",
-        "7b36d9ae-3265-4249-a915-c5131d6de877",
-        "6a49784b-08c4-4751-a8d8-a1c3eb1ab6e6"
+        "42688f69-3f09-4d54-8714-60cec96d4ad2",
+        "3f53ca61-dd84-4dda-8cb2-2d32865e0917",
+        "3b56299c-9553-49ab-b35e-9c1694d3b47e"
       ]
     }
   },
@@ -120,108 +120,108 @@
       "label": "Positive User Experience",
       "review_ids": [
         "ad073f20-38e8-40a0-86b7-2c67cbefb807",
-        "28fe0358-793e-48e4-8d16-8dc406394765",
-        "89d61968-8abb-47f9-a3c6-24ad544d8939",
         "2fa9bdc5-a427-4f21-8f25-a98513b502cb",
-        "2dce3b36-d6e2-430a-8eda-b8e079257205",
-        "82601ebb-9920-4ed9-93ce-700b5ba5ac29",
-        "ec3f5969-80a2-4d5e-b941-953d340b2a69",
-        "4b7ec52b-a1a9-453a-b226-37b9ba492f71"
+        "38b5e539-bc3a-461c-b5ec-4513160dabd3",
+        "1babfc2e-c570-4fa7-99d3-f6692f0c4135",
+        "2a6fddd3-9e55-4450-8858-f358d2586b31",
+        "ab0f0cb9-4119-43e5-8078-297844909cd3",
+        "bbe890f1-b23b-4ac1-920b-3fdbc6cc5eb1",
+        "56f5d064-4555-430f-8f34-1b8bdc9cc643"
       ],
       "rank": 1,
-      "review_count": 2200
-    },
-    {
-      "theme_id": "T4",
-      "label": "Customer Support Issues",
-      "review_ids": [
-        "4f5185aa-eb13-4842-b39d-4827f3dcdd4c",
-        "472cfaf9-710b-4627-8c9c-43274d56b771",
-        "72aad1cf-e495-4835-80e1-6689e2398bc1",
-        "9c95e4ae-74f6-4055-a90f-de9377282ce5",
-        "4caac4e2-85ed-4b28-9d06-5aef8927c63d",
-        "15d394fc-ca4d-4a85-931f-e7893be6060d",
-        "97f8c43c-c22e-4a57-bb76-43a4650e2ad9",
-        "aa5e7b64-3889-4b1c-b1d9-cb224cb31595"
-      ],
-      "rank": 2,
-      "review_count": 74
+      "review_count": 267
     },
     {
       "theme_id": "T2",
-      "label": "High Fees and Charges",
+      "label": "Customer Support Complaints",
       "review_ids": [
-        "bd92e35b-e799-44cd-85d2-043f6361cb23",
-        "42688f69-3f09-4d54-8714-60cec96d4ad2",
-        "3f53ca61-dd84-4dda-8cb2-2d32865e0917",
-        "7b36d9ae-3265-4249-a915-c5131d6de877",
-        "188d4d9f-f948-4a60-9c8d-5ca024338ae6",
-        "6a49784b-08c4-4751-a8d8-a1c3eb1ab6e6",
-        "c6c2ad30-d2c1-4599-8259-a5d233369c67",
-        "2e78a161-c140-41ff-a6f8-2cdfd2fcfb03"
+        "7ac65a33-f4a4-4bf1-9d1f-cd1d7e9b93f2",
+        "d17aa6b5-218b-475a-93ea-0e49349c41ac",
+        "fc467c0a-2912-448b-af61-ea670103cbc4",
+        "70caf09e-e9f3-48e0-abf4-d33bc70d6afb",
+        "a1de06e7-143c-4347-850b-0bbc6ddb2a15",
+        "cf629ca8-da5d-42d2-b850-f56ad2a664c2",
+        "57d0430d-0a28-489b-9d5c-d8932bf7f0cc",
+        "0728effd-3df3-4eb6-b027-05ff57fa325c"
       ],
-      "rank": 3,
-      "review_count": 35
-    },
-    {
-      "theme_id": "T5",
-      "label": "Fee and Charge Concerns",
-      "review_ids": [
-        "4c24bab8-aaae-4189-bdde-c411483bba99",
-        "97698af4-7b4b-446f-baed-7f02f7796a40",
-        "2c7dcabf-fbb6-4e3e-9213-d64d2ef670a4",
-        "ce4f91d5-7c27-4759-9466-3ac143b0eff4",
-        "cd911c00-c011-40d5-8afe-fe7a4670bcdd",
-        "bb79c895-2bf3-4820-bcfa-fd5912144b11",
-        "0eb8397c-7d86-4bb6-9a31-0e98d11bd4bc",
-        "439235ed-1e0a-4a45-962a-40c6488b803a"
-      ],
-      "rank": 4,
-      "review_count": 18
+      "rank": 2,
+      "review_count": 91
     },
     {
       "theme_id": "T3",
+      "label": "High Fees and Charges",
+      "review_ids": [
+        "42688f69-3f09-4d54-8714-60cec96d4ad2",
+        "3f53ca61-dd84-4dda-8cb2-2d32865e0917",
+        "3f2684ca-6c21-487c-b3e8-94c4c4799cec",
+        "a93f9aab-0328-4a29-95f1-9f8a81cceceb",
+        "66ab32a9-49a4-4e36-b81c-5338a5585af6",
+        "3b56299c-9553-49ab-b35e-9c1694d3b47e",
+        "f4ccc20c-7bae-4cbf-9db7-3adc98393855",
+        "2e78a161-c140-41ff-a6f8-2cdfd2fcfb03"
+      ],
+      "rank": 3,
+      "review_count": 43
+    },
+    {
+      "theme_id": "T4",
       "label": "Technical Issues and Bugs",
       "review_ids": [
-        "53bb4bce-7579-41af-8315-0a0b5bbaab2f",
-        "8521b389-ab20-44d2-b880-f7844a775b38",
-        "396ca654-94ef-49cc-803a-b35370b9d425",
-        "6e9d18d4-bebe-4806-9a45-6e1f9f978b39",
-        "8612238b-31ee-4597-9be4-655d2304b70c",
-        "cad83b92-61df-4b1f-ba5a-8fe8c7a021ee",
-        "373fc2bd-ca09-4487-b63b-85b1a678955d",
-        "8b2bda97-d41f-48a2-ae89-0c463ed2c1bd"
+        "ee64ebe6-79ae-4655-9a03-c30957e36f47",
+        "f95d63a9-22a8-4eac-8b10-9d741a0b8937",
+        "a3571329-f90b-44a5-b9b5-b273aaf56eff",
+        "f7f47717-275b-4b56-88f8-6903f32e5ae5",
+        "49f3db5d-fa27-4e5f-8a93-7a8922515cdd",
+        "ddef3eea-1c55-4f1f-8ea0-90996d19ea37",
+        "3b28c013-722d-471a-898e-cd42339b0dac",
+        "b5baf52f-45e3-4f22-8628-7aa9ab4178e8"
+      ],
+      "rank": 4,
+      "review_count": 14
+    },
+    {
+      "theme_id": "T5",
+      "label": "Technical Issues and Glitches",
+      "review_ids": [
+        "a94fca0f-816b-489e-aafb-cefb0b8b0312",
+        "1d8a4e0c-e8b7-411a-bc39-2e82f390c6a6",
+        "081411a0-7b73-4551-bb06-bb70a8e01941",
+        "167e1ec8-fe10-4d8c-a07b-fcc3455526eb",
+        "7efa0b5b-42be-48ef-9ae7-e572247dca28",
+        "e6afdabd-5336-47bd-985c-a5302b699cdb",
+        "66e315b4-5cde-4507-9456-7f3aef5d6bee",
+        "46b6cb66-1eca-4b5e-9ade-1dc0dcd7a653"
       ],
       "rank": 5,
-      "review_count": 15
+      "review_count": 12
     }
   ],
   "top_theme_ids": [
     "T1",
-    "T4",
-    "T2"
+    "T2",
+    "T3"
   ],
   "quotes": [
     {
-      "review_id": "ac7146ca-6bc1-4abe-86ed-5ca63ec711ef",
+      "review_id": "9120e7a0-d0bd-4612-b096-974d30b1cd09",
       "theme_id": "T1",
-      "text": "This app is very good and very useful",
+      "text": "is a good platform for trading and investment",
       "rating": 5,
-      "review_date": "2026-11-28"
+      "review_date": "2026-11-03"
     },
     {
       "review_id": "0c360f3b-0052-4789-97ff-ccf4c14e260a",
-      "theme_id": "T4",
+      "theme_id": "T2",
       "text": "except customer support when it required everything is good",
       "rating": 4,
       "review_date": "2026-11-09"
     },
     {
-      "review_id": "ed4552f1-dc8e-4ff2-8a3b-bdc9b896f85f",
-      "theme_id": "T2",
-      "text": "charges too high and no trust too much risky",
-      "rating": 1,
-      "review_date": "2026-09-25"
+      "review_id": "59d9f5a3-ae7e-4007-b4a9-f72ca8c1fe91",
+      "theme_id": "T3",
+      "text": "all features good but charges are very high",
+      "rating": 5,
+      "review_date": "2026-10-09"
     }
   ],
   "fee_confusion": {
@@ -229,14 +229,14 @@
     "fee_code": "brokerage",
     "fee_label": "Brokerage",
     "evidence_review_ids": [
-      "188d4d9f-f948-4a60-9c8d-5ca024338ae6",
-      "7b36d9ae-3265-4249-a915-c5131d6de877",
-      "6a49784b-08c4-4751-a8d8-a1c3eb1ab6e6"
+      "42688f69-3f09-4d54-8714-60cec96d4ad2",
+      "3f53ca61-dd84-4dda-8cb2-2d32865e0917",
+      "3b56299c-9553-49ab-b35e-9c1694d3b47e"
     ],
     "evidence_texts": [
-      "kuch brokerage kam kar diya jaye",
-      "mtf brokerage charges is to high",
-      "REALITY LOOT BY GROWW . ALL BROKERAGE APP TAKING ON INTRADAY AND EQUITY.05% OR 20 BUT GROWW TAKING .1% OR 20 WITHOUT PRIOR NOTICE. AFTER LISTING ON MARKET GROWW NOT LISTENING OF CLIENTS. ITS NEED MONEY AT ANY COST SO AVOID THIS APP FROM YOUR TRADING AND INVESTMENT"
+      "Annual Charges Nill Good but Buy, sell Delevery Charges High My Rating- 10/3",
+      "very bad app, too much expensive, charges are high, They use AI Kind of logic, Buy price immediately drop after buying, Do not use it.",
+      "They are overcharging people\u2014the fees are the highest here. This app is poor quality, and the brokerage charges are the highest."
     ]
   }
 }

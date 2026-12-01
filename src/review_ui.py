@@ -19,9 +19,13 @@ def render_header(frame, comms: dict) -> None:
     chips[2].badge(f"Run ID: {comms['run_id']}")
 def render_sidebar() -> None:
     busy = st.session_state["busy"]
+    override = st.session_state.get("window_override")
     with st.sidebar:
         st.header("Controls")
-        st.caption(f"Window: last {config.WINDOW_DAYS} days")
+        if override:
+            st.caption(f"Window: {override[0]} to {override[1]} (bundled data)")
+        else:
+            st.caption(f"Window: last {config.WINDOW_DAYS} days")
         st.button("Run analysis", key="run_analysis_button", on_click=analysis_callback, disabled=busy, use_container_width=True)
         st.caption(f"Model: {config.GEMINI_MODEL}")
 def render_insights(comms: dict, insights: dict) -> None:

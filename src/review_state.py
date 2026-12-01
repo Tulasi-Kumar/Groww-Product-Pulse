@@ -1,6 +1,7 @@
 """Session state and output loading for the Streamlit review pipeline."""
 from datetime import date, datetime, timedelta, timezone
 import hashlib, json, os
+from pathlib import Path
 import pandas as pd
 import streamlit as st
 import config
@@ -21,12 +22,22 @@ DEFAULTS = {
     "analysis_results": None, "validation_report": None, "reviewed_checkbox": False,
     "approved": False, "mcp_result": None, "run_id": None, "analysis_message": None,
     "approval_message": None, "rejection_message": None, "action_message": None,
+    "window_override": None,
 }
 def load_json(path) -> dict: return json.loads(path.read_text(encoding="utf-8"))
 def window_range() -> tuple[date, date]:
     end = datetime.now(timezone.utc).date()
     return end - timedelta(days=config.WINDOW_DAYS), end
 def cache_path(start: date, end: date): return config.DATA_DIR / f"reviews_{start.isoformat()}_{end.isoformat()}.csv"
+def bundled_csv() -> tuple[date, date, Path] | None:
+    """Return the committed review CSV and its window for offline fallback."""
+    try:
+        manifest = load_json(REVIEWS_MANIFEST_JSON)
+        path = config.ROOT / manifest["csv_path"]
+        if not path.exists(): return None
+        return date.fromisoformat(manifest["start_date"]), date.fromisoformat(manifest["end_date"]), path
+    except Exception:
+        return None
 def validation_errors(comms: dict, insights: dict, sources: dict, frame: pd.DataFrame) -> list[str]:
     from src.validate import validate
     return validate(comms, insights, sources, frame, PULSE_MD.read_text(encoding="utf-8"), FEE_EXPLAINER_MD.read_text(encoding="utf-8"))
@@ -61,6 +72,12 @@ def init_state() -> None:
 def sync_window() -> tuple[date, date]:
     state = st.session_state
     start, end = window_range()
+    if state.get("window_override"):
+        start, end, path = state["window_override"]
+        state["reviews"] = pd.read_csv(path, dtype={"review_id": str})
+        state["review_range"], state["review_csv_path"] = (start, end), path
+        if state["analysis_range"] and state["analysis_range"] != (start, end): state["results_stale"] = True
+        return start, end
     selected = (start, end)
     if state["review_range"] != selected:
         path = cache_path(start, end)
