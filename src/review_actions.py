@@ -7,6 +7,7 @@ import config
 from config import APPROVAL_JSON, OUTPUT_DIR, REVIEWS_MANIFEST_JSON
 from src import mcp_client, scrape
 from src.user_errors import action_error
+SAFE_PROGRESS_PREFIXES = ("Stage 1 chunk ", "Wrote ", "Usable sources: ", "Validation passed: ")
 from src.review_state import (
     bundled_csv, cache_path, checksum, clear_stale_outputs, frame_dates, load_json,
     read_mcp_result, store_outputs, sync_window, validation_errors,
@@ -85,6 +86,8 @@ def do_analysis(status) -> None:
     for label, (script, args) in scripts:
         status.write(label)
         result = subprocess.run([sys.executable, script, *map(str, args)], cwd=config.ROOT, capture_output=True, text=True, check=False)
+        safe = [line.strip() for line in (result.stdout or "").splitlines() if line.startswith(SAFE_PROGRESS_PREFIXES)]
+        for line in safe: status.write(line)
         if result.returncode:
             detail = "\n".join(part for part in (result.stderr, result.stdout) if part.strip())
             raise RuntimeError(f"{script} failed:\n{detail}")

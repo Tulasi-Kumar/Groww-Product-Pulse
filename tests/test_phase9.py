@@ -46,6 +46,13 @@ class PhaseTests(unittest.TestCase):
         self.assertNotIn("traceback", sources)
         self.assertNotIn("str(exc)", sources)
 
+    def test_busy_analysis_keeps_tab_visible(self):
+        source = (config.ROOT / "app.py").read_text(encoding="utf-8")
+        self.assertIn("if state[\"busy\"]:", source)
+        self.assertIn("st.info(\"Analysis is running.", source)
+        self.assertIn("render_approval()", source)
+        self.assertLess(source.index("if state[\"busy\"]:"), source.index("run_busy_job()"))
+
     def test_approved_state_hides_reject_and_ignores_reject_callback(self):
         from src import review_actions as ra
         source = (config.ROOT / "src/review_ui.py").read_text(encoding="utf-8")

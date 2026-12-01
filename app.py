@@ -19,6 +19,8 @@ def main() -> None:
     if results and not state["results_stale"]: render_header(results["frame"], results["comms"])
     else: st.title("Groww Weekly Pulse Review"); st.info("Run analysis to load today's 70-day window and build outputs.")
     view = st.segmented_control("View", ("Insights", "Pulse & Explainer", "Approve"), key="view", disabled=state["busy"])
+    if state["busy"]:
+        st.info("Analysis is running. This can take a few minutes while themes and sources are checked.")
     if view == "Insights" and results and not state["results_stale"]: render_insights(results["comms"], results["insights"])
     elif view == "Pulse & Explainer" and results and not state["results_stale"]: render_content(results["comms"])
     elif view == "Approve": render_approval()
