@@ -98,11 +98,17 @@ def approve_callback() -> None:
     if errors:
         st.session_state.update({"approved": False, "approval_message": ("error", "Approval blocked by validation.")})
         return
-    st.session_state["approved"] = True
-    st.session_state["mcp_result"] = read_mcp_result(results["comms"]["run_id"])
-    st.session_state["approval_message"] = ("success", "Approval recorded. Downstream actions are available.")
+    st.session_state.update({
+        "approved": True, "mcp_result": read_mcp_result(results["comms"]["run_id"]),
+        "approval_message": ("success", "Approval recorded. Downstream actions are available."),
+        "rejection_message": None, "action_message": None,
+    })
 def reject_callback() -> None:
-    st.session_state.update({"approved": False, "reviewed_checkbox": False, "approval_message": None, "action_message": None, "rejection_message": reject()["message"]})
+    if st.session_state["approved"]: return
+    st.session_state.update({
+        "approved": False, "reviewed_checkbox": False, "approval_message": None,
+        "action_message": None, "rejection_message": reject()["message"], "mcp_result": None,
+    })
 def action_callback(name: str) -> None:
     try:
         run_id = st.session_state["run_id"]

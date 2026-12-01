@@ -46,6 +46,20 @@ class PhaseTests(unittest.TestCase):
         self.assertNotIn("traceback", sources)
         self.assertNotIn("str(exc)", sources)
 
+    def test_approved_state_hides_reject_and_ignores_reject_callback(self):
+        from src import review_actions as ra
+        source = (config.ROOT / "src/review_ui.py").read_text(encoding="utf-8")
+        self.assertIn("if approved:", source)
+        self.assertIn("return", source.split("if approved:", 1)[1].split("st.checkbox", 1)[0])
+        state = {
+            "approved": True, "reviewed_checkbox": True, "approval_message": ("success", "ok"),
+            "action_message": ("success", "done"), "rejection_message": "old", "mcp_result": {"run_id": "r"},
+        }
+        with patch.object(ra, "st", SimpleNamespace(session_state=state)):
+            ra.reject_callback()
+        self.assertTrue(state["approved"])
+        self.assertEqual(state["action_message"], ("success", "done"))
+
     def test_prompt_sample_is_capped_and_spans_the_window(self):
         frame = pd.DataFrame({"review_id": [f"r{i}" for i in range(1000)], "text": ["x"] * 1000})
         sample = prompt_sample(frame)

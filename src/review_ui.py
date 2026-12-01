@@ -53,20 +53,21 @@ def render_approval() -> None:
     report = st.session_state["validation_report"]
     errors = report["errors"] if report else ["No validation report"]
     approved = st.session_state["approved"]
-    approval = approved or bool(st.session_state["mcp_result"]) or st.session_state["run_id"] != comms["run_id"] or st.session_state["results_stale"]
+    blocked = bool(errors or st.session_state["results_stale"] or st.session_state["run_id"] != comms["run_id"])
     reviewed = st.session_state["reviewed_checkbox"]
     st.write("**Doc append:** add the approved pulse and explainer to the Google Doc.")
     st.write("**Gmail draft:** create a draft only; there is no send function.")
     if st.session_state["results_stale"]: st.error("Outputs are stale. Fetch or re-run analysis for the selected range.")
     for key in ("analysis_message", "approval_message", "rejection_message", "action_message"): show_message(st.session_state[key])
-    st.checkbox("I've reviewed this", key="reviewed_checkbox", disabled=busy)
-    st.button("Approve", key="approve_button", on_click=approve_callback, disabled=bool(errors or approval) or busy or not reviewed, use_container_width=True)
-    st.button("Reject", key="reject_button", on_click=reject_callback, disabled=busy, use_container_width=True)
     if approved:
         st.success("Approval recorded. The two approved actions are available.")
         st.button("Append to Doc", key="append_to_doc_button", on_click=action_callback, args=("append_to_doc",), disabled=busy, use_container_width=True)
         st.button("Create Gmail Draft", key="create_gmail_draft_button", on_click=action_callback, args=("create_email_draft",), disabled=busy, use_container_width=True)
-    if st.session_state["mcp_result"]: st.caption(f"MCP result recorded for run {st.session_state['run_id']}.")
+        if st.session_state["mcp_result"]: st.caption(f"MCP result recorded for run {st.session_state['run_id']}.")
+        return
+    st.checkbox("I've reviewed this", key="reviewed_checkbox", disabled=busy or blocked)
+    st.button("Approve", key="approve_button", on_click=approve_callback, disabled=blocked or busy or not reviewed, use_container_width=True)
+    st.button("Reject", key="reject_button", on_click=reject_callback, disabled=busy or blocked, use_container_width=True)
 def run_busy_job() -> None:
     state = st.session_state
     with st.status("Running analysis...", expanded=True) as status:

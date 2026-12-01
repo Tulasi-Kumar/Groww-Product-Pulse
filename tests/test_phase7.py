@@ -51,7 +51,13 @@ class PhaseTests(unittest.TestCase):
         self.assertEqual(data["results"]["draft_id"], "draft-1")
 
     def test_approve_disabled_after_first_click(self):
-        self.assertIn("disabled=bool(errors or approval) or busy or not reviewed", ui_source())
+        source = ui_source()
+        approved_block = source.split("if approved:", 1)[1].split("return", 1)[0]
+        self.assertIn("if approved:", source)
+        self.assertIn("disabled=blocked or busy or not reviewed", source)
+        self.assertIn("st.button(\"Append to Doc\"", approved_block)
+        self.assertIn("st.button(\"Create Gmail Draft\"", approved_block)
+        self.assertNotIn("st.button(\"Reject\"", approved_block)
 
     def test_doc_payload_fields_are_written(self):
         text = gc.doc_text(signed_payload())
@@ -92,7 +98,7 @@ class PhaseTests(unittest.TestCase):
             'st.set_page_config(page_title="Groww Pulse Review", layout="wide")',
             ".badge(", "st.sidebar", "st.segmented_control(", "column.metric(", "st.info(",
             "st.warning(", "st.status(", 'st.checkbox("I\'ve reviewed this"',
-            "disabled=bool(errors or approval) or busy or not reviewed", "st.success(",
+            "disabled=blocked or busy or not reviewed", "st.success(",
         ):
             self.assertIn(token, source)
 
