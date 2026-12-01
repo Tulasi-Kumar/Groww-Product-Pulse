@@ -99,4 +99,4 @@ GMAIL_USER=me
 - `GOOGLE_DOC_ID` and `GMAIL_USER` are only needed for the approved Docs/Gmail actions.
 - Keep OAuth files and secrets out of the repository.
 
-The deployed app URL is shown by Streamlit after the repository is connected.
+The deployed app is available at https://groww-appuct-pulse.streamlit.app/. It is public because the repository is public. User-facing errors are shown as plain-language messages; technical details stay in server logs only.

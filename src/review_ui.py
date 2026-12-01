@@ -1,7 +1,7 @@
 """Streamlit rendering helpers for the Groww review pipeline."""
-import traceback
 import streamlit as st
 import config
+from src.user_errors import analysis_error
 from src.review_actions import (
     action_callback, analysis_callback, approve_callback, do_analysis, reject_callback,
 )
@@ -70,9 +70,7 @@ def run_busy_job() -> None:
             do_analysis(status)
             status.update(label="Analysis complete", state="complete")
         except Exception as exc:
-            detail = traceback.format_exc()
-            state["analysis_message"] = ("error", detail)
-            st.error(detail)
+            state["analysis_message"] = ("error", analysis_error(exc))
             status.update(label="Analysis failed", state="error")
     state.update({"busy": False, "task": None})
     st.rerun()

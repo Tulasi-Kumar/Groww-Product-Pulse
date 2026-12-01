@@ -6,6 +6,7 @@ import streamlit as st
 import config
 from config import APPROVAL_JSON, OUTPUT_DIR, REVIEWS_MANIFEST_JSON
 from src import mcp_client, scrape
+from src.user_errors import action_error
 from src.review_state import (
     cache_path, checksum, clear_stale_outputs, frame_dates, load_json,
     read_mcp_result, store_outputs, sync_window, validation_errors,
@@ -65,9 +66,14 @@ def do_analysis(status) -> None:
     state = st.session_state
     frame, path, start, end = ensure_reviews(status)
     min_date, max_date = frame_dates(frame)
-    scripts = (("src/themes.py", (path,)), ("src/sources.py", ()), ("src/generate.py", (path,)), ("src/validate.py", (path,)))
-    for script, args in scripts:
-        status.write(f"Running `{script}`")
+    scripts = (
+        ("Finding themes", ("src/themes.py", (path,))),
+        ("Checking official sources", ("src/sources.py", ())),
+        ("Preparing communication", ("src/generate.py", (path,))),
+        ("Validating output", ("src/validate.py", (path,))),
+    )
+    for label, (script, args) in scripts:
+        status.write(label)
         result = subprocess.run([sys.executable, script, *map(str, args)], cwd=config.ROOT, capture_output=True, text=True, check=False)
         if result.returncode:
             detail = "\n".join(part for part in (result.stderr, result.stdout) if part.strip())
@@ -94,4 +100,4 @@ def action_callback(name: str) -> None:
         st.session_state["mcp_result"] = read_mcp_result(run_id)
         text = f"Appended to Google Doc {result['document_id']}." if name == "append_to_doc" else f"Gmail draft created: {result['subject']}."
         st.session_state["action_message"] = ("success", text)
-    except Exception as exc: st.session_state["action_message"] = ("error", str(exc))
+    except Exception as exc: st.session_state["action_message"] = ("error", action_error(exc))
