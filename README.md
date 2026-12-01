@@ -96,7 +96,9 @@ GMAIL_USER=me
 - Repository: `https://github.com/Tulasi-Kumar/Groww-Product-Pulse`
 - Main file path: `app.py`
 - Add `GEMINI_API_KEY` in the app's Streamlit secrets before running analysis online.
+- For approved Docs/Gmail actions online, paste the contents of the gitignored `.streamlit/secrets.toml` into the app's Secrets field. It includes `GOOGLE_TOKEN_JSON`, so the server can refresh Google access without a browser OAuth flow.
 - `GOOGLE_DOC_ID` and `GMAIL_USER` are only needed for the approved Docs/Gmail actions.
+- Stage 1 prompts an evenly spaced sample capped at 900 reviews; theme counts and quotes still use every PII-free review in the selected CSV.
 - Keep OAuth files and secrets out of the repository.
 
 The deployed app is available at https://groww-appuct-pulse.streamlit.app/. It is public because the repository is public. User-facing errors are shown as plain-language messages; technical details stay in server logs only.

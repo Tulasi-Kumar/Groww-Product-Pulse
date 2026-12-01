@@ -1,5 +1,6 @@
 """Stage 3 official source RAG: fetch allowlisted pages and store grounded text."""
 
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 import hashlib
 import json
@@ -125,7 +126,9 @@ def write_source_list(records: list[dict]) -> None:
 def main() -> None:
     insights = json.loads(INSIGHTS_JSON.read_text(encoding="utf-8"))
     urls = select_source_urls(insights)
-    records = [build_record(i, url, fetch_page(url)) for i, url in enumerate(urls, 1)]
+    with ThreadPoolExecutor(max_workers=len(urls)) as pool:
+        fetches = list(pool.map(fetch_page, urls))
+    records = [build_record(i, url, fetch) for i, (url, fetch) in enumerate(zip(urls, fetches), 1)]
     payload = {
         "schema_version": "1.0",
         "run_id": insights["run_id"],

@@ -1,7 +1,12 @@
-"""Checks that public errors stay understandable and hide internals."""
+"""Checks friendly errors, cloud Google auth, and faster Stage 1 prompts."""
 import unittest
+from unittest.mock import patch
+
+import pandas as pd
 
 import config
+from src import google_clients as gc
+from src.themes import prompt_sample
 from src.user_errors import action_error, analysis_error
 
 
@@ -24,6 +29,11 @@ class PhaseTests(unittest.TestCase):
         self.assertNotIn("credentials.json", message)
         self.assertIn("Google authorization", message)
 
+    def test_expired_authorization_is_explained(self):
+        message = action_error(RuntimeError("Google authorization has expired"))
+        self.assertIn("Google authorization", message)
+        self.assertNotIn("expired", message)
+
     def test_ui_files_do_not_render_raw_exceptions(self):
         sources = "".join(
             (config.ROOT / name).read_text(encoding="utf-8")
@@ -31,6 +41,32 @@ class PhaseTests(unittest.TestCase):
         )
         self.assertNotIn("traceback", sources)
         self.assertNotIn("str(exc)", sources)
+
+    def test_prompt_sample_is_capped_and_spans_the_window(self):
+        frame = pd.DataFrame({"review_id": [f"r{i}" for i in range(1000)], "text": ["x"] * 1000})
+        sample = prompt_sample(frame)
+        self.assertEqual(len(sample), config.STAGE1_REVIEW_LIMIT)
+        self.assertEqual(sample.iloc[0]["review_id"], "r0")
+        self.assertEqual(sample.iloc[-1]["review_id"], "r999")
+
+    def test_cloud_credentials_use_secret_token(self):
+        token = {
+            "client_id": "id", "client_secret": "secret", "refresh_token": "refresh",
+            "token_uri": "https://oauth2.googleapis.com/token",
+            "scopes": list(config.GOOGLE_SCOPES), "expiry": "2999-01-01T00:00:00Z",
+        }
+
+        class FakeCredentials:
+            expired = False
+            refresh_token = "refresh"
+            valid = True
+
+        with patch.object(gc, "secret_json", return_value=token), patch.object(
+            gc.Credentials, "from_authorized_user_info", return_value=FakeCredentials()
+        ) as parse:
+            creds = gc.credentials()
+        self.assertIsInstance(creds, FakeCredentials)
+        parse.assert_called_once_with(token, config.GOOGLE_SCOPES)
 
 
 if __name__ == "__main__":

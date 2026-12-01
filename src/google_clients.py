@@ -2,7 +2,7 @@
 
 import base64
 from email.mime.text import MIMEText
-from pathlib import Path
+import json
 
 from dotenv import load_dotenv
 from google.auth.transport.requests import Request
@@ -14,8 +14,37 @@ import os
 import config
 
 
+def secret_value(name: str) -> str | None:
+    """Read a Streamlit secret without requiring Streamlit in CLI tests."""
+    try:
+        import streamlit as st
+        value = st.secrets.get(name)
+        return str(value) if value is not None else None
+    except Exception:
+        return None
+
+
+def secret_json(name: str) -> dict | None:
+    """Parse a JSON object supplied through Streamlit secrets."""
+    raw = secret_value(name)
+    if not raw:
+        return None
+    try:
+        return json.loads(raw)
+    except json.JSONDecodeError:
+        return None
+
+
 def credentials():
     """Load or refresh OAuth credentials stored outside source control."""
+    remote = secret_json("GOOGLE_TOKEN_JSON")
+    if remote:
+        creds = Credentials.from_authorized_user_info(remote, config.GOOGLE_SCOPES)
+        if creds.expired and creds.refresh_token:
+            creds.refresh(Request())
+        if not creds.valid:
+            raise RuntimeError("Google authorization has expired")
+        return creds
     load_dotenv(config.ROOT / ".env")
     token_path = config.ROOT / os.getenv("GOOGLE_TOKEN_FILE", config.GOOGLE_TOKEN_FILE)
     creds = None
@@ -48,16 +77,16 @@ def gmail_service():
 def document_id() -> str:
     """Read the target Google Doc ID from .env."""
     load_dotenv(config.ROOT / ".env")
-    doc_id = os.getenv("GOOGLE_DOC_ID")
+    doc_id = os.getenv("GOOGLE_DOC_ID") or secret_value("GOOGLE_DOC_ID")
     if not doc_id:
-        raise ValueError("GOOGLE_DOC_ID is missing from .env")
+        raise ValueError("GOOGLE_DOC_ID is missing from configuration")
     return doc_id
 
 
 def gmail_user() -> str:
     """Read the Gmail draft owner from .env."""
     load_dotenv(config.ROOT / ".env")
-    return os.getenv("GMAIL_USER", "me")
+    return os.getenv("GMAIL_USER") or secret_value("GMAIL_USER") or "me"
 
 
 def doc_text(payload: dict) -> str:

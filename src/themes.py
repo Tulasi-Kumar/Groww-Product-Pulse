@@ -8,12 +8,11 @@ from google import genai
 from google.genai import types
 from config import (
     FEE_TERM_CATALOG, GEMINI_MAX_OUTPUT_TOKENS, GEMINI_MODEL, GEMINI_TEMPERATURE,
-    INSIGHTS_JSON, MAX_FEE_EVIDENCE_IDS, MAX_PROMPT_REVIEWS, MAX_REVIEW_IDS_PER_THEME,
-    MAX_THEMES, MIN_FEE_EVIDENCE_IDS, OUTPUT_DIR, QUOTE_COUNT, REVIEW_PROMPT_TEXT_CHARS,
-    ROOT, STAGE1_MODELS_JSON, TOP_THEME_COUNT,
+    INSIGHTS_JSON, MAX_FEE_EVIDENCE_IDS, MAX_REVIEW_IDS_PER_THEME, MAX_THEMES,
+    MIN_FEE_EVIDENCE_IDS, OUTPUT_DIR, QUOTE_COUNT, REVIEW_PROMPT_TEXT_CHARS, ROOT,
+    STAGE1_CHUNK_SIZE, STAGE1_MODELS_JSON, STAGE1_REVIEW_LIMIT, TOP_THEME_COUNT,
 )
 from src.insight_builder import build_insights, safe_reviews
-CHUNK_SIZE = 300
 JSON_RETRIES = 2
 QUOTA_RETRIES = 6
 RETRY_TOKENS = ("429", "503", "quota", "unavailable", "overloaded", "high demand")
@@ -22,9 +21,24 @@ def load_inputs(path: Path) -> tuple[pd.DataFrame, dict]:
     frame = pd.read_csv(path, dtype={"review_id": str})
     manifest = json.loads((OUTPUT_DIR / "reviews_manifest.json").read_text(encoding="utf-8"))
     return frame, manifest
+def prompt_sample(frame: pd.DataFrame) -> pd.DataFrame:
+    """Pick evenly spaced eligible reviews so prompts stay small but span the window."""
+    limit = min(len(frame), STAGE1_REVIEW_LIMIT)
+    if limit == len(frame):
+        return frame.reset_index(drop=True)
+    last = len(frame) - 1
+    indices = sorted({(i * last) // (limit - 1) for i in range(limit)})
+    return frame.iloc[indices].reset_index(drop=True)
+
+
 def cache_key(path: Path, manifest: dict) -> dict:
-    """Identify checkpoint models tied to one CSV, date range, and model."""
-    return {"csv_sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "start_date": manifest["start_date"], "end_date": manifest["end_date"], "model": GEMINI_MODEL, "chunk_size": CHUNK_SIZE}
+    """Identify checkpoint models tied to one CSV, date range, and prompt shape."""
+    return {
+        "csv_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+        "start_date": manifest["start_date"], "end_date": manifest["end_date"],
+        "model": GEMINI_MODEL, "chunk_size": STAGE1_CHUNK_SIZE,
+        "prompt_limit": STAGE1_REVIEW_LIMIT, "prompt_chars": REVIEW_PROMPT_TEXT_CHARS,
+    }
 def load_saved_models(key: dict) -> list[dict]:
     """Load checkpointed chunk models only when the key matches exactly."""
     if not STAGE1_MODELS_JSON.exists(): return []
@@ -116,17 +130,18 @@ def main(path: Path) -> None:
     frame, manifest = load_inputs(path)
     safe = safe_reviews(frame)
     if len(safe) < QUOTE_COUNT: raise SystemExit("Fewer than 3 PII-free reviews are available.")
-    chunk_count = (len(safe) + CHUNK_SIZE - 1) // CHUNK_SIZE
+    prompt_frame = prompt_sample(safe)
+    chunk_count = (len(prompt_frame) + STAGE1_CHUNK_SIZE - 1) // STAGE1_CHUNK_SIZE
     key = cache_key(path, manifest)
     models = load_saved_models(key)[:chunk_count]
     for number in range(len(models), chunk_count):
-        chunk = safe.iloc[number * CHUNK_SIZE:(number + 1) * CHUNK_SIZE]
+        chunk = prompt_frame.iloc[number * STAGE1_CHUNK_SIZE:(number + 1) * STAGE1_CHUNK_SIZE]
         print(f"Stage 1 chunk {number + 1}/{chunk_count}: {len(chunk)} reviews", flush=True)
         models.append(call_gemini(build_prompt(chunk)))
         save_models(key, models)
     model = merge_models(models)
     try:
-        insights = build_insights(model, safe, manifest, analyzed_count=len(safe), prompt_count=len(safe))
+        insights = build_insights(model, safe, manifest, analyzed_count=len(safe), prompt_count=len(prompt_frame))
     except (ValueError, json.JSONDecodeError) as exc:
         raise SystemExit(f"Stage 1 failed: {exc}") from exc
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)

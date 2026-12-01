@@ -3,7 +3,7 @@ import logging
 
 LOGGER = logging.getLogger(__name__)
 BUSY_TOKENS = ("429", "503", "quota", "unavailable", "overloaded", "high demand")
-SETUP_TOKENS = ("missing gemini", "missing google", "credentials", "token", "client secrets")
+SETUP_TOKENS = ("missing gemini", "missing google", "credentials", "token", "client secrets", "authorization")
 
 
 def log_internal(context: str, exc: Exception) -> None:
