@@ -10,7 +10,7 @@ from src.user_errors import action_error
 SAFE_PROGRESS_PREFIXES = ("Stage 1 chunk ", "Wrote ", "Usable sources: ", "Validation passed: ")
 from src.review_state import (
     bundled_csv, cache_path, checksum, clear_stale_outputs, frame_dates, load_json,
-    read_mcp_result, store_outputs, sync_window, validation_errors,
+    outputs_are_cached, read_mcp_result, store_outputs, sync_window, validation_errors,
 )
 def approval_payload(comms: dict, insights: dict) -> dict:
     fee = insights["fee_confusion"]
@@ -77,6 +77,11 @@ def do_analysis(status) -> None:
     state = st.session_state
     frame, path, start, end = ensure_reviews(status)
     min_date, max_date = frame_dates(frame)
+    if outputs_are_cached(path):
+        status.write("Loaded validated cached outputs.")
+        store_outputs(path)
+        state.update({"analysis_range": (start, end), "results_stale": False, "analysis_message": ("success", f"Analysis ready for {len(frame)} reviews; min {min_date}; max {max_date}.")})
+        return
     scripts = (
         ("Finding themes", ("src/themes.py", (path,))),
         ("Checking official sources", ("src/sources.py", ())),

@@ -26,6 +26,12 @@ DEFAULTS = {
 }
 def load_json(path) -> dict: return json.loads(path.read_text(encoding="utf-8"))
 def window_range() -> tuple[date, date]:
+    if REVIEWS_MANIFEST_JSON.exists():
+        try:
+            data = load_json(REVIEWS_MANIFEST_JSON)
+            return date.fromisoformat(data["start_date"]), date.fromisoformat(data["end_date"])
+        except Exception:
+            pass
     end = datetime.now(timezone.utc).date()
     return end - timedelta(days=config.WINDOW_DAYS), end
 def cache_path(start: date, end: date): return config.DATA_DIR / f"reviews_{start.isoformat()}_{end.isoformat()}.csv"
@@ -46,6 +52,23 @@ def frame_dates(frame: pd.DataFrame) -> tuple[str, str]:
     dates = pd.to_datetime(frame["review_date"]).dt.date
     return str(min(dates)), str(max(dates))
 def checksum(path) -> str: return hashlib.sha256(path.read_bytes()).hexdigest()
+def outputs_are_cached(path) -> bool:
+    """Return True when committed outputs match the selected review CSV."""
+    try:
+        if not path or not path.exists(): return False
+        files = (INSIGHTS_JSON, STAGE1_MODELS_JSON, SOURCES_JSON, PULSE_MD, FEE_EXPLAINER_MD, COMMS_JSON, VALIDATION_REPORT_JSON)
+        if not all(item.exists() for item in files): return False
+        digest = checksum(path)
+        manifest = load_json(REVIEWS_MANIFEST_JSON)
+        if manifest["csv_sha256"] != digest: return False
+        if manifest["csv_path"] != path.resolve().relative_to(config.ROOT).as_posix(): return False
+        insights, comms, sources = load_json(INSIGHTS_JSON), load_json(COMMS_JSON), load_json(SOURCES_JSON)
+        if insights["source"]["csv_sha256"] != digest: return False
+        window = insights["review_window"]
+        if (window["start_date"], window["end_date"]) != (manifest["start_date"], manifest["end_date"]): return False
+        return insights["run_id"] == comms["run_id"] == sources["run_id"]
+    except Exception:
+        return False
 def load_approval(comms: dict) -> dict | None:
     if not APPROVAL_JSON.exists(): return None
     data = load_json(APPROVAL_JSON)
